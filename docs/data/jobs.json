@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-04T14:01:44+09:00",
-  "hash": "6ea3bfe74b21178f6e107b873d01b9b2aa71d935",
+  "saved_at": "2026-12-04T16:01:45+09:00",
+  "hash": "04327230b64cd48ee820bc1258aeec386e8fe0e7",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,160 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401314",
+   "key": "nara|2026년제5회강릉시임기제공무원임용시험공고공연기획주택관리아동학대전담인력|강원특별자치도강릉시|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제5회 강릉시 임기제공무원 임용시험 공고(공연기획, 주택관리, 아동학대 전담인력)",
+   "org": "강원특별자치도 강릉시",
+   "org_type": "지자체",
+   "posted": "2026-12-04",
+   "start": "2026-12-04",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "지방행정주사(일반임기제) 1명 지방시간선택제임기제라급 1명 지방시간선택제임기제마급 1명",
+   "grades": [
+    "시간선택제임기제 라급",
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "강원특별자치도 강릉시",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동학대"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2026년 제5회 강릉시 임기제공무원 임용시험(공연기획, 주택관리, 아동학대 전담인력)을 공고하오니, 참신하고 유능한 인재의 많은 응시 바랍니다."
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401314",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401314"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문 (2026년 제5회 강릉시 임기제공무원 임용시험).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8+%282026%EB%85%84+%EC%A0%9C5%ED%9A%8C+%EA%B0%95%EB%A6%89%EC%8B%9C+%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98%29.pdf&uuid=0823032140238334&saveGbn=employ%2F%EA%B0%95%EB%A6%89%EC%8B%9C%EC%B2%AD"
+    },
+    {
+     "name": "응시서류 (2026년 제5회 강릉시 임기제공무원 임용시험).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%84%9C%EB%A5%98+%282026%EB%85%84+%EC%A0%9C5%ED%9A%8C+%EA%B0%95%EB%A6%89%EC%8B%9C+%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98%29.hwpx&uuid=1753032140459065&saveGbn=employ%2F%EA%B0%95%EB%A6%89%EC%8B%9C%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T16:01:27+09:00",
+   "updated": "2026-12-04T16:01:27+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401307",
+   "key": "nara|2026년제6회국립정신건강센터직원채용공고기간제근로자행정실무원연구원전문의|보건복지부국립정신건강센터|2026-12-11",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제6회 국립정신건강센터 직원채용 공고(기간제근로자) [행정실무원, 연구원, 전문의]",
+   "org": "보건복지부 국립정신건강센터",
+   "org_type": "국가",
+   "posted": "2026-12-04",
+   "start": "2026-12-07",
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "기간제근로자 10명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 광진구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년",
+    "연구"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "임상심리사",
+    "상담심리사",
+    "전문상담사",
+    "심리학",
+    "정신건강전문요원",
+    "심리극"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년 제6회 국립정신건강센터 직원채용 (기간제근로자) 공고 .pdf」",
+     "text": "…27년 변동 가능) 나 연구원1 2명 필수요건 - (학력) 채용 직무 분야와 관련된 학위 (학사이상) 취득자 - (자격) 임상심리사, 상담심리사, 전문상…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립정신건강센터 직원채용 (기간제근로자) 공고 .pdf」",
+     "text": "…- (전공) 보건학, 심리학, 사회복지학, 아 동가족학, 간호학, 통계학 등 관련 학과 * 학력 및 전공 모두 충족되어야 함 우대사항 - 연구사업 및…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립정신건강센터 직원채용 (기간제근로자) 공고 .pdf」",
+     "text": "…- (전공) 의과학, 보건학, 심리학, 사회복 지학, 간호학, 의료정보학, 생명과학 등 관련 전공 * 학력, 전공 모든 요건을 충족해야 함 우대사항 - R&D…"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립정신건강센터 직원채용 (기간제근로자) 공고 .pdf」",
+     "text": "…학력) 관련 전공 석사 이상 학위 취득자 - (전공) 사회복지학, 간호학, 심리학, 작업 치료학 우대사항 - (경력) ‧ 정신건강전문요원 자격 소지자(1급 또는 2…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401307",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401307"
+    }
+   ],
+   "files": [
+    {
+     "name": "(별첨) 2026년 제6회 국립정신건강센터 직원채용(기간제근로자) 응시원서 등 제출서류 .hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B3%84%EC%B2%A8%29+2026%EB%85%84+%EC%A0%9C6%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9%28%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%29+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98+.hwp&uuid=8110409140755790&saveGbn=employ%2Fpmwphw"
+    },
+    {
+     "name": "2026년 제6회 국립정신건강센터 직원채용 (기간제근로자) 공고 .pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C6%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9+%28%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%29+%EA%B3%B5%EA%B3%A0+.pdf&uuid=0544655140416042&saveGbn=employ%2Fpmwphw"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-04T16:01:25+09:00",
+   "updated": "2026-12-04T16:01:25+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401304",
    "key": "nara|한국교육환경보호원직원채용재공고학생정신건강증진정책지원기관사업|재단법인한국교육환경보호원|2026-12-14",
@@ -4615,6 +4769,14 @@
    "org": "법무부 대구지방교정청 부산교도소",
    "posted": "2026-12-04",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401298",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401318",
+   "title": "[인천경찰청 경찰특공대]무기계약직(시설관리) 채용 서류전형 합격자 및 면접 일정 안내",
+   "org": "경찰청 인천광역시경찰청 특공대",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401318",
    "src": "나라일터"
   },
   {
