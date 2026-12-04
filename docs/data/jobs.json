@@ -1,8 +1,4227 @@
 {
  "meta": {
-  "saved_at": null,
-  "site_title": "심리 계열 공무원 채용 모니터"
+  "saved_at": "2026-12-04T09:07:20+09:00",
+  "hash": "8d0ebd35e78dad03e80cfdb9027615d7b86f819e",
+  "site_title": "심리 계열 공무원 채용 모니터",
+  "watch_orgs": [
+   "법무부",
+   "대검찰청",
+   "공소청",
+   "중대범죄수사청",
+   "경찰청",
+   "해양경찰청",
+   "경찰대학",
+   "국가인권위원회",
+   "국민권익위원회",
+   "성평등가족부",
+   "보건복지부",
+   "교육부",
+   "국방부",
+   "병무청",
+   "국가보훈부",
+   "국립정신건강센터",
+   "국립법무병원"
+  ],
+  "core_terms": [],
+  "related_terms": [],
+  "exclude_title_words": [],
+  "sources": [
+   "나라일터",
+   "서울시",
+   "경기도"
+  ],
+  "default_types": [
+   "임기제",
+   "시간선택제",
+   "일반직",
+   "별정직",
+   "개방형·공모",
+   "군무원",
+   "특정직",
+   "공무원(구분 미상)"
+  ],
+  "backfill_days": 30,
+  "archive_years": [],
+  "repo": "jungyoon072-code/Hong_gov_jobs",
+  "branch": "main"
  },
- "items": [],
- "followups": []
+ "items": [
+  {
+   "id": "ng:401221",
+   "key": "nara|2026년국립부곡병원의무직공무원경력경쟁채용시험상시변경공고|보건복지부국립부곡병원|",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 국립부곡병원 의무직 공무원 경력경쟁채용시험 상시 변경 공고",
+   "org": "보건복지부 국립부곡병원",
+   "org_type": "국가",
+   "posted": "2026-12-04",
+   "start": "2026-12-04",
+   "deadline": null,
+   "deadline_time": null,
+   "grade": "과학기술서기관(일반임기제) 2명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 창녕군",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…○ 채용분야: 의무직(정신건강의학과) - 채용직급 및 인원 : 과학기술서기관(일반임기제) 1명 ○ 채용분야: 의무직(내과 또는 가정의학과) - 채용직급 및…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401221",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401221"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 국립부곡병원 의무직 공무원 상시채용 변경 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EA%B5%AD%EB%A6%BD%EB%B6%80%EA%B3%A1%EB%B3%91%EC%9B%90+%EC%9D%98%EB%AC%B4%EC%A7%81+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%83%81%EC%8B%9C%EC%B1%84%EC%9A%A9+%EB%B3%80%EA%B2%BD+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=2255516200796925&saveGbn=employ%2Fbgnmh2665"
+    },
+    {
+     "name": "2026년 국립부곡병원 의무직 공무원 상시채용 변경 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EA%B5%AD%EB%A6%BD%EB%B6%80%EA%B3%A1%EB%B3%91%EC%9B%90+%EC%9D%98%EB%AC%B4%EC%A7%81+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%83%81%EC%8B%9C%EC%B1%84%EC%9A%A9+%EB%B3%80%EA%B2%BD+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=3245516200878710&saveGbn=employ%2Fbgnmh2665"
+    },
+    {
+     "name": "응시제출서류(상시).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%83%81%EC%8B%9C%29.hwpx&uuid=4335516200114887&saveGbn=employ%2Fbgnmh2665"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-04T09:01:30+09:00",
+   "updated": "2026-12-04T09:01:30+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401226",
+   "key": "nara|2026년도제4회경북대학교학생처학생상담센터국립대학육성사업기간제계약직원상담전문직채용공고|경북대학교학생상담센터|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년도 제4회 경북대학교 학생처 학생상담센터 국립대학육성사업 기간제 계약직원(상담전문직) 채용 공고",
+   "org": "경북대학교 학생상담센터",
+   "org_type": "국가",
+   "posted": "2026-12-04",
+   "start": "2026-12-09",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "계약직(상담전문직) 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대구광역시 북구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리상담",
+    "심리평가",
+    "임상심리관련",
+    "상담심리학",
+    "상담심리사",
+    "전문상담사",
+    "청소년상담사",
+    "정신건강임상심리사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(2026-4)상담전문직 채용 공고.pdf」",
+     "text": "…나. 채용분야 필수자격요건 채용분야 필수자격 요건 상담 전문직 다음 1, 2호의 자격을 모두 충족하는 사람 1. 상담 및 임상심리 관련 전공 석사학위 이상 소지자…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(2026-4)상담전문직 채용 공고.pdf」",
+     "text": "…12:00 까지 <11일간> ¦ 인사혁신처 나라일터 홈페이지 ¦ 경북대학교 홈페이지(공지사항-경북대 채용) ¦ 한국상담심리학회, 한국상담학회 홈페이지…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(2026-4)상담전문직 채용 공고.pdf」",
+     "text": "…야 및 인원 채용분야 채용인원 담당 업무 근무부서 임용예정일 상담 전문직 (국립대학육성사 업 기간제 계약직) 1명 - 학생 심리상담 업무(심리검사, 개인상담, 집단상담)…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401226",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401226"
+    }
+   ],
+   "files": [
+    {
+     "name": "(2026-4)상담전문직 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026-4%29%EC%83%81%EB%8B%B4%EC%A0%84%EB%AC%B8%EC%A7%81+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=5222354210731983&saveGbn=employ%2F%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%9D%B8%EB%AC%B8%EB%8C%80%ED%95%99"
+    },
+    {
+     "name": "(2026-4)상담전문직 지원서식.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026-4%29%EC%83%81%EB%8B%B4%EC%A0%84%EB%AC%B8%EC%A7%81+%EC%A7%80%EC%9B%90%EC%84%9C%EC%8B%9D.hwp&uuid=6032354210097011&saveGbn=employ%2F%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%9D%B8%EB%AC%B8%EB%8C%80%ED%95%99"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:25+09:00",
+   "updated": "2026-12-04T09:00:25+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401145",
+   "key": "nara|2027년아산시보건소아산시정신건강복지센터기간제근로자채용공고|충청남도아산시보건소|2026-12-11",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년 아산시보건소(아산시정신건강복지센터) 기간제근로자 채용 공고",
+   "org": "충청남도 아산시 보건소",
+   "org_type": "지자체",
+   "posted": "2026-12-04",
+   "start": "2026-12-04",
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "기간제근로자 9명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청남도 아산시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "임상심리사",
+    "정신건강전문요원",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…3. 응시 자격: 간호사 또는 사회복지사 또는 임상심리사 중 1개 이상 해당 4. 근무 기간 및 시간: 2027. 1. 1.~12. 31.(12개월) / 주5일, 1일 8시간(09:…"
+    },
+    {
+     "where": "공고문 「2027년 아산시보건소(아산시정신건강복지센터) 기간제근로자 채용 공고.hwpx」",
+     "text": "…라. 자격기준: 간호사, 사회복지사(1·2급), 임상심리사(1·2급) 중 1개 이상 해당…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401145",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401145"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027년 아산시보건소(아산시정신건강복지센터) 기간제근로자 채용 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%EC%95%84%EC%82%B0%EC%8B%9C%EB%B3%B4%EA%B1%B4%EC%86%8C%28%EC%95%84%EC%82%B0%EC%8B%9C%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%29+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=5681518090617364&saveGbn=employ%2Fmgy0416"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:07+09:00",
+   "updated": "2026-12-04T09:00:07+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:471553",
+   "key": "seoul|471553",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울특별시 은평병원 마약관리센터 기간제노동자(정신건강사회복지사) 채용 공고",
+   "org": "서울특별시 마약관리센터",
+   "org_type": "지자체",
+   "posted": "2026-12-03",
+   "start": null,
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강",
+    "중독"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…서울특별시 은평병원 마약관리센터 기간제노동자(정신건강사회복지사) 채용 공고 서울특별시 은평병원에서 근무할 기간제노동자를 다음과 같이 공개 모집합니다. 2026년 12월 3일 서울…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471553",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471553"
+    }
+   ],
+   "files": [
+    {
+     "name": "붙임1. 기간제노동자(정신건강사회복지사) 채용 공고문.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471553&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "붙임2. 응시원서 및 제출서류.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471553&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:28+09:00",
+   "updated": "2026-12-04T09:00:28+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401172",
+   "key": "nara|보건복지부정신건강정책과파견근무희망자모집공고지자체공무원대상|보건복지부|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "보건복지부 정신건강정책과 파견 근무 희망자 모집 공고(지자체공무원 대상)",
+   "org": "보건복지부",
+   "org_type": "국가",
+   "posted": "2026-12-03",
+   "start": "2026-12-03",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "6~8급 0명",
+   "grades": [
+    "8급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "세종특별자치시",
+   "types": [
+    "공무원(구분 미상)",
+    "전입·파견"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "정신건강 관리체계 강화 등을 위하여 행정입원 등 입원 관련 업무 경험이 있는 지방자치단체 공무원을 대상으로 보건복지부 파견근무 희망자…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401172",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401172"
+    }
+   ],
+   "files": [
+    {
+     "name": "(붙임) 지자체공무원 파견자 모집 계획 공고문_보건복지부 정신건강정책과.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B3%B5%EB%AC%B4%EC%9B%90+%ED%8C%8C%EA%B2%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8_%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EC%B1%85%EA%B3%BC.hwpx&uuid=1204513110678725&saveGbn=employ%2Ftaejin417"
+    },
+    {
+     "name": "(붙임) 지자체공무원 파견자 모집 계획 공고문_보건복지부 정신건강정책과.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B3%B5%EB%AC%B4%EC%9B%90+%ED%8C%8C%EA%B2%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8_%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EC%B1%85%EA%B3%BC.pdf&uuid=2674513110410517&saveGbn=employ%2Ftaejin417"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:31+09:00",
+   "updated": "2026-12-04T08:59:31+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401194",
+   "key": "nara|서울소년원2026년도제1회서울소년원육아휴직대체기간제근로자감호실무관채용시험재공고|법무부서울소년원|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[서울소년원] 2026년도 제1회 서울소년원 육아휴직 대체 기간제근로자(감호실무관) 채용시험 재공고",
+   "org": "법무부 서울소년원",
+   "org_type": "국가",
+   "posted": "2026-12-03",
+   "start": "2026-12-07",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "기간제근로자(감호실무관) 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 의왕시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년도 제1회 서울소년원 육아휴직 대체 기간제근로자(감호실무관) 채용시험 재공고.hwpx」",
+     "text": "…보건의료인국가시험원 발급 자격증(응급의료에 관한 법률 제36조) ※ 판단 기준일: 원서접수 마감일 자격증의 종류 | 배점기준 청소년상담사1급, 청소년지도사1급, 응급구조사1급, 경비지도사 | 20…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401194",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401194"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년도 제1회 서울소년원 육아휴직 대체 기간제근로자(감호실무관) 채용시험 재공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C1%ED%9A%8C+%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EC%9B%90+%EC%9C%A1%EC%95%84%ED%9C%B4%EC%A7%81+%EB%8C%80%EC%B2%B4+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EA%B0%90%ED%98%B8%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%9E%AC%EA%B3%B5%EA%B3%A0.hwpx&uuid=1162625140902531&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EC%9B%90"
+    },
+    {
+     "name": "2026년도 제1회 서울소년원 육아휴직 대체 기간제근로자(감호실무관) 채용시험 재공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C1%ED%9A%8C+%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EC%9B%90+%EC%9C%A1%EC%95%84%ED%9C%B4%EC%A7%81+%EB%8C%80%EC%B2%B4+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EA%B0%90%ED%98%B8%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%9E%AC%EA%B3%B5%EA%B3%A0.pdf&uuid=2002625140432104&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:30+09:00",
+   "updated": "2026-12-04T08:59:30+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401093",
+   "key": "nara|2026년도제3회서울소년분류심사원공무직근로자남성감호실무관채용공고|법무부서울소년분류심사원|2026-12-09",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고",
+   "org": "법무부 서울소년분류심사원",
+   "org_type": "국가",
+   "posted": "2026-12-02",
+   "start": "2026-12-09",
+   "deadline": "2026-12-09",
+   "deadline_time": null,
+   "grade": "공무직 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 안양시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "전문상담교사",
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고.hwpx」",
+     "text": "…항 (적극적 전형 시 반영) ❍ 직무관련 자격증 소지자 ※ 복수 자격증 소지 시 상위 자격 1개 인정, 등급별 차등 배점 ▪ 전문상담교사, 정신보건사회복지사, 사회복지사, 청소년지도사, 청소년상담사, 응급구조사, 경비지도사 ▪ 응시 원서접수 마감일 기준으로 제출…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401093",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401093"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C3%ED%9A%8C+%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%82%A8%EC%84%B1+%EA%B0%90%ED%98%B8%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=1382012150643810&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90"
+    },
+    {
+     "name": "2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C3%ED%9A%8C+%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%82%A8%EC%84%B1+%EA%B0%90%ED%98%B8%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=2342012150909334&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:29+09:00",
+   "updated": "2026-12-04T08:59:29+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:471413",
+   "key": "seoul|471413",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "[민간위탁] 서울어린이미래활짝센터 9차 종사자(상담사) 채용 공고",
+   "org": "서울특별시 아동담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-01",
+   "start": null,
+   "deadline": "2026-12-31",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "심리정서",
+    "인지심리정서",
+    "놀이치료",
+    "임상심리",
+    "상담심리사",
+    "발달심리사",
+    "청소년상담사",
+    "임상심리사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…서울어린이미래활짝센터는 사단법인 굿터치가 서울특별시로부터 위탁받아 운영하고 있는 어린이 마음건강 지원 전문기관으로, 어린이의 심리·정서 문제를 조기에 발견하고 맞춤형 서비스 지원 및 치료 연계 등을 통해 어린이의 건강한 성장을 지원하고 있습니다.…"
+    },
+    {
+     "where": "본문",
+     "text": "…채용 분야, 인원, 주요 담당업무로 구성 채용 분야 인원 주요 담당업무 상담사 (일반) 1명 [마음탐색팀] - 체험형(브레인/인지, 심리정서, 운동영역) 검사 및 결과 상담…"
+    },
+    {
+     "where": "본문",
+     "text": "…시 자격요건 응시 자격요건 - 채용직종, 자격요건으로 구성 채용직종 자격요건 상담사 (일반) ○ 필수사항(공통) -학력: 아동심리, 놀이치료, 발달심리, 임상심리, 작업치료 등 관련학과 석사 이상…"
+    },
+    {
+     "where": "공고문 「서울어린이활짝센터 9차 채용 공고(안)_261201.pdf」",
+     "text": "…격사유가밝혀질경우채용을 취소할수 있음 2) 응시 자격요건 채용직종 자격요건 상담사 (일반) ○필수사항(공통) -학력: 아동심리, 놀이치료, 발달심리, 임상심리, 작업치료 등 관련학과…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「서울어린이활짝센터 9차 채용 공고(안)_261201.pdf」",
+     "text": "…어린이마음건강지원전문기관으로, 어린이의심리·정서문제를조기에발견하고맞춤 형서비스지원및치료연계등을통해어린이의건강한성장을지원하고있습니다. 센터에서는어린이의마음건강·적성진단을통한맞…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471413",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471413"
+    }
+   ],
+   "files": [
+    {
+     "name": "서울어린이활짝센터 9차 채용 공고(안)_261201.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471413&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "응시서류서식- 서울어린이미래활짝센터.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471413&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:40+09:00",
+   "updated": "2026-12-04T09:00:40+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400992",
+   "key": "nara|고용노동부고객상담센터울산센터공무직근로자책임전화상담원공개경쟁채용공고|고용노동부고용노동부고객상담센터|2026-12-15",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "고용노동부고객상담센터(울산센터)공무직근로자(책임전화상담원) 공개 경쟁 채용 공고",
+   "org": "고용노동부 고용노동부고객상담센터",
+   "org_type": "국가",
+   "posted": "2026-12-01",
+   "start": "2026-12-01",
+   "deadline": "2026-12-15",
+   "deadline_time": null,
+   "grade": "책임전화상담원 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "울산광역시 중구",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "심리상담"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「고객상담센터(울산센터) 공무직근로자(책임전화상담원) 공개경쟁 채용 공고문.pdf」",
+     "text": "…사업의 판례사례, 고객응대 매뉴얼에 대한 지식, 고객 심리 상담에 대한 지식 필요기술 ○ 고용노동정책관련 민원발생 원인에 대한 예측능력, 이해관계자와의 의사소통능력, 고객 심리파악능력,…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400992",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400992"
+    }
+   ],
+   "files": [
+    {
+     "name": "고객상담센터(울산센터) 공무직근로자(책임전화상담원) 공개경쟁 채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%A0%EA%B0%9D%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0%28%EC%9A%B8%EC%82%B0%EC%84%BC%ED%84%B0%29+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%B1%85%EC%9E%84%EC%A0%84%ED%99%94%EC%83%81%EB%8B%B4%EC%9B%90%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=9711029160365804&saveGbn=employ%2F%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80%EA%B3%A0%EA%B0%9D%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0"
+    },
+    {
+     "name": "고객상담센터(울산센터) 공무직근로자(책임전화상담원) 공개경쟁 채용_제출서류.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%A0%EA%B0%9D%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0%28%EC%9A%B8%EC%82%B0%EC%84%BC%ED%84%B0%29+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%B1%85%EC%9E%84%EC%A0%84%ED%99%94%EC%83%81%EB%8B%B4%EC%9B%90%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81+%EC%B1%84%EC%9A%A9_%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98.hwpx&uuid=0641129160159117&saveGbn=employ%2F%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80%EA%B3%A0%EA%B0%9D%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:33+09:00",
+   "updated": "2026-12-04T09:00:33+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "gg:278954508",
+   "key": "gg|278954508",
+   "src": [
+    "경기도"
+   ],
+   "via": "gg",
+   "title": "경기도의료원 의정부병원 정신건강의학과 전문의사(비정규직) 초빙 공고",
+   "org": "경기도의료원",
+   "org_type": "공공",
+   "posted": "2026-12-01",
+   "start": null,
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "1. 채용분야 및 인원: 정신건강의학과 의사/1명(비정규직)…"
+    }
+   ],
+   "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=278954508&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1",
+   "links": [
+    {
+     "label": "경기도",
+     "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=278954508&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1"
+    }
+   ],
+   "files": [
+    {
+     "name": "(2026.12.01.) 정신건강의학과 전문의 초빙공고[제2026-93호].hwp",
+     "url": "https://www.gg.go.kr/cmmn/download.do?idx=907840"
+    }
+   ],
+   "method": null,
+   "board": "공공기관",
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:22+09:00",
+   "updated": "2026-12-04T09:00:22+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400937",
+   "key": "nara|2026년제9회군산시지방임기제공무원채용계획공고영어통번역아동보호전담분야|전북특별자치도군산시|2026-12-11",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제9회 군산시 지방임기제공무원 채용계획 공고(영어통번역, 아동보호전담 분야)",
+   "org": "전북특별자치도 군산시",
+   "org_type": "지자체",
+   "posted": "2026-12-01",
+   "start": "2026-12-09",
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "지방행정8급 1명 지방시간선택제임기제 마급 1명",
+   "grades": [
+    "8급",
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "전북특별자치도 군산시",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…ㅇ 모집분야 : 영어통번역, 아동보호전담 ㅇ 채용직급 - (영어통번역) 일반임기제/행정8급 1명 - (아동보호전담) 시간선택제임기제 마급(9급 상당) 1명 ㅇ 접…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400937",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400937"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제9회 군산시 지방임기제공무원 채용계획 공고(영어통번역,아동보호전담).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C9%ED%9A%8C+%EA%B5%B0%EC%82%B0%EC%8B%9C+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%28%EC%98%81%EC%96%B4%ED%86%B5%EB%B2%88%EC%97%AD%2C%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%A0%84%EB%8B%B4%29.hwpx&uuid=3213813100541290&saveGbn=employ%2F%EA%B5%B0%EC%82%B0%EC%8B%9C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:09+09:00",
+   "updated": "2026-12-04T09:00:09+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400978",
+   "key": "nara|2027학년도인천마전고수학전문상담기간제교원채용공고|인천광역시교육청인천마전고등학교|2026-12-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027학년도 인천마전고 수학, 전문상담 기간제 교원 채용 공고",
+   "org": "인천광역시교육청 인천마전고등학교",
+   "org_type": "교육",
+   "posted": "2026-12-01",
+   "start": "2026-12-02",
+   "deadline": "2026-12-06",
+   "deadline_time": null,
+   "grade": "기간제교사 2명",
+   "grades": [],
+   "region": [
+    "인천"
+   ],
+   "region_text": "인천광역시 검단구",
+   "types": [
+    "공무직·기간제",
+    "교원"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "전문상담교사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…자 - 채용 분야별 해당 교원자격증 소지자 · 수학: 수학 교과의 중등학교 2급 정교사 이상 교원자격증 소지자 · 전문상담: 전문상담교사 1급 또는 2급 교원자격증 소지자…"
+    },
+    {
+     "where": "공고문 「2027학년도 인천마전고 계약제 교원 (수학, 전문상담 기간제 교원) 채용 공고문.hwpx」",
+     "text": "…나. 채용 분야별 해당 교원자격증 소지자 - 수학: 수학 교과의 중등학교 2급 정교사 이상 교원자격증 소지자 - 전문상담: 전문상담교사 1급 또는 2급 교원자격증 소지자…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400978",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400978"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027학년도 인천마전고 계약제 교원 (수학, 전문상담 기간제 교원) 채용 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%ED%95%99%EB%85%84%EB%8F%84+%EC%9D%B8%EC%B2%9C%EB%A7%88%EC%A0%84%EA%B3%A0+%EA%B3%84%EC%95%BD%EC%A0%9C+%EA%B5%90%EC%9B%90+%28%EC%88%98%ED%95%99%2C+%EC%A0%84%EB%AC%B8%EC%83%81%EB%8B%B4+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EA%B5%90%EC%9B%90%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=1613323150771309&saveGbn=employ%2F%EC%9D%B8%EC%B2%9C%EB%A7%88%EC%A0%84%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:43+09:00",
+   "updated": "2026-12-04T08:59:43+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400961",
+   "key": "nara|서울구치소2026년제3회기간제상담원공개경쟁채용시험공고|법무부서울지방교정청서울구치소|2026-12-08",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[서울구치소] 2026년 제3회 기간제(상담원) 공개경쟁채용시험 공고",
+   "org": "법무부 서울지방교정청 서울구치소",
+   "org_type": "국가",
+   "posted": "2026-12-01",
+   "start": "2026-12-03",
+   "deadline": "2026-12-08",
+   "deadline_time": null,
+   "grade": "기간제 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 의왕시",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "교정·보호",
+    "상담"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 채용분야(직급) : 기간제(상담원) ○ 채용인원 : 1명 ○ 채용기간 : 채용일 ~ 2027. 12. 26. ○ 근무예정지 : 경기 의왕시(서울구치소 민원과…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400961",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400961"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제3회 서울구치소 기간제(상담원) 공개경쟁채용시험 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C3%ED%9A%8C+%EC%84%9C%EC%9A%B8%EA%B5%AC%EC%B9%98%EC%86%8C+%EA%B8%B0%EA%B0%84%EC%A0%9C%28%EC%83%81%EB%8B%B4%EC%9B%90%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=3781342130625670&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EA%B5%AC%EC%B9%98%EC%86%8C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:28+09:00",
+   "updated": "2026-12-04T08:59:28+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401010",
+   "key": "nara|2026년제5회함양군시간선택제임기제공무원채용시험재공고간호사정신건강전문요원|경상남도함양군|2026-12-08",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제5회 함양군 시간선택제 임기제 공무원 채용시험 재공고(간호사, 정신건강전문요원)",
+   "org": "경상남도 함양군",
+   "org_type": "지자체",
+   "posted": "2026-12-01",
+   "start": "2026-12-07",
+   "deadline": "2026-12-08",
+   "deadline_time": null,
+   "grade": "시간선택제임기제(마급) 2명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 함양군",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "정신건강전문요원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 모집분야 : 통합건강증진사업(간호사), 자살예방 및 생명문화 존중사업(정신건강전문요원) ○선발직급 : 시간선택제 임기제 마급 ○ 자격요건 : 붙임 공고문 참조 ○ 접수기간 : 2026. 12. 7. ~ 12.…"
+    },
+    {
+     "where": "공고문 「채용재공고문(제5회 시간선택제임기제).hwpx」",
+     "text": "…건강증진과 (정신건강) | 자살예방 및 생명문화존중 | 1 | 시간선택제임기제 「마」급 | 정신건강전문요원 ※ 채용기간 : 지방공무원임용령 제21조의4 제2항에 따름 (5년범위 내 연장가능) 2. 법령 근거 ❍ 지방공무원법 ❍ 지방…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401010",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401010"
+    }
+   ],
+   "files": [
+    {
+     "name": "채용재공고문(제5회 시간선택제임기제).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%A0%9C5%ED%9A%8C+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%29.hwpx&uuid=9723327170381562&saveGbn=employ%2Fghkdn1923"
+    },
+    {
+     "name": "채용재공고문(제5회 시간선택제임기제).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%A0%9C5%ED%9A%8C+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%29.pdf&uuid=0593427170734198&saveGbn=employ%2Fghkdn1923"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:24+09:00",
+   "updated": "2026-12-04T08:59:24+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400884",
+   "key": "nara|서울특별시강서구시간선택제임기제공무원마급아동보호전담요원채용계획공고|서울특별시강서구|2026-12-18",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "서울특별시 강서구 시간선택제임기제공무원(마급, 아동보호전담요원) 채용계획 공고",
+   "org": "서울특별시 강서구",
+   "org_type": "지자체",
+   "posted": "2026-11-30",
+   "start": "2026-12-14",
+   "deadline": "2026-12-18",
+   "deadline_time": null,
+   "grade": "시간선택제임기제마급 1명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 강서구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "서울특별시 강서구 시간선택제임기제공무원(마급, 아동보호전담요원) 채용계획을 다음과 같이 공고합니다.…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400884",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400884"
+    }
+   ],
+   "files": [
+    {
+     "name": "(붙임1) 서울특별시 강서구 시간선택제임기제 공무원(마급) 채용계획 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%841%29+%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EA%B0%95%EC%84%9C%EA%B5%AC+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C+%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EB%A7%88%EA%B8%89%29+%EC%B1%84%EC%9A%A9%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.hwpx&uuid=2491251160790376&saveGbn=employ%2Farseok123"
+    },
+    {
+     "name": "(붙임2) 시간선택제 임기제공무원(마급) 제출서류(서식).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%842%29+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C+%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EB%A7%88%EA%B8%89%29+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%84%9C%EC%8B%9D%29.hwpx&uuid=3311251160395385&saveGbn=employ%2Farseok123"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:36+09:00",
+   "updated": "2026-12-04T09:00:36+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400890",
+   "key": "nara|중대범죄수사청수사관경력경쟁채용시험변경공고|행정안전부|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "중대범죄수사청수사관 경력경쟁채용시험 변경공고",
+   "org": "행정안전부",
+   "org_type": "국가",
+   "posted": "2026-11-30",
+   "start": "2026-12-07",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "4급 및 5급 수사관 200명",
+   "grades": [
+    "4급",
+    "5급"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "범죄·수사",
+    "교정·보호",
+    "피해자·인권",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「★중대범죄수사청수사관 경력경쟁채용시험 변경공고문(4·5급).hwpx」",
+     "text": "…관련학과 | 법률학·범죄학·교정학·형사정책학·심리학·경제학·경영학 등 수사업무 전반에 관련된 분야 및 「중대범죄수사청 조직 및 운영에 관한 법률」 제2조 제1호 각 목의 수사에…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400890",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400890"
+    }
+   ],
+   "files": [
+    {
+     "name": "★중대범죄수사청수사관 경력경쟁채용시험 변경공고문(4·5급).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E2%98%85%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD%EC%88%98%EC%82%AC%EA%B4%80+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EB%B3%80%EA%B2%BD%EA%B3%B5%EA%B3%A0%EB%AC%B8%284%C2%B75%EA%B8%89%29.hwpx&uuid=1384203160038799&saveGbn=employ%2Fshiningstar1221"
+    },
+    {
+     "name": "★중대범죄수사청수사관 경력경쟁채용시험 변경공고문(4·5급).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E2%98%85%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD%EC%88%98%EC%82%AC%EA%B4%80+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EB%B3%80%EA%B2%BD%EA%B3%B5%EA%B3%A0%EB%AC%B8%284%C2%B75%EA%B8%89%29.pdf&uuid=2614203160964843&saveGbn=employ%2Fshiningstar1221"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:05+09:00",
+   "updated": "2026-12-04T09:00:05+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400907",
+   "key": "nara|중대범죄수사청수사관경력경쟁채용시험공고67급|중대범죄수사청|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "중대범죄수사청수사관 경력경쟁채용시험 공고(6, 7급)",
+   "org": "중대범죄수사청",
+   "org_type": "국가",
+   "posted": "2026-11-30",
+   "start": "2026-12-07",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "6급 수사관 119명 7급 수사관 94명",
+   "grades": [
+    "6급",
+    "7급"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "범죄·수사",
+    "교정·보호",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「★중대범죄수사청수사관 경력경쟁채용시험 공고문(6,7급).hwpx」",
+     "text": "…관련학과 | 법률학·범죄학·교정학·형사정책학·심리학·경제학·경영학 등 수사업무 전반에 관련된 분야 및 「중대범죄수사청 조직 및 운영에 관한 법률」 제2조 제1호 각 목의 수사에…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400907",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400907"
+    }
+   ],
+   "files": [
+    {
+     "name": "★중대범죄수사청수사관 경력경쟁채용시험 공고문(6,7급).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E2%98%85%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD%EC%88%98%EC%82%AC%EA%B4%80+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8%286%2C7%EA%B8%89%29.hwpx&uuid=2321201180632881&saveGbn=employ%2Fspoms1166"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "중대범죄수사청",
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:04+09:00",
+   "updated": "2026-12-04T09:00:04+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400908",
+   "key": "nara|중대범죄수사청경력경쟁채용시험공고전문경력관연구직전산방송통신직|중대범죄수사청|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "중대범죄수사청 경력경쟁채용시험 공고(전문경력관, 연구직, 전산·방송통신직)",
+   "org": "중대범죄수사청",
+   "org_type": "국가",
+   "posted": "2026-11-30",
+   "start": "2026-12-07",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "전문경력관 3명 연구사(기록, 심리) 5명 일반직 7급(전산, 방송통신) 9명",
+   "grades": [
+    "연구사",
+    "7급"
+   ],
+   "region": [
+    "서울",
+    "그 외"
+   ],
+   "region_text": "서울특별시 중구, 전남광주통합특별시 북구, 대구광역시 남구",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년",
+    "연구"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "심리연구",
+    "임상심리분석",
+    "진술분석",
+    "임상심리",
+    "임상심리평가",
+    "심리학",
+    "임상심리사",
+    "임상심리전문"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…전문경력관 나군(양성평등) 1명 - 전문경력관 나군(홍보) 1명 - 전문경력관 나군(노무관리) 1명 - 기록연구사 3명 - 심리연구사(임상심리분석, 진술분석) 각 1명…"
+    },
+    {
+     "where": "공고문 「★중수청 경력경쟁채용시험 공고문(일반직 등).hwpx」",
+     "text": "…인수), 정리 및 등록, 기록관리기준표 운영 및 기록물 평가, 정보공개 접수 및 배부 등 기록연구(대구) 기록연구(광주) 임상심리 | 심리연구사 | 임상심리분석 | 사건관계인에 대한 임상심리평가, 데이터 통계 분석 및 처리, 임상심리평가 결과 처리 및 활…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「★중수청 경력경쟁채용시험 공고문(일반직 등).hwpx」",
+     "text": "…관련학과 | ㅇ 사회학, 행정학, 교육학, 사회통계학, 법학, 정책학, 여성학, 심리학 등 시험위원들이 임용예정직위와 관련이 있다고 인정하는 학과…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「★중수청 경력경쟁채용시험 공고문(일반직 등).hwpx」",
+     "text": "…| 1 | 정년 적용 | 서울지방중대범죄수사청 사무국 1 | 대구지방중대범죄수사청 사무국 1 | 광주지방중대범죄수사청 사무국 심리연구사 | 임상심리분석 | 1 | 정년 적용 | 본청 반부패수사국…"
+    },
+    {
+     "where": "공고문 「★중수청 경력경쟁채용시험 공고문(일반직 등).hwpx」",
+     "text": "…구 · 공공기관 범위 : 공공기관 경영정보공개시스템(alio.go.kr)에서 지정된 공공기관 ㅇ 자격증(건별 점수 배점) - 임상심리사(한국산업인력공단), 임상심리전문가(한국임상심리학회), 상담심리사(한국상담심리학회), 전문상담사(한국상담학회)…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400908",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400908"
+    }
+   ],
+   "files": [
+    {
+     "name": "★중수청 경력경쟁채용시험 공고문(일반직 등).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E2%98%85%EC%A4%91%EC%88%98%EC%B2%AD+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%9D%BC%EB%B0%98%EC%A7%81+%EB%93%B1%29.hwpx&uuid=2924604180263304&saveGbn=employ%2Fspoms1166"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "중대범죄수사청",
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:03+09:00",
+   "updated": "2026-12-04T09:00:03+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400915",
+   "key": "nara|2026년제5회남원시임기제공무원임용시험시행계획공고대학정책관교육전문가국가예산협력아동학대천문과학관아동보호스포츠마케팅|전북특별자치도남원시|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제5회 남원시 임기제공무원 임용시험 시행계획 공고(대학정책관, 교육전문가, 국가예산협력, 아동학대, 천문과학관, 아동보호, 스포츠마케팅)",
+   "org": "전북특별자치도 남원시",
+   "org_type": "지자체",
+   "posted": "2026-11-30",
+   "start": "2026-12-08",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "지방시간선택제임기제 가급 1명 지방시간선택제임기제 나급 1명 지방시간선택제임기제 라급 3명 지방시간선택제임기제 마급 3명",
+   "grades": [
+    "시간선택제임기제 가급",
+    "시간선택제임기제 나급",
+    "시간선택제임기제 라급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학",
+    "심리사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「직무기술서.pdf」",
+     "text": "…우대요건 ￭ 아동보호전문기관 및 아동 사례관리 등 아동복지 분야 관련 근무 경력자 ￭ 심리학, 복지심리학 등 관련분야 학사학위 이상 소지자…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「직무기술서.pdf」",
+     "text": "…￭ 아동발달 및 심리 행동에 관한 지식(발달 단계별 특성, 문제행동 및 심리사정) ￭ 사례관리 및 상담지식 ￭ 지역사회 자원 및 유관기관 협력지식 응시 자격 요건 □ 필수요건 : 사회복지사 2급 이상…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고문(2026년 제5회 남원시 임기제 공무원 임용시험).pdf」",
+     "text": "…련분야 실무 경력이 있는 사람 ※ 【우대요건】 ◦ 아동보호전문기관 및 아동 사례관리 등 아동복지 분야 관련 근무 경력자 ◦ 심리학, 복지심리학 등 관련분야 학사학위 이상 소지자…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400915",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400915"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문(2026년 제5회 남원시 임기제 공무원 임용시험).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8%282026%EB%85%84+%EC%A0%9C5%ED%9A%8C+%EB%82%A8%EC%9B%90%EC%8B%9C+%EC%9E%84%EA%B8%B0%EC%A0%9C+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98%29.pdf&uuid=7835235210126691&saveGbn=employ%2F%EB%82%A8%EC%9B%90%EC%8B%9C%EC%B2%AD"
+    },
+    {
+     "name": "직무기술서.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A7%81%EB%AC%B4%EA%B8%B0%EC%88%A0%EC%84%9C.pdf&uuid=5561043080828985&saveGbn=employ%2F%EB%82%A8%EC%9B%90%EC%8B%9C%EC%B2%AD"
+    },
+    {
+     "name": "응시자 제출서류.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%9E%90+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98.hwpx&uuid=9765235210852695&saveGbn=employ%2F%EB%82%A8%EC%9B%90%EC%8B%9C%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:01+09:00",
+   "updated": "2026-12-04T09:00:01+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400814",
+   "key": "nara|충남대학교대학회계직원계약직공개채용공고기간제계약직주차행정미화주30대체계약직심리상담사|충남대학교|2026-12-07",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "충남대학교 대학회계직원(계약직) 공개채용 공고[기간제계약직 주차(행정), 미화(주30) / 대체계약직 심리상담사]",
+   "org": "충남대학교",
+   "org_type": "국가",
+   "posted": "2026-11-30",
+   "start": "2026-12-01",
+   "deadline": "2026-12-07",
+   "deadline_time": null,
+   "grade": "기간제계약직 주차(행정) 1명 기간제계약직 미화 내부(주30) 12명 기간제계약직 미화 외부(주30) 2명 대체계약직 심리상담사 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "심리상담",
+    "임상심리",
+    "상담심리학",
+    "상담심리사",
+    "전문상담사",
+    "임상심리학",
+    "임상심리전문",
+    "정신건강임상심리사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…기간제계약직 주차(행정) 1명, 기간제계약직 미화 내부(주30) 12명, 기간제계약직 미화 외부(주30) 2명, 대체계약직 심리상담사 1명 ○ 고용형태 : 기간제 ○ 접수기간 : 2026. 12. 1.(화) 09:00 ~ 12. 7.(월) 18:00 ○ 응…"
+    },
+    {
+     "where": "공고문 「제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp」",
+     "text": "…참가증’은 불인정) 교육전문행정원 대체계약직 심리상담사 (학생상담센터) 1명 ◦ 개인심리상담, 심리검사 실시 및 해석 ◦ 학생심리상담 프로그램 기획 및 운영…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp」",
+     "text": "…1개 이상 해당자 -(사)한국상담심리학회 상담심리사 2급 이상 -(사)한국상담학회 전문상담사 2급 이상 -(사)한국임상심리학회 임상심리전문가 -보건복지부 정신건강임상심리사 2급 이상 ※ 졸업증명서, 자격증 등 증빙 제출 시 인정 □ 우대사항(서류…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp」",
+     "text": "…주30) 월 ~ 금 07:00~14:00 약 2,430만원 (1년 기준) 근무시작일(2027. 1월)부터 1년 [계약직] 심리상담사 (학생상담센터) 교육전문행정원 대체계약직 심리상담사 월 ~ 금 09:00~18:00 약 3,440만원 (1년 기준) 근무시…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400814",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400814"
+    }
+   ],
+   "files": [
+    {
+     "name": "제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C2026-45%ED%98%B8+%EC%B6%A9%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90+%EB%8C%80%ED%95%99%ED%9A%8C%EA%B3%84%EC%A7%81%EC%9B%90%28%EA%B3%84%EC%95%BD%EC%A7%81%29+%EA%B3%B5%EA%B0%9C%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwp&uuid=6034803100037853&saveGbn=employ%2F%EC%B6%A9%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90"
+    },
+    {
+     "name": "(별첨) 온라인 접수 방법.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B3%84%EC%B2%A8%29+%EC%98%A8%EB%9D%BC%EC%9D%B8+%EC%A0%91%EC%88%98+%EB%B0%A9%EB%B2%95.pdf&uuid=6974803100082022&saveGbn=employ%2F%EC%B6%A9%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [
+    "(별첨) 온라인 접수 방법.pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
+   ],
+   "first_seen": "2026-12-04T08:59:23+09:00",
+   "updated": "2026-12-04T08:59:23+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400705",
+   "key": "nara|2026년제2회공업직공업서기공무원경력경쟁채용시험공고|법무부국립법무병원|2026-12-07",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제2회 공업직(공업서기) 공무원 경력경쟁채용시험 공고",
+   "org": "법무부 국립법무병원",
+   "org_type": "국가",
+   "posted": "2026-11-27",
+   "start": "2026-12-03",
+   "deadline": "2026-12-07",
+   "deadline_time": null,
+   "grade": "공업서기 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청남도 공주시",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "교정·보호",
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "법무병원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "<p>[국립법무병원 공고 제2026-65호]</p>…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400705",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400705"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제2회 공업직(공업서기) 공무원 경력경쟁채용시험 공고문[수정].hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C2%ED%9A%8C+%EA%B3%B5%EC%97%85%EC%A7%81%28%EA%B3%B5%EC%97%85%EC%84%9C%EA%B8%B0%29+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8%5B%EC%88%98%EC%A0%95%5D.hwpx&uuid=9595944090942498&saveGbn=employ%2F%EC%B9%98%EB%A3%8C%EA%B0%90%ED%98%B8%EC%86%8C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T09:01:02+09:00",
+   "updated": "2026-12-04T09:01:02+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401066",
+   "key": "nara|기간제근로자직업상담원출산휴가육아휴직대체인력채용공고성남지청|고용노동부경기지방고용노동청성남지청|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "기간제근로자(직업상담원 출산휴가 육아휴직 대체 인력)채용 공고(성남지청)",
+   "org": "고용노동부 경기지방고용노동청 성남지청",
+   "org_type": "국가",
+   "posted": "2026-11-27",
+   "start": "2026-11-27",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "기간제근로자 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 하남시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "청소년상담사",
+    "심리학",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(성남지청2026-170) 기간제근로자(직업상담원 출산휴가 육아휴직 대체인력) 채용 공고.pdf」",
+     "text": "…직정보 시스템, 고용정보 수집방법 및 동향에 대한 이해, 지역 내 직종별 고용현황, 해당직무 및 자격에 대한 이해 ○ (직업심리검사) 직업심리이론, 직업심리검사도구 유형과 도구별 해석에 대한 지식,…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(성남지청2026-170) 기간제근로자(직업상담원 출산휴가 육아휴직 대체인력) 채용 공고.pdf」",
+     "text": "…조건, 의사결정론, 직업정보 관계법, 직업심리학, 직업상담심리학, 직업능력개발훈 련에 관한 정보, 직업능력개발훈련기관, 국가기술자격·전문자격 실시현황 및 과정 별 특징 ○ (고용보험 수급지…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(성남지청2026-170) 기간제근로자(직업상담원 출산휴가 육아휴직 대체인력) 채용 공고.pdf」",
+     "text": "…◦ 상담관련 (직업상담사 자격증, 기타 상담관련 자격증(교사, 청소년상담사, 직업능 력개발교사, 사회복지사, 변호사, 공인노무사 등)) 및 컴퓨터 활용능력 자격증(컴 퓨터활용능력, 워드프로세서, 인터…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401066",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401066"
+    }
+   ],
+   "files": [
+    {
+     "name": "(성남지청2026-170) 기간제근로자(직업상담원 출산휴가 육아휴직 대체인력) 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD2026-170%29+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B6%9C%EC%82%B0%ED%9C%B4%EA%B0%80+%EC%9C%A1%EC%95%84%ED%9C%B4%EC%A7%81+%EB%8C%80%EC%B2%B4%EC%9D%B8%EB%A0%A5%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=6601500110559883&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD"
+    },
+    {
+     "name": "(붙임) 입사지원서, 자기소개서, 경력기술서, 개인정보동의서 등.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C%2C+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C%2C+%EA%B2%BD%EB%A0%A5%EA%B8%B0%EC%88%A0%EC%84%9C%2C+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%8F%99%EC%9D%98%EC%84%9C+%EB%93%B1.hwpx&uuid=8141500110987561&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:34+09:00",
+   "updated": "2026-12-04T08:59:34+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400733",
+   "key": "nara|2026년제6회국립정신건강센터직원채용공고공무직근로자조리원정신건강전문요원|보건복지부국립정신건강센터|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제6회 국립정신건강센터 직원채용 공고(공무직근로자) [조리원, 정신건강전문요원]",
+   "org": "보건복지부 국립정신건강센터",
+   "org_type": "국가",
+   "posted": "2026-11-27",
+   "start": "2026-11-30",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "공무직근로자 5명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 광진구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "정신건강전문요원",
+    "재난심리지원",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…○ 채용분야: 공무직근로자5명(조리원1명, 정신건강전문요원4명 ) ○ 채용기간: 공고문 참고 ○ 선발방법: 서류전형 -> 면접시험 ○ 자세한 사항은 첨부파일(공고문)을 참고하시기 바랍…"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립정신건강센터 직원채용 공고(공무직근로자) .pdf」",
+     "text": "…우대사항 - (경력) ‧ 재난 트라우마 관련 업무 경험자 ‧ 정신건강증진시설 또는 정신건강센터 근무 경력자 ‧ 재난 심리지원 관련 교육 이수자 * 정신건강전문요원 자격 소지자 자격 등급 (1급, 2급)에 따라 차등우대 임금수준 - 기본급 2…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립정신건강센터 직원채용 공고(공무직근로자) .pdf」",
+     "text": "…나 국가 트라우마센터 정신건강 전문요원 - 재난 정신건강 서비스 관련 행정업무 - 재난 심리지원 현장 대응 - 재난 및 사고 관련 트라우마 상담: 필요 시 한시…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400733",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400733"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제6회 국립정신건강센터 직원채용 공고(공무직근로자) .pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C6%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%28%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%29+.pdf&uuid=0470721110593789&saveGbn=employ%2Fpmwphw"
+    },
+    {
+     "name": "(별첨) 2026년 제6회 국립정신건강센터 직원채용(공무직근로자) 응시원서 등 제출서류.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B3%84%EC%B2%A8%29+2026%EB%85%84+%EC%A0%9C6%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9%28%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%29+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98.hwp&uuid=1420721110999039&saveGbn=employ%2Fpmwphw"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:21+09:00",
+   "updated": "2026-12-04T08:59:21+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:471113",
+   "key": "seoul|471113",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "시립서울노인복지센터 직원 채용 공고(사회복지사, 상담센터 상담사)",
+   "org": "서울특별시 시립서울노인복지센터 총무과",
+   "org_type": "지자체",
+   "posted": "2026-11-26",
+   "start": null,
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "상담심리학",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…합복지관 경력자 서울노인복지센터 부설 서울시어르신상담센터 상담사 1명 ▶ 필수조건: 사회복지사 자격증 소지자 ▶ 우대사항 - 상담심리학 전공자 및 상담관련학 전공자…"
+    },
+    {
+     "where": "공고문 「채용공고문(2026.11.26. 사회복지사, 상담센터 상담사).hwpx」",
+     "text": "…서울노인복지센터 부설 서울시어르신상담센터 상담사 | 1명 | ▸ 필수조건: 사회복지사 자격증 소지자 ▸ 우대사항 - 상담심리학 전공자 및 상담관련학 전공자 - 상담관련 국가 또는 민간 자격증 1개 이상 소지자 - 상담전문학회 수련중인 자 - 노인상담(…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471113",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471113"
+    }
+   ],
+   "files": [
+    {
+     "name": "채용공고문(2026.11.26. 사회복지사, 상담센터 상담사).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471113&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:11+09:00",
+   "updated": "2026-12-04T09:00:11+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400607",
+   "key": "nara|대구경북지방병무청기간제근로자병역진로상담채용공고|병무청대구경북지방병무청|2026-12-07",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "대구경북지방병무청 기간제근로자(병역진로상담) 채용 공고",
+   "org": "병무청 대구경북지방병무청",
+   "org_type": "국가",
+   "posted": "2026-11-26",
+   "start": "2026-12-03",
+   "deadline": "2026-12-07",
+   "deadline_time": null,
+   "grade": "기간제근로자 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대구광역시 동구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년",
+    "군·병무"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "정신건강임상심리사",
+    "전문상담교사",
+    "임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「공고문.hwpx」",
+     "text": "…자격증 | ․직무관련 자격증 (등급별 차등) (정신건강)임상심리사 2급 이상, 전문상담교사 2급 이상, 청소년상담(지도)사 3급 이상, 직업상담사 2급 이상 * 복수 소지 시 유리한 1건만…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고문.hwpx」",
+     "text": "…충족 이후 초과되는 근무경력 * 우대요건 경력은 공무원경력과 민간경력 합산 가능 ② 직무관련 분야 및 정보화 자격증 - 임상심리사 2급 이상, 전문상담교사 2급 이상, 청소년상담(지도)사 3급 이상, 직업상담사 2급 이상 - 정보화 : 정보처리기사, 사…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고문.hwpx」",
+     "text": "…11. 직무관련 자격증 사본 1부 | ㅇ 해당자에 한함 - (정신건강)임상심리사 2급 이상, 전문상담교사 2급 이상, 청소년상담(지도)사 3급 이상, 직업상담사 2급 이상…"
+    },
+    {
+     "where": "공고문 「공고문.hwpx」",
+     "text": "…장 (4급) | 전임 /비전임 (주 00시간 근무) 직 자 무 격 증 | 자격증명 | 자격증 취득(예정)일 | 자격 검정기관 임상심리사 2급 정 자 보 격 화 증 | 정보화 자격증명 | 자격증 취득(예정)일 | 자격 검정기관 위에 기재한 사항은 사실과 다름이…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400607",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400607"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=7273829100462126&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EC%A7%80%EB%B0%A9%EB%B3%91%EB%AC%B4%EC%B2%AD"
+    },
+    {
+     "name": "공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=8423829100600452&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EC%A7%80%EB%B0%A9%EB%B3%91%EB%AC%B4%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "병무청",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:47+09:00",
+   "updated": "2026-12-04T08:59:47+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400591",
+   "key": "nara|2026년도제1회수원보호관찰소기간제근로자무도실무관채용공고20267|법무부수원보호관찰소|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년도 제1회 수원보호관찰소 기간제근로자(무도실무관) 채용 공고(2026-7)",
+   "org": "법무부 수원보호관찰소",
+   "org_type": "국가",
+   "posted": "2026-11-26",
+   "start": "2026-11-30",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "기간제 근로자(무도실무관) 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 수원시 팔달구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "보호관찰"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…- 전자감독 경보처리 등 보호관찰 업무보조 ㅇ 인원 : 1명(남) ㅇ 고용형태 : 기간제 근로자(무도실무관) ㅇ 자격요건 : 무도 자격 3단 이상(태권도, 유…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400591",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400591"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제1회 기간제근로자(무도실무관) 채용 공고(2026-7).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C1%ED%9A%8C+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%AC%B4%EB%8F%84%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%282026-7%29.hwpx&uuid=7801501100656724&saveGbn=employ%2Fohgenius"
+    },
+    {
+     "name": "2026년 제1회 기간제근로자(무도실무관) 채용 공고(2026-7).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C1%ED%9A%8C+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%AC%B4%EB%8F%84%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%282026-7%29.pdf&uuid=9471501100522319&saveGbn=employ%2Fohgenius"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:27+09:00",
+   "updated": "2026-12-04T08:59:27+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400595",
+   "key": "nara|서대문구시간선택제임기제공무원라급심리상담분야채용시험계획공고|서울특별시서대문구|2026-12-09",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "서대문구 시간선택제임기제공무원(라급_심리상담분야) 채용시험 계획 공고",
+   "org": "서울특별시 서대문구",
+   "org_type": "지자체",
+   "posted": "2026-11-26",
+   "start": "2026-12-07",
+   "deadline": "2026-12-09",
+   "deadline_time": null,
+   "grade": "시간선택제임기제공무원 라급(심리상담분야) 1명",
+   "grades": [
+    "시간선택제임기제 라급"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 서대문구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "심리상담"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…응모 바랍니다. 2026년 11월 26일 서대문구인사위원회위원장 ○ 채용직급 : 시간선택제임기제공무원 라급 ○ 채용분야 : 심리상담분야 1명 ○ 채용기간 : 임용일로부터 1년(주 35시간) ○ 접수기간 : 2026. 12. 7.(월)~12. 9.(수) <3…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400595",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400595"
+    }
+   ],
+   "files": [
+    {
+     "name": "1. 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=1.+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=1701910100139250&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
+    },
+    {
+     "name": "2. 응시원서 등 제출서식.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2.+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%A0%9C%EC%B6%9C%EC%84%9C%EC%8B%9D.hwpx&uuid=3951910100578602&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [
+    "1. 공고문.pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
+   ],
+   "first_seen": "2026-12-04T08:59:26+09:00",
+   "updated": "2026-12-04T08:59:26+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:471071",
+   "key": "seoul|471071",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울특별시 어린이병원 임기제공무원(인지학습치료사) 채용시험 계획 공고",
+   "org": "서울특별시 원무과",
+   "org_type": "지자체",
+   "posted": "2026-11-25",
+   "start": null,
+   "deadline": "2026-12-07",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리상담",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「공고문(인지8).hwpx」",
+     "text": "…무한 경험 ◈ 우대요건 - 특수교육 및 유아특수교육 전공자로서 교원자격증(특수교사, 일반교사) 또는 해당분야 민간자격(인지행동심리상담사, 인지학습지도사, 특수 아동지도사, 인지학습상담전문가 등) 소지자 ※ 민간자격증은 민간자격정보서비스(www.pqi.or…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고문(인지8).hwpx」",
+     "text": "…우대요건 | ○ 특수교육 및 유아특수교육 전공자로서 교원자격증(특수교사, 일반교사) 또는 해당분야 민간자격(인지행동심리상담사, 인지학습지도사, 특수아동지도사, 인지학습상담전문가 등) 소지자 ※ 민간자격증은 민간자격정보서비스 (www.pqi.or…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471071",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471071"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문(인지8).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471071&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "담당부서 서울시 원무과",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:03:10+09:00",
+   "updated": "2026-12-04T09:03:10+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400566",
+   "key": "nara|2026년제3회예산군지방임기제공무원임용시험변경시행계획공고환경오염지도단속치매안심센터운영인력한시임기제|충청남도예산군|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제3회 예산군 지방임기제공무원 임용시험 변경 시행계획 공고(환경오염 지도단속, 치매안심센터 운영 인력, 한시임기제)",
+   "org": "충청남도 예산군",
+   "org_type": "지자체",
+   "posted": "2026-11-25",
+   "start": "2026-12-07",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "지방시간선택제임기제 라급 1명 지방시간선택제임기제 마급 1명 한시임기제 9호 1명",
+   "grades": [
+    "시간선택제임기제 라급",
+    "시간선택제임기제 마급",
+    "한시임기제 9호"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청남도 예산군",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(공고문)2026년 제3회 예산군 지방임기제공무원 임용시험 시행계획 재공고(환경오염 지도단속 치매안심센터 운영 인력).pdf」",
+     "text": "…○ 「국가기술자격법」 제8조의2에 따른 임상심리사(2급) 이상의 자격증 소지자로…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(공고문)2026년 제3회 예산군 지방임기제공무원 임용시험 시행계획 재공고(환경오염 지도단속 치매안심센터 운영 인력).pdf」",
+     "text": "…제17조에 따른 치매안심센터 등에서 임상심리사로 근무한 경력 ○ 우대사항: 자동차 운전면허(2종 보통 이상)를 소지하고 실제 운전 가능한 자 - 7- 직무분야 임용예정직…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400566",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400566"
+    }
+   ],
+   "files": [
+    {
+     "name": "(공고문)2026년 제3회 예산군 지방임기제공무원 임용시험 시행계획 재공고(환경오염 지도단속 치매안심센터 운영 인력).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EA%B3%B5%EA%B3%A0%EB%AC%B8%292026%EB%85%84+%EC%A0%9C3%ED%9A%8C+%EC%98%88%EC%82%B0%EA%B5%B0+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EC%9E%AC%EA%B3%B5%EA%B3%A0%28%ED%99%98%EA%B2%BD%EC%98%A4%EC%97%BC+%EC%A7%80%EB%8F%84%EB%8B%A8%EC%86%8D+%EC%B9%98%EB%A7%A4%EC%95%88%EC%8B%AC%EC%84%BC%ED%84%B0+%EC%9A%B4%EC%98%81+%EC%9D%B8%EB%A0%A5%29.pdf&uuid=9744638190518692&saveGbn=employ%2F%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD"
+    },
+    {
+     "name": "(응시원서)2026년 제3회 예산군 지방임기제공무원 임용시험.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C%292026%EB%85%84+%EC%A0%9C3%ED%9A%8C+%EC%98%88%EC%82%B0%EA%B5%B0+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98.hwpx&uuid=0774738190057927&saveGbn=employ%2F%EC%98%88%EC%82%B0%EA%B5%B0%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:46+09:00",
+   "updated": "2026-12-04T09:00:46+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400407",
+   "key": "nara|국군의무사령부주관265차일반임기제군무원경력경쟁채용공고|국방부국군의무사령부|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "국군의무사령부 주관 \\26-5차 일반임기제 군무원 경력경쟁채용 공고",
+   "org": "국방부 국군의무사령부",
+   "org_type": "국가",
+   "posted": "2026-11-24",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "전문군무경력관 다군 14명 운전운영 8급 1명",
+   "grades": [
+    "다군",
+    "8급",
+    "국군"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "임기제",
+    "군무원"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "군·병무"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "임상심리담당",
+    "정신건강임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「채용 공고문(일반).hwpx」",
+     "text": "…전문군무 경력관 다군 ( 8급 상당 ) *수입인지 (7,000원) | PTSD과 정신건강 임상심리담당 | 1 | 국군구리병원 ( 경기 구리 ) | 주요 업무 | • 외상적 사고 발생시 현장지원팀원 으로 임무수행 및 사고 노…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「채용 공고문(일반).hwpx」",
+     "text": "…응시 요건 | •정신건강임상심리사 2급 이상 자격 소지자…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400407",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400407"
+    }
+   ],
+   "files": [
+    {
+     "name": "채용 공고문(일반).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%9D%BC%EB%B0%98%29.hwpx&uuid=4840158130749650&saveGbn=employ%2F%EA%B5%AD%EA%B5%B0%EC%9D%98%EB%AC%B4%EC%82%AC%EB%A0%B9%EB%B6%80"
+    },
+    {
+     "name": "채용 공고문(일반).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%9D%BC%EB%B0%98%29.pdf&uuid=6930158130814756&saveGbn=employ%2F%EA%B5%AD%EA%B5%B0%EC%9D%98%EB%AC%B4%EC%82%AC%EB%A0%B9%EB%B6%80"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "국방부",
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:58+09:00",
+   "updated": "2026-12-04T09:00:58+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400434",
+   "key": "nara|2026년제10차공군전문군무경력관및일반임기제군무원경력경쟁채용시험시행계획공고|국방부국군조직공군공군본부|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제10차 공군 전문군무경력관 및 일반임기제군무원 경력경쟁채용시험 시행계획 공고",
+   "org": "국방부 국군조직 공군 공군본부",
+   "org_type": "국가",
+   "posted": "2026-11-24",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "00 0명",
+   "grades": [
+    "공군"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "임기제",
+    "군무원"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "피해자·인권",
+    "아동·청소년",
+    "군·병무"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학",
+    "심리상담",
+    "심리치료"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「공고26-96 2026년 제10차 공군 전문군무경력관 및 일반임기제군무원 경력경쟁채용시험 시행계획 공고.hwpx」",
+     "text": "…② 4급(상당)이상 군(공)무원 퇴직(예정)자로서 4급(상당)이상 계급에서 상담 분야 2년 이상 근무경력자 [공무원경력] ③ 심리학, 상담학, 교육학(상담관련) 분야 석사학위 취득 후 상담 분야 7년(박사는 상기 분야 박사학위 취득 후 4년) 이상 근무경력…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고26-96 2026년 제10차 공군 전문군무경력관 및 일반임기제군무원 경력경쟁채용시험 시행계획 공고.hwpx」",
+     "text": "…심리상담 교육계획 수립 • 담당과목 연구/강의, 신규과목 개발 • 과정장 임무 수행 및 비행사고자, 재해 피해자 등에 대한 심리치료 지원 [직위연번] 채용직위 (직급) | 선발 예정 인원 | 응시요건 및 주요업무 | 임 용 예정일 (근무지) [15] 리…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고26-96 2026년 제10차 공군 전문군무경력관 및 일반임기제군무원 경력경쟁채용시험 시행계획 공고.hwpx」",
+     "text": "…14 | 리더십센터 | 상담교관 | 시범 강의 | ① 군 심리검사의 이해 ② 군 심리상담의 이해 中 택 1 15 | 리더십센터 | 리더십교관 | 시범 강의 | ① 조직문화 ② 코칭 中 택 1 20 | 교육사 | 관…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400434",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400434"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고26-96 2026년 제10차 공군 전문군무경력관 및 일반임기제군무원 경력경쟁채용시험 시행계획 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A026-96+2026%EB%85%84+%EC%A0%9C10%EC%B0%A8+%EA%B3%B5%EA%B5%B0+%EC%A0%84%EB%AC%B8%EA%B5%B0%EB%AC%B4%EA%B2%BD%EB%A0%A5%EA%B4%80+%EB%B0%8F+%EC%9D%BC%EB%B0%98%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B5%B0%EB%AC%B4%EC%9B%90+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.hwpx&uuid=4682914160193685&saveGbn=employ%2F%EA%B3%B5%EA%B5%B0"
+    },
+    {
+     "name": "공고26-96 2026년 제10차 공군 전문군무경력관 및 일반임기제군무원 경력경쟁채용시험 시행계획 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A026-96+2026%EB%85%84+%EC%A0%9C10%EC%B0%A8+%EA%B3%B5%EA%B5%B0+%EC%A0%84%EB%AC%B8%EA%B5%B0%EB%AC%B4%EA%B2%BD%EB%A0%A5%EA%B4%80+%EB%B0%8F+%EC%9D%BC%EB%B0%98%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B5%B0%EB%AC%B4%EC%9B%90+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf&uuid=6172914160159390&saveGbn=employ%2F%EA%B3%B5%EA%B5%B0"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "국방부",
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:55+09:00",
+   "updated": "2026-12-04T09:00:55+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400441",
+   "key": "nara|서대문구시간선택제임기제공무원아동보호전담요원라급채용시험계획공고|서울특별시서대문구|2026-12-09",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "서대문구 시간선택제임기제공무원(아동보호전담요원, 라급) 채용시험계획 공고",
+   "org": "서울특별시 서대문구",
+   "org_type": "지자체",
+   "posted": "2026-11-24",
+   "start": "2026-12-07",
+   "deadline": "2026-12-09",
+   "deadline_time": null,
+   "grade": "시간선택제임기제라급 1명",
+   "grades": [
+    "시간선택제임기제 라급"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 서대문구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "서울특별시 서대문구 시간선택제 임기제공무원을 다음과 같이 공개 모집하오니 많은 참여 바랍니다 1. 채용분야 : 아동보호전담요원 2. 채용인원 : 1명 3. 임용직급 : 시간선택제 임기제 라급 4. 접수기간 : 2026년 12월 7일(월) ~ 1…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400441",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400441"
+    }
+   ],
+   "files": [
+    {
+     "name": "채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=4633158160925595&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
+    },
+    {
+     "name": "채용 제출서류(서식).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%84%9C%EC%8B%9D%29.hwpx&uuid=5543158160325916&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [
+    "채용 공고문.pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
+   ],
+   "first_seen": "2026-12-04T08:59:56+09:00",
+   "updated": "2026-12-04T08:59:56+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400289",
+   "key": "nara|영도구시간선택제임기제공무원아동보호전담요원채용계획공고|부산광역시영도구|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "영도구 시간선택제임기제공무원(아동보호전담요원) 채용계획 공고",
+   "org": "부산광역시 영도구",
+   "org_type": "지자체",
+   "posted": "2026-11-23",
+   "start": "2026-12-01",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "시간선택제임기제공무원 마급 1명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "부산광역시 영도구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 채용분야 : 아동보호전담요원 ○ 채용예정직급 : 시간선택제임기제공무원 마급(9급상당) ○ 채용인원 : 1명 ○ 계약기간 : 2년 ○ 자격요건 :…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400289",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400289"
+    }
+   ],
+   "files": [
+    {
+     "name": "시간선택제임기제공무원 채용계획 공고문(아동보호전담요원).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%A0%84%EB%8B%B4%EC%9A%94%EC%9B%90%29.hwpx&uuid=5683240140201422&saveGbn=employ%2F%EC%98%81%EB%8F%84%EA%B5%AC"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:35+09:00",
+   "updated": "2026-12-04T08:59:35+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400201",
+   "key": "nara|부산광역시남구시간선택제임기제공무원치매안심센터사회복지사임용시험공고|부산광역시남구|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "부산광역시 남구 시간선택제임기제공무원(치매안심센터 사회복지사) 임용시험 공고",
+   "org": "부산광역시 남구",
+   "org_type": "지자체",
+   "posted": "2026-11-20",
+   "start": "2026-12-02",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "지방시간선택제임기제 마급 1명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "부산광역시 남구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "치매안심"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "모집분야 및 선발직급 - 치매안심센터 사회복지사 1명(지방시간선택제임기제 마급)…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400201",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400201"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문(치매안심센터 사회복지사).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%EC%B9%98%EB%A7%A4%EC%95%88%EC%8B%AC%EC%84%BC%ED%84%B0+%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%82%AC%29.hwpx&uuid=8513048170326958&saveGbn=employ%2F%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C+%EB%82%A8%EA%B5%AC"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:42+09:00",
+   "updated": "2026-12-04T09:00:42+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:470769",
+   "key": "seoul|470769",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "시립일시청소년쉼터(이동형,동남) 거리상담전문요원 계약직 채용 공고",
+   "org": "서울특별시 청소년정책과",
+   "org_type": "지자체",
+   "posted": "2026-11-20",
+   "start": null,
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "교정·보호",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "청소년상담사",
+    "임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「1. 채용공고문 및 관련서류 일체.hwpx」",
+     "text": "…에서 인정받은 사람으로서 청소년 상담복지 관련 실무경력이 4년 이상인 사람 마. 청소년상담사, 청소년지도사, 사회복지사, 임상심리사 및 가족상담 전문가 등 청소년보호 및 지원을 위한 전문자격을 소지한 사람 바. ⌜근로자직업능력개발법⌟에 따른 직업능력개발훈…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「1. 채용공고문 및 관련서류 일체.hwpx」",
+     "text": "…운전이 가능한 자 나. (우대) 청소년 관련학과 또는 사회복지분야 학과 졸업자(졸업예정자 가능) 다. (우대) 청소년지도사, 청소년상담사, 사회복지사 자격증 소지자 우대…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470769",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470769"
+    }
+   ],
+   "files": [
+    {
+     "name": "1. 채용공고문 및 관련서류 일체.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=470769&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:41+09:00",
+   "updated": "2026-12-04T08:59:41+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:400163",
+   "key": "nara|2026년제10회대전광역시동구지방임기제공무원채용시험시행계획공고마을공동체활성화아동보호전담요원일반행정|대전광역시동구|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제10회 대전광역시 동구 지방임기제공무원 채용시험 시행계획 공고(마을공동체활성화, 아동보호전담요원, 일반행정)",
+   "org": "대전광역시 동구",
+   "org_type": "지자체",
+   "posted": "2026-11-20",
+   "start": "2026-12-02",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "지방시간선택제임기제 다 1명 지방시간선택제임기제라 1명 지방시간선택제임기제라 1명 지방시간선택제임기제마 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대전광역시 동구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2026년 제10회 대전광역시 동구 지방임기제공무원 채용시험 시행계획(마을공동체활성화, 아동보호전담요원, 일반행정)을 붙임과 같이 공고하오니 참신하고 유능한 인재의 많은 응모 바랍니다.…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400163",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400163"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제10회 대전광역시 동구 지방임기제공무원 채용시험 시행계획 공고(마을공동체활성화 아동보호전담요원 일반행정).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C10%ED%9A%8C+%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C+%EB%8F%99%EA%B5%AC+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%28%EB%A7%88%EC%9D%84%EA%B3%B5%EB%8F%99%EC%B2%B4%ED%99%9C%EC%84%B1%ED%99%94+%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%A0%84%EB%8B%B4%EC%9A%94%EC%9B%90+%EC%9D%BC%EB%B0%98%ED%96%89%EC%A0%95%29.pdf&uuid=4401446140339939&saveGbn=employ%2Fkite7272"
+    },
+    {
+     "name": "응시원서 등 제출서류.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98.hwpx&uuid=5731446140125620&saveGbn=employ%2Fkite7272"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:38+09:00",
+   "updated": "2026-12-04T08:59:38+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:470632",
+   "key": "seoul|470632",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울권역 난임·임산부 심리상담센터 채용공고",
+   "org": "서울특별시 건강관리과",
+   "org_type": "지자체",
+   "posted": "2026-11-18",
+   "start": null,
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "심리상담",
+    "상담심리치료",
+    "임상심리사",
+    "상담심리사",
+    "정신건강전문요원",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "서울권역 난임·임산부 심리상담센터 채용공고"
+    },
+    {
+     "where": "공고문 「2026년 서울권역난임임산부심리상담센터_채용공고(11월).pdf」",
+     "text": "…3) 근 무 지 : 서울권역 난임·임산부 심리상담센터 송파센터 (송파구 충민로 66 가든파이브라이프 영관 8층)…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 서울권역난임임산부심리상담센터_채용공고(11월).pdf」",
+     "text": "…4) 보 수 : 본 사업안내 지침(난임·임산부 심리상담센터 사업지침)에 따름…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 서울권역난임임산부심리상담센터_채용공고(11월).pdf」",
+     "text": "…이메일 접수 (vivid673@naver.com) 3) 면접일자: 추후 서류 통과자에 한해 개별 연락 분야 인원 응시자격 임상심리사 상담심리사 사회복지사 간호사 1명 (팀원) ○ 관련 학문을 전공하고 관련 분야의 면허 또는 자격증 소지자 ⋇ 국가공인 발…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470632",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470632"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 서울권역난임임산부심리상담센터_채용공고(11월).pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=470632&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T08:59:18+09:00",
+   "updated": "2026-12-04T08:59:18+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:308857",
+   "key": "nara|제20265호한국생명존중희망재단제5차직원채용공개제한경쟁공고|한국생명존중희망재단|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[제2026-5호] 한국생명존중희망재단 제5차 직원 채용(공개, 제한경쟁) 공고",
+   "org": "한국생명존중희망재단",
+   "org_type": "공공",
+   "posted": "2026-11-17",
+   "start": "2026-11-23",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "자살예방 상담사 23명 자살예방 수석 상담사 2명 SNS 상담사 8명",
+   "grades": [
+    "5호"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 중구",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "심리상담",
+    "심리부검",
+    "심리치료",
+    "청소년상담사",
+    "정신건강전문요원",
+    "임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「붙임 3. 직무기술서.pdf」",
+     "text": "무기계약직_자살예방 상담사 NCS 분류체계 대분류 07. 사회복지·종교 중분류 02. 상담 소분류 03. 심리상담 세분류 01. 심리상담 기관 주요사업 ○ 자살예방 인식개선 및 홍보 ○ 자살예방교육 및 전문인력 양성 ○ 자살시도자 사…"
+    },
+    {
+     "where": "공고문 「붙임 3. 직무기술서.pdf」",
+     "text": "…○ 자살실태조사 및 심리부검 지원 ○ 자살예방정책 분석 및 연구 등 ○ 자살예방상담 기획 및 운영 등 직무 수행내용 ○ (위기상담) 고위험군 선별 및…"
+    },
+    {
+     "where": "공고문 「붙임 3. 직무기술서.pdf」",
+     "text": "…위험 내담자에 대한 실시간 위기개입 수행, 응급상황 발생 시 내담자를 안정시키며 동시에 수석상담사와 협업 수행 ○ (개인심리치료상담) 상담을 구조화하고, 관계를 형성한 뒤, 목표 및 전략 수립을 통해…"
+    },
+    {
+     "where": "공고문 「붙임 1. 한국생명존중희망재단 제5차 직원채용 공고문.pdf」",
+     "text": "…가 . 관련분야 사회복지사 청소년상담사 정신건강전문요원 임상심리사 자격 소지자( , , , )…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308857",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308857"
+    }
+   ],
+   "files": [
+    {
+     "name": "붙임 1. 한국생명존중희망재단 제5차 직원채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+1.+%ED%95%9C%EA%B5%AD%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%ED%9D%AC%EB%A7%9D%EC%9E%AC%EB%8B%A8+%EC%A0%9C5%EC%B0%A8+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=4482827180493074&saveGbn=employ%2Flch415"
+    },
+    {
+     "name": "붙임 2. 직원채용 응시원서 서식 .pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+2.+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EC%84%9C%EC%8B%9D+.pdf&uuid=5492827180961555&saveGbn=employ%2Flch415"
+    },
+    {
+     "name": "붙임 3. 직무기술서.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+3.+%EC%A7%81%EB%AC%B4%EA%B8%B0%EC%88%A0%EC%84%9C.pdf&uuid=6402827180813280&saveGbn=employ%2Flch415"
+    },
+    {
+     "name": "붙임 4. 개인정보 수집 및 이용 동의서.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+4.+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EC%88%98%EC%A7%91+%EB%B0%8F+%EC%9D%B4%EC%9A%A9+%EB%8F%99%EC%9D%98%EC%84%9C.pdf&uuid=7312827180646774&saveGbn=employ%2Flch415"
+    },
+    {
+     "name": "붙임 5. 채용 이의신청서.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+5.+%EC%B1%84%EC%9A%A9+%EC%9D%B4%EC%9D%98%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf&uuid=8142827180396656&saveGbn=employ%2Flch415"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:00:49+09:00",
+   "updated": "2026-12-04T09:00:49+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  }
+ ],
+ "followups": [
+  {
+   "id": "ng:401184",
+   "title": "영등포경찰서 기간제 근로자[시설분야] 채용 서류전형 합격자 및 면접일정 공지",
+   "org": "경찰청 서울특별시경찰청 서울영등포경찰서",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401184",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401180",
+   "title": "국방부 기간제근로자(사후검토분석관) 채용 서류전형 합격자 및 면접시험 계획 공고",
+   "org": "국방부",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401180",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401163",
+   "title": "사회서비스자원과 기간제 근로자 최종 합격자 발표 공고",
+   "org": "보건복지부",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401163",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401160",
+   "title": "보훈심사위원회 대체인력 (한시임기제 8호) 경력경쟁채용시험 서류전형 합격자 및 면접시험 계획 공고",
+   "org": "국가보훈부 보훈심사위원회",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401160",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401153",
+   "title": "[청주소년원] 2026년 제3회 청주소년원 공무직 근로자(감호실무관) 채용시험 최종합격자 발표 및 채용계약서류 제출 안내",
+   "org": "법무부 청주소년원",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401153",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401143",
+   "title": "2026년 제2회 부산중부경찰서 무기계약직 근로자(시설관리) 서류 전형합격자 및 면접일정 공고(장애인 특별전형)",
+   "org": "경찰청 부산광역시경찰청 부산중부경찰서",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401143",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401126",
+   "title": "[김해공항출입국·외국인사무소]2026년도 제1회 공무직근로자(출국대기실 경비원(여성)) 채용시험 서류전형 합격자 및 면접시험 공고",
+   "org": "법무부 김해공항출입국.외국인사무소",
+   "posted": "2026-12-03",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401126",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401096",
+   "title": "국립대한민국임시정부기념관 기간제근로자(학예보조: 교육 개발·운영) 채용 서류전형 합격자 발표 및 면접시험 안내 공고",
+   "org": "국가보훈부 국립대한민국임시정부기념관",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401096",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401088",
+   "title": "2026년 심리재활상담사 채용 면접시험 일정 등 변경 공고",
+   "org": "국가보훈부",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401088",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401083",
+   "title": "경인지방병무청 의료기술직(방사선사) 채용 최종합격자 공고",
+   "org": "병무청 경인지방병무청",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401083",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401080",
+   "title": "서울남부지방공소청 2026년도 제2회 공무직근로자(사무원) 채용시험 추가합격자 공고",
+   "org": "공소청 서울광역공소청 서울남부지방공소청",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401080",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401056",
+   "title": "(합격자발표)광주광역공소청 2026년도 제1차 청원경찰 경력경쟁채용시험 최종합격자 공고",
+   "org": "공소청 광주광역공소청",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401056",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401054",
+   "title": "춘천지방공소청 영월지청 2026년도 제1회 공무직근로자(사무원) 경력경쟁채용시험 최종합격자 명단 공고",
+   "org": "공소청 서울광역공소청 춘천지방공소청 영월지청",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401054",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401040",
+   "title": "[경북북부제3교도소] 2026년 제3회 공무직 근로자(조리원) 채용시험 최종합격자 발표 및 채용후보자 등록 공고",
+   "org": "법무부 대구지방교정청 경북북부제3교도소",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401040",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401030",
+   "title": "(제2026-128호) 국민권익위원회 일반직 6급 공무원 경력경쟁채용시험 추가합격자 발표 및 채용후보자 등록 안내",
+   "org": "국민권익위원회",
+   "posted": "2026-12-02",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401030",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401019",
+   "title": "2026년 강원경찰청 방호직 주무관(무기 계약직) 최종 합격자 안내",
+   "org": "경찰청 강원특별자치도경찰청",
+   "posted": "2026-12-01",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401019",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400989",
+   "title": "병무청 일반임기제 7급(복무지도관) 경력경쟁채용 서류전형 합격자 및 면접시험 안내",
+   "org": "병무청",
+   "posted": "2026-12-01",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400989",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400949",
+   "title": "서울용산경찰서 공무직 근로자[기간제·시설분야] 채용 서류합격자 및 면접시험 일정 공고",
+   "org": "경찰청 서울특별시경찰청 서울용산경찰서",
+   "posted": "2026-12-01",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400949",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400928",
+   "title": "[부산출입국·외국인청] 2026년도 제1회 한시임기제공무원 9호(방호) 경력경쟁채용 최종합격자 명단 및 채용후보자 등록 안내 공고",
+   "org": "법무부 부산출입국.외국인청",
+   "posted": "2026-12-01",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400928",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400885",
+   "title": "2026년 대구성서경찰서 무기계약근로자(청사방호직) 채용 최종 합격자 공고",
+   "org": "경찰청 대구광역시경찰청 대구성서경찰서",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400885",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400847",
+   "title": "2026년 대구동부경찰서 청사방호 무기계약직 근로자 근로자 최종 합격자 공고",
+   "org": "경찰청 대구광역시경찰청 대구동부경찰서",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400847",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400840",
+   "title": "2026년도 제1회 서울소년원 육아휴직 대체 기간제근로자(감호실무관) 채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "법무부 서울소년원",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400840",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400832",
+   "title": "2026년 한국법무보호복지공단 울산지부 심리상담직(육아휴직대체직) 서류전형 합격자 발표 및 면접시험 안내 공고",
+   "org": "한국법무보호복지공단",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400832",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400828",
+   "title": "[대구보호관찰소]법무부 대구보호관찰소 보호직9급 공무원 경력경쟁채용시험 추가합격자 발표 및 임용 제출 서류 안내",
+   "org": "법무부 대구보호관찰소",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400828",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400825",
+   "title": "제군지원실무관(직업상담직) 공무직 근로자서류전형 합격자 명단 및 면접시험 공고",
+   "org": "국가보훈부 서울지방보훈청 경기남부보훈지청 제대군인지원센터",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400825",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400824",
+   "title": "2026년 대구북부경찰서 청사방호 무기계약직 근로자 채용 최종 합격자 공고",
+   "org": "경찰청 대구광역시경찰청 대구북부경찰서",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400824",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400818",
+   "title": "[여주교도소]제1회 일반직(공업서기보, 전기) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록 안내",
+   "org": "법무부 서울지방교정청 여주교도소",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400818",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400817",
+   "title": "2026년 대구수성경찰서 청사방호직 무기계약근로자 최종합격자 발표",
+   "org": "경찰청 대구광역시경찰청 대구수성경찰서",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400817",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400816",
+   "title": "국립3.15민주묘지관리소 공무직(환경관리원) 채용 서류전형 합격자 발표",
+   "org": "국가보훈부 국립3.15민주묘지관리소",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400816",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400813",
+   "title": "2026년 제2회 일반직공무원 경력경쟁채용 1차전형(서류심사)합격자 발표 및 면접전형 공고",
+   "org": "교육부 국립각급학교 서울농학교",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400813",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400794",
+   "title": "2026년 대구달성경찰서 청사방호직 무기계약근로자 최종합격자 발표",
+   "org": "경찰청 대구광역시경찰청 대구달성경찰서",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400794",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400713",
+   "title": "[공군 제11전투비행단] 기간제근로자 채용 최종 합격자 공고",
+   "org": "국방부 국군조직 공군 공군제11전투비행단",
+   "posted": "2026-11-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400713",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400786",
+   "title": "서울용산경찰서 공무직 근로자[기간제·시설분야] 채용 서류합격자 및 면접시험 일정 공고",
+   "org": "경찰청 서울특별시경찰청 서울용산경찰서",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400786",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400737",
+   "title": "[인천출입국·외국인청] 2026년도 제6회 공무직근로자(보호계호요원) 최종합격자 발표 및 채용후보자 등록안내",
+   "org": "법무부 인천공항출입국.외국인청",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400737",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400731",
+   "title": "2026년도 제1회 의정부보호관찰소 일반직공무원(운전서기보) 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 공고",
+   "org": "법무부 의정부보호관찰소",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400731",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400718",
+   "title": "인천미추홀경찰서 무기계약직(시설관리) 채용 최종 합격자 공고",
+   "org": "경찰청 인천광역시경찰청 인천미추홀경찰서",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400718",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400717",
+   "title": "(최종합격자발표) 2026년 제8회 경찰병원 공무직[무기계약직] 채용 최종합격자 발표 공고",
+   "org": "경찰청 경찰병원",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400717",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400715",
+   "title": "2026년도 출입국관리직 경력경쟁채용 최종 합격자 발표 및 채용후보자 등록 안내",
+   "org": "법무부",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400715",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400711",
+   "title": "(서류전형합격자발표)2026년 제5회 경찰병원 경력경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 경찰병원",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400711",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400710",
+   "title": "2026년 후반기 육군 일반군무원 경력경쟁채용 면접시험 계획 공고",
+   "org": "국방부 국군조직 육군",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400710",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400702",
+   "title": "국립괴산호국원 2026년 제2차 공무직 채용 서류합격자 발표 및 면접시험일정 공고",
+   "org": "국가보훈부 국립괴산호국원",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400702",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400701",
+   "title": "2026년 영양경찰서 무기계약직(청사방호) 최종합격자 공고",
+   "org": "경찰청 경상북도경찰청 영양경찰서",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400701",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400695",
+   "title": "(공고 2026-9호) 용인서부경찰서 무기계약직근로자(청사방호 공무직) 채용 최종 합격자 공고",
+   "org": "경찰청 경기도남부경찰청 용인서부경찰서",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400695",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400693",
+   "title": "울산중부경찰서 무기계약직(청사방호직) 채용 최종합격자 공고",
+   "org": "경찰청 울산광역시경찰청 울산중부경찰서",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400693",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400692",
+   "title": "국립5.18민주묘지관리소 조경실무관(공무직) 채용 서류전형 합격자 발표 및 면접시험 공고",
+   "org": "국가보훈부 국립5.18민주묘지관리소",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400692",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400691",
+   "title": "2026년 제1회 상주교도소 공무직근로자(조리원) 공개경쟁채용시험 최종합격자 발표 및 채용후보자 등록 공고",
+   "org": "법무부 대구지방교정청 상주교도소",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400691",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400689",
+   "title": "(제2026-127호) 국민권익위원회 기간제 근로자(사무보조) 채용 최종합격자 발표",
+   "org": "국민권익위원회",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400689",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400684",
+   "title": "[대구소년원]2026년도 제4회 대체인력(기간제근로자, 남성감호실무관) 최종합격자 발표 및 제출서류 안내",
+   "org": "법무부 대구소년원",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400684",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400683",
+   "title": "[대구소년원]2026년도 제1회 운전직(운전서기보) 공무원 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 대구소년원",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400683",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400652",
+   "title": "서울동대문경찰서 무기계약근로자(전기·시설직) 채용 최종 합격자 발표",
+   "org": "경찰청 서울특별시경찰청 서울동대문경찰서",
+   "posted": "2026-11-27",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400652",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400678",
+   "title": "외교부 영사안전콜센터 공무직 근로자(일반상담관, 통역상담관) 및 기간제 근로자(일반상담관) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "외교부",
+   "posted": "2026-11-26",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400678",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400650",
+   "title": "중부경찰서 무기계약직(청사방호) 최종합격자 발표",
+   "org": "경찰청 대전광역시경찰청 대전중부경찰서",
+   "posted": "2026-11-26",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400650",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400621",
+   "title": "[양주출입국·외국인사무소] 2026년도 제3회 공무직근로자(사무보조원) 채용(장애인 제한경쟁) 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "법무부 양주출입국.외국인사무소",
+   "posted": "2026-11-26",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400621",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400617",
+   "title": "2026년도 제1회 대전보호관찰소 기간제근로자(청소원) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "법무부 대전보호관찰소",
+   "posted": "2026-11-26",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400617",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400562",
+   "title": "2026년 영양경찰서 무기계약직(청사방호) 서류전형 합격자 및 면접시험 일정",
+   "org": "경찰청 경상북도경찰청 영양경찰서",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400562",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400557",
+   "title": "국가청렴권익교육원 공무직근로자[일반경비] 채용 서류전형 합격자 발표 및 면접시험 일정 안내(국가청렴권익교육원제2026-7호)",
+   "org": "국민권익위원회 국가청렴권익교육원",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400557",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400533",
+   "title": "[화성외국인보호소]2026년도 제13회 공무직근로자(보호경비대원)최종합격자 발표 및 채용후보자 등록안내",
+   "org": "법무부 화성외국인보호소",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400533",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400520",
+   "title": "(추가합격자발표) 2026년 법무부 인천보관찰소 보호직 9급 경력경쟁채용시험",
+   "org": "법무부 인천보호관찰소",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400520",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400506",
+   "title": "공소청 2026년도 제1차 공무직근로자(시설관리사) 채용시험 최종합격자 공고",
+   "org": "공소청",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400506",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400497",
+   "title": "(서울관, 추가합격자발표)법무부 보호직 9급 공무원 경력경쟁채용시험 추가합격자 발표 및 임용 제출 서류 안내",
+   "org": "법무부 서울보호관찰소",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400497",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400483",
+   "title": "광주북부경찰서 무기계약직근로자(청사방호) 채용 최종합격자 발표",
+   "org": "경찰청 광주경찰청 광주북부경찰서",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400483",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400480",
+   "title": "분당경찰서 공무직근로자(기간제 시설관리분야) 채용 최종 합격자 공고",
+   "org": "경찰청 경기도남부경찰청 분당경찰서",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400480",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400471",
+   "title": "2026년도 제1회 대전지방공소청 공무직근로자(사무원) 채용시험 최종합격자 및 예비합격자 명단 공고",
+   "org": "공소청 대전광역공소청 대전지방공소청",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400471",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400464",
+   "title": "(제2026-122호) 국민권익위원회 공무직 근로자(안건검토) 채용 최종합격자 발표",
+   "org": "국민권익위원회",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400464",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400461",
+   "title": "서울경찰청 3기동단 공무직 무기직(시설관리) 최종 합격자 공고문",
+   "org": "경찰청 서울특별시경찰청 기동단 3기동대",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400461",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400401",
+   "title": "[공군 제11전투비행단] 공무직근로자(청소관리원) 채용 최종 합격자 공고",
+   "org": "국방부 국군조직 공군 공군제11전투비행단",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400401",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400395",
+   "title": "친일반민족행위자재산조사위원회 기간제근로자 채용 최종합격자 공고",
+   "org": "법무부 친일반민족행위자재산조사위원회설립준비단",
+   "posted": "2026-11-25",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400395",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400451",
+   "title": "(공고문) 용인서부경찰서 청사방호직(무기계약직) 서류전형 합격자 및 면접시험 일정",
+   "org": "경찰청 경기도남부경찰청 용인서부경찰서",
+   "posted": "2026-11-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400451",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400379",
+   "title": "2026년 1회 서울소년분류심사원 유급강사 위촉 최종 합격자 명단 및 서류제출 안내",
+   "org": "법무부 서울소년분류심사원",
+   "posted": "2026-11-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400379",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400357",
+   "title": "[광주보호관찰소 순천지소] 2026년도 제1회 공무직(사무원) 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 광주보호관찰소 순천지소",
+   "posted": "2026-11-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400357",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400345",
+   "title": "광주남부경찰서 무기계약직 근로자(청사방호) 최종합격자 공고",
+   "org": "경찰청 광주경찰청 광주남부경찰서",
+   "posted": "2026-11-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400345",
+   "src": "나라일터"
+  },
+  {
+   "id": "se:470964",
+   "title": "서울특별시 어린이병원 임기제공무원(행동치료사 9급) 서류전형 결과 발표 및 면접시험 공고",
+   "org": "서울특별시 원무과",
+   "posted": "2026-11-24",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470964",
+   "src": "서울시"
+  },
+  {
+   "id": "ng:400316",
+   "title": "울산동부경찰서 청사방호 최종합격자 공고(공고용)",
+   "org": "경찰청 울산광역시경찰청 울산동부경찰서",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400316",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400279",
+   "title": "26-3차 육군 전문군무경력관 및 일반임기제군무원 채용 최종 합격자 공고",
+   "org": "국방부 국군조직 육군 육군본부",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400279",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400265",
+   "title": "서울경찰청 3기동단 무기계약직(시설관리) 서류합격자 및 면접일정 공고",
+   "org": "경찰청 서울특별시경찰청 기동단 3기동대",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400265",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400261",
+   "title": "2026년 제3회 전문경력관 나군(자동차정비) 경력경쟁채용시험 서류전형 합격자 발표 및 면접일정 안내",
+   "org": "법무부 서울지방교정청 화성직업훈련교도소",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400261",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400257",
+   "title": "[서울구치소] 2026년 제1회 한시임기제공무원(8호, 간호직) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록 일정 공고",
+   "org": "법무부 서울지방교정청 서울구치소",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400257",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400228",
+   "title": "2026년도 제1회 대구지방공소청 김천지청 공무직근로자(속기사) 경력경쟁채용시험 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "공소청 대구광역공소청 대구지방공소청 김천지청",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400228",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400226",
+   "title": "(최종합격자발표 )2026년 제1차 의정부지방공소청 고양지청 공무직근로자(환경관리사) 채용시험",
+   "org": "공소청 서울광역공소청 의정부지방공소청 고양지청",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400226",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400216",
+   "title": "(제2026-121호) 국민권익위원회 기간제 근로자(사무보조) 채용 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "국민권익위원회",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400216",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400209",
+   "title": "(제2026-119호) 국민권익위원회 일반임기제 6급 공무원(노무행정) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록 안내",
+   "org": "국민권익위원회",
+   "posted": "2026-11-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400209",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400191",
+   "title": "2026년 대구동부경찰서 청사방호 무기계약직 채용 서류심사 합격자 및 면접심사 일정 공고",
+   "org": "경찰청 대구광역시경찰청 대구동부경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400191",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400176",
+   "title": "2026년 국립특수교육원 국가직공무원(운전서기보) 경력경쟁채용시험 서류전형 합격자 및 면접시험 공고",
+   "org": "교육부 국립특수교육원",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400176",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400171",
+   "title": "2026년 대구수성경찰서 청사방호 무기계약직 근로자 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 대구광역시경찰청 대구수성경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400171",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400144",
+   "title": "(추가 합격자발표) 국가보훈부 행정7급 일반임기제(노무사) 경력경쟁채용 추가합격자 공고",
+   "org": "국가보훈부",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400144",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400142",
+   "title": "[인천출입국·외국인청] 2026년도 제6회 공무직근로자(보호계호요원) 채용 서류전형 합격자 발표 및 면접시험 공고문",
+   "org": "법무부 인천출입국.외국인청",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400142",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400138",
+   "title": "2026년 대구북부경찰서 청사방호 무기계약직 근로자 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 대구광역시경찰청 대구북부경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400138",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400132",
+   "title": "2026년 제1회 기간제근로자(사무원 육아휴직 대체인력) 채용시험 최종합격자 공고",
+   "org": "공소청 광주광역공소청 제주지방공소청",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400132",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400118",
+   "title": "[서울보호관찰소] 2026년도 제3회 서울보호관찰소 기간제근로자(사무보조원) 채용 추가합격자 발표 및 채용관련 서류 제출 안내",
+   "org": "법무부 서울보호관찰소",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400118",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400112",
+   "title": "2026년 대구성서서 무기계약직(청사방호) 채용 서류심사 합격자 및 면접 일정 공고",
+   "org": "경찰청 대구광역시경찰청 대구성서경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400112",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400111",
+   "title": "인천미추홀경찰서 무기계약직(시설관리) 서류전형 합격자 및 면접심사 공고",
+   "org": "경찰청 인천광역시경찰청 인천미추홀경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400111",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400102",
+   "title": "2026년도 제1회 춘천지방공소청 영월지청 공무직근로자(사무원) 경력경쟁채용시험 서류전형 합격자 명단 및 면접시험 공고",
+   "org": "공소청 서울광역공소청 춘천지방공소청 영월지청",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400102",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400093",
+   "title": "2026년 대구달성경찰서 청사방호직 무기계약근로자 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "경찰청 대구광역시경찰청 대구달성경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400093",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400090",
+   "title": "서울남부지방공소청 2026년도 제2회 공무직근로자(사무원) 채용시험 최종합격자 공고",
+   "org": "공소청 서울광역공소청 서울남부지방공소청",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400090",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400089",
+   "title": "[부산교도소] 제1회 한시임기제공무원(8호, 간호직) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록 공고",
+   "org": "법무부 대구지방교정청 부산교도소",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400089",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400087",
+   "title": "국립이천호국원 공무직 근로자 채용 서류전형 합격자 및 면접시험 공고(경비실무관)",
+   "org": "국가보훈부 국립이천호국원",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400087",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400083",
+   "title": "[청주소년원] 2026년 제3회 청주소년원 공무직 근로자(감호실무관) 채용 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 청주소년원",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400083",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400076",
+   "title": "2026년도 제2회 법무부 서울소년분류심사원 공무직 근로자 (사무보조) 최종 합격자 명단 발표",
+   "org": "법무부 서울소년분류심사원",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400076",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400074",
+   "title": "(제2026-120호) 국민권익위원회 공무직 근로자(안건검토) 채용 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "국민권익위원회",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400074",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400021",
+   "title": "서울동대문경찰서 무기계약근로자(전기·시설직) 채용 1차 서류전형 합격자 발표",
+   "org": "경찰청 서울특별시경찰청 서울동대문경찰서",
+   "posted": "2026-11-20",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400021",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400184",
+   "title": "사회서비스자원과 기간제 근로자 서류전형합격자 및 면접시험계획 공고",
+   "org": "보건복지부",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400184",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400044",
+   "title": "[화성외국인보호소]2026년도 제13회 공무직근로자(보호경비대원)채용 서류전형 합격자 발표 및 면접시험 공고문",
+   "org": "법무부 화성외국인보호소",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400044",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:400026",
+   "title": "서울강동경찰서 기간제 근로자(전기,시설) 최종합격자 알림",
+   "org": "경찰청 서울특별시경찰청 서울강동경찰서",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400026",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308997",
+   "title": "2026년 제1회 의정부지방공소청 장애인 공무직근로자(사무원) 채용 최종합격자 발표",
+   "org": "공소청 서울광역공소청 의정부지방공소청",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308997",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308977",
+   "title": "분당경찰서 26년 기간제근로자(시설관리 분야) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 경기도남부경찰청 분당경찰서",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308977",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308970",
+   "title": "울산중부경찰서 하반기 무기계약직(청사방호) 채용 서류전형 합격자 발표 및 면접평가 일정 공고",
+   "org": "경찰청 울산광역시경찰청 울산중부경찰서",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308970",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308965",
+   "title": "[상주교도소] 2026년 제1회 공무직근로자(조리원) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "법무부 대구지방교정청 상주교도소",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308965",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308918",
+   "title": "(합격자발표)2026년도 제1회 창원지방검찰청 진주지청 공무직근로자(시설관리사) 최종합격자 공고 및 등록 안내",
+   "org": "공소청 부산광역공소청 창원지방공소청 진주지청",
+   "posted": "2026-11-19",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308918",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308933",
+   "title": "중부경찰서 무기계약직(청사방호) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 대전광역시경찰청 대전중부경찰서",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308933",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308920",
+   "title": "경인지방병무청 의료기술서기보(방사선사) 경력경쟁채용 서류전형 합격자 발표 및 면접시험 일정 등 공고",
+   "org": "병무청 경인지방병무청",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308920",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308915",
+   "title": "서울지방병무청 공무직 근로자(복무지도관) 최종 합격자 공고",
+   "org": "병무청 서울지방병무청",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308915",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308900",
+   "title": "광주광역공소청 2026년도 제1차 청원경찰 경력경쟁채용 서류전형 합격자 명단 및 체력검정 면접시험 일정 공고",
+   "org": "공소청 광주광역공소청",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308900",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308891",
+   "title": "서울강동경찰서 기간제 근로자(전기,시설관리) 서류전형 합격자 결과 및 면접시험 일정 알림",
+   "org": "경찰청 서울특별시경찰청 서울강동경찰서",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308891",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308889",
+   "title": "[경북북부제3교도소] 2026년도 제3회 공무직 근로자(조리원) 채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 대구지방교정청 경북북부제3교도소",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308889",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308873",
+   "title": "2026년도 제1회 일반직공무원(공업서기보, 전기) 경력경쟁채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "법무부 서울지방교정청 여주교도소",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308873",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308865",
+   "title": "강원경찰청 공무직 근로자(117학교폭력신고센터) 채용 최종합격자 공고",
+   "org": "경찰청 강원특별자치도경찰청 생활안전부",
+   "posted": "2026-11-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308865",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308823",
+   "title": "[광주보호관찰소] 2026년 제1회 일반직공무원(운전서기보) 경력경쟁채용시험 최종합격자 발표",
+   "org": "법무부 광주보호관찰소",
+   "posted": "2026-11-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308823",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308819",
+   "title": "병무청 일반임기제(전산주사보) 서류전형 합격자 발표 및 면접시험 안내",
+   "org": "병무청",
+   "posted": "2026-11-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308819",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308759",
+   "title": "(제2026-118호) 국민권익위원회 일반직 6급 공무원(부패조사, 민원조사) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록 안내",
+   "org": "국민권익위원회",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308759",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308713",
+   "title": "광주북부경찰서 무기계약직근로자(청사방호) 서류전형 합격자 및 면접 시험 일정 공고",
+   "org": "경찰청 광주경찰청 광주북부경찰서",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308713",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308638",
+   "title": "[대구소년원]2026년도 제4회 대체인력(기간제근로자, 남성감호실무관) 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 대구소년원",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308638",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308631",
+   "title": "2026년 제1회 서울소년분류심사원 유급강사(민주시민교육) 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "법무부 서울소년분류심사원",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308631",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308628",
+   "title": "[부산출입국·외국인청] 2026년 제 1회 한시임기제공무원 9호(방호) 경력경쟁채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "법무부 부산출입국.외국인청",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308628",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308624",
+   "title": "[범죄예방정책국] 법무부 보호직 9급 공무원 경력경쟁채용시험 최종합격자 발표",
+   "org": "법무부",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308624",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308620",
+   "title": "[서울보호관찰소] 2026년도 제3회 서울보호관찰소 기간제근로자(사무보조원) 채용 최종합격자 발표 및 채용관련 서류 제출 안내",
+   "org": "법무부 서울보호관찰소",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308620",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308618",
+   "title": "법무부 대변인실 공무직 근로자(영상PD, 작가) 채용시험 서류전형 합격자 발표 및 면접시험 계획 공고",
+   "org": "법무부",
+   "posted": "2026-11-16",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308618",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308563",
+   "title": "2026년 강원경찰청 방호직 주무관(무기계약직) 서류합격자 및 면접일정 알림",
+   "org": "경찰청 강원특별자치도경찰청",
+   "posted": "2026-11-13",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308563",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308446",
+   "title": "서울남부지방공소청 2026년도 제2회 공무직근로자(사무원) 채용시험 서류전형 합격자 및 면접전형 안내 공고",
+   "org": "공소청 서울광역공소청 서울남부지방공소청",
+   "posted": "2026-11-13",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308446",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308438",
+   "title": "[안동교도소] 2026년 제4회 일반직공무원(공업서기보, 전기) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록안내",
+   "org": "법무부 대구지방교정청 안동교도소",
+   "posted": "2026-11-13",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308438",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308432",
+   "title": "광주남부경찰서 무기계약근로자(청사방호) 서류 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 광주경찰청 광주남부경찰서",
+   "posted": "2026-11-13",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308432",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308403",
+   "title": "2026년도 제1회 전주지방공소청 공무직근로자(환경관리사) 채용 최종·예비 합격자 명단 공고",
+   "org": "공소청 광주광역공소청 전주지방공소청",
+   "posted": "2026-11-13",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308403",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308322",
+   "title": "울산동부경찰서 하반기 무기계약직(방호) 서류전형 합격자 발표 및 면접 일정",
+   "org": "경찰청 울산광역시경찰청 울산동부경찰서",
+   "posted": "2026-11-12",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308322",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308280",
+   "title": "경기북부병무지청 의료기술직공무원 경력경쟁채용 최종합격자 공고",
+   "org": "병무청 경인지방병무청 경기북부병무지청",
+   "posted": "2026-11-12",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308280",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308279",
+   "title": "전북지방병무청 간호조무직공무원 경력경쟁채용 최종합격자 공고",
+   "org": "병무청 전북지방병무청",
+   "posted": "2026-11-12",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308279",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308278",
+   "title": "[서울구치소] 2026년 제1회 한시임기제공무원(8호, 간호직) 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 서울지방교정청 서울구치소",
+   "posted": "2026-11-12",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308278",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308264",
+   "title": "2026년도 제1회 대전지방공소청 공무직근로자(사무원) 채용시험 서류전형 합격자 명단 및 면접시험 계획 공고",
+   "org": "공소청 대전광역공소청 대전지방공소청",
+   "posted": "2026-11-12",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308264",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308236",
+   "title": "2026년 제2회 서울소년분류심사원 공무직근로자(사무보조) 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "법무부 서울소년분류심사원",
+   "posted": "2026-11-12",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308236",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308198",
+   "title": "[청주외국인보호소]2026년도 제3회 공무직근로자(보호경비대원) 최종합격자 발표 및 채용후보자 등록 안내",
+   "org": "법무부 청주외국인보호소",
+   "posted": "2026-11-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308198",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308174",
+   "title": "공소청 2026년도 제1차 공무직근로자(시설관리사) 채용 서류전형 합격자 및 면접시험 공고",
+   "org": "공소청",
+   "posted": "2026-11-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308174",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308157",
+   "title": "2026년 제1회 의정부지방공소청 장애인 공무직근로자(사무원) 채용 서류전형 합격자 발표 및 면접공고",
+   "org": "공소청 서울광역공소청 의정부지방공소청",
+   "posted": "2026-11-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308157",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308150",
+   "title": "경기도남부경찰청 용인체력단련장 기간제근로자 최종합격자 공고",
+   "org": "경찰청 경기도남부경찰청",
+   "posted": "2026-11-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308150",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308137",
+   "title": "병무청 사회복무연수센터 공무직근로자(시설 건축) 최종 합격자 발표",
+   "org": "병무청 사회복무연수센터",
+   "posted": "2026-11-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308137",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308065",
+   "title": "강원경찰청 공무직 근로자(무기직,117센터) 채용 서류심사 합격자 및 면접심사 일정 공고",
+   "org": "경찰청 강원특별자치도경찰청 생활안전부",
+   "posted": "2026-11-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308065",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:308036",
+   "title": "친일반민족행위자재산조사위원회 기간제근로자 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "법무부 친일반민족행위자재산조사위원회설립준비단",
+   "posted": "2026-11-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308036",
+   "src": "나라일터"
+  },
+  {
+   "id": "se:470016",
+   "title": "서울특별시 어린이병원 임기제공무원(소아청소년과전문의, 물리,심리치료사, 의료수가심사요원) 최종합격자 공고",
+   "org": "서울특별시 원무과",
+   "posted": "2026-11-10",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470016",
+   "src": "서울시"
+  },
+  {
+   "id": "ng:307987",
+   "title": "(서류전형합격자발표)2026년 제8회 경찰병원 공무직[무기계약직]채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 경찰병원",
+   "posted": "2026-11-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307987",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307955",
+   "title": "2026년 후반기 육군 일반군무원 경력경쟁채용 서류전형 합격자 발표 및 제출서류 안내",
+   "org": "국방부 국군조직 육군",
+   "posted": "2026-11-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307955",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307948",
+   "title": "국립대한민국임시정부기념관 공무직(시설관리원) 채용 면접심사 합격자 발표 및 등록일정 안내 공고",
+   "org": "국가보훈부 국립대한민국임시정부기념관",
+   "posted": "2026-11-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307948",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307920",
+   "title": "(서류전형 합격자 발표 및 면접일정 공고 )2026년 제1차 의정부지방공소청 고양지청 공무직근로자(환경관리사) 채용시험",
+   "org": "공소청 서울광역공소청 의정부지방공소청 고양지청",
+   "posted": "2026-11-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307920",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307878",
+   "title": "(합격자발표) 국가보훈부 행정7급 일반임기제(노무사) 경력경쟁채용 최종합격자 공고",
+   "org": "국가보훈부",
+   "posted": "2026-11-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307878",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307764",
+   "title": "(합격자발표)2026년도 제1회 창원지방검찰청 진주지청 공무직근로자(시설관리사)채용 시험 서류전형 합격자 및 면접시험 공고",
+   "org": "공소청 부산광역공소청 창원지방공소청 진주지청",
+   "posted": "2026-11-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307764",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307739",
+   "title": "2026년도 제1회 전주지방공소청 공무직근로자(환경관리사) 채용 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "공소청 광주광역공소청 전주지방공소청",
+   "posted": "2026-11-06",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307739",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307731",
+   "title": "(추가합격자발표) 2026년 제7회 경찰병원 공무직[무기계약직] 채용 추가합격자 발표 공고",
+   "org": "경찰청 경찰병원",
+   "posted": "2026-11-06",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307731",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307726",
+   "title": "국방부 6급 공무원(변호사) 경력경쟁채용시험 최종합격자 공고",
+   "org": "국방부",
+   "posted": "2026-11-06",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307726",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307722",
+   "title": "[서울보호관찰소] 2026년도 제2회 서울보호관찰소 기간제근로자(라디오 및 방송 제작) 채용 추가합격자 발표 및 채용관련 서류 제출 안내",
+   "org": "법무부 서울보호관찰소",
+   "posted": "2026-11-06",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307722",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307708",
+   "title": "서울경찰청 3기동단 공무직 무기직(시설관리) 최종 합격자 공고문",
+   "org": "경찰청 서울특별시경찰청 기동단 3기동대",
+   "posted": "2026-11-06",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307708",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307699",
+   "title": "[부산교도소] 2026년 제1회 한시임기제공무원(8호, 간호직) 채용 서류전형 합격자 발표 및 면접전형 공고",
+   "org": "법무부 대구지방교정청 부산교도소",
+   "posted": "2026-11-06",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307699",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307674",
+   "title": "2026년도 출입국관리직 경력경쟁채용 실기시험 합격자 공고(무도)",
+   "org": "법무부",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307674",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307653",
+   "title": "2026년 한국법무보호복지공단 울산지부 심리상담직(육아휴직대체직) 최종합격자 발표 공고",
+   "org": "한국법무보호복지공단",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307653",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307641",
+   "title": "경인지방병무청 한시임기제9호(일반행정) 채용 최종합격자 공고",
+   "org": "병무청 경인지방병무청",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307641",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307623",
+   "title": "2026년도 제1회 기간제근로자(사무원 육아휴직 대체인력) 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "공소청 광주광역공소청 제주지방공소청",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307623",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307600",
+   "title": "보건복지부 일반임기제 공무원(디지털소통팀) 경력경쟁채용시험 최종합격자 공고",
+   "org": "보건복지부",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307600",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307592",
+   "title": "(합격자발표) 국가보훈부 전문임기제 다급(디지털소통팀) 경력경쟁채용 최종합격자 공고",
+   "org": "국가보훈부",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307592",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307587",
+   "title": "서울동작경찰서 기간제근로자[시설관리] 채용 최종합격자 선발 결과 공고",
+   "org": "경찰청 서울특별시경찰청 서울동작경찰서",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307587",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307562",
+   "title": "[청주소년원] 2026년 제2회 공무직 근로자(감호실무관) 채용시험 최종합격자 발표 및 채용계약서류 제출 안내",
+   "org": "법무부 청주소년원",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307562",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307555",
+   "title": "창원교도소 공무직근로자(조리원) 최종합격자 발표 공고",
+   "org": "법무부 대구지방교정청 창원교도소",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307555",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:306929",
+   "title": "청주상당경찰서 환경미화 공무직 무기계약 근로자 면접 시험 합격자 공고",
+   "org": "경찰청 충청북도경찰청 청주상당경찰서",
+   "posted": "2026-11-05",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=306929",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307515",
+   "title": "서울강동경찰서 무기계약직 근로자(전기, 시설) 최종합격자 결과 안내",
+   "org": "경찰청 서울특별시경찰청 서울강동경찰서",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307515",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307513",
+   "title": "서울경찰청 3기동단 무기계약직(시설관리) 서류합격자 및 면접일정 공고",
+   "org": "경찰청 서울특별시경찰청 기동단 3기동대",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307513",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307512",
+   "title": "2026년 제5회 국립부곡병원 의무직 공무원 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 공고",
+   "org": "보건복지부 국립부곡병원",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307512",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307508",
+   "title": "(최종합격자발표)영덕경찰수련원 무기계약 근로자(환경미화) 채용 공고",
+   "org": "경찰청 경상북도경찰청 영덕경찰서",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307508",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307507",
+   "title": "[청주외국인보호소]2026년도 제3회 공무직근로자(경비대원)서류전형 합격자 발표 및 면접시험 공고",
+   "org": "법무부 청주외국인보호소",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307507",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307501",
+   "title": "국립대한민국임시정부기념관 공무직(시설관리원) 채용 서류심사 합격자 발표 및 면접일정 공고",
+   "org": "국가보훈부 국립대한민국임시정부기념관",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307501",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307485",
+   "title": "원주경찰서 무기계약근로자(청사방호) 채용 최종합격자 공고",
+   "org": "경찰청 강원특별자치도경찰청 원주경찰서",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307485",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307466",
+   "title": "서울지방병무청 청원경찰 채용 추가합격자 공고",
+   "org": "병무청 서울지방병무청",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307466",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307458",
+   "title": "(합격자발표, 일정변경)법무부 출입국관리직 7급 경력경쟁채용시험 서류전형 합격자 및 면접시험 일정(변경) 공고",
+   "org": "법무부",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307458",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307453",
+   "title": "2026년 해양경찰교육원 연구직공무원(장애인 포함) 채용 서류전형 합격자 명단 및 면접시험 일정 공고문",
+   "org": "해양경찰청 해양경찰교육원",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307453",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:307317",
+   "title": "경기도남부경찰청 5기동대 환경미화(무기계약직)채용 최종 합격자 공고",
+   "org": "경찰청 경기도남부경찰청 경기기동대",
+   "posted": "2026-11-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307317",
+   "src": "나라일터"
+  }
+ ]
 }
