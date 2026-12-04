@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-04T10:06:20+09:00",
-  "hash": "2d5ab39f738e133f1ada98aec15926aa387dda03",
+  "saved_at": "2026-12-04T12:02:00+09:00",
+  "hash": "d111b3ce40c97f10174c8feef864ad6b45f9f1ba",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,71 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401274",
+   "key": "nara|대구소년원2026년제8회유급강사과학위촉공고|법무부대구소년원|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[대구소년원]2026년 제8회 유급강사(과학) 위촉 공고",
+   "org": "법무부 대구소년원",
+   "org_type": "국가",
+   "posted": "2026-12-04",
+   "start": "2026-12-10",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "유급강사 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대구광역시 북구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "소년원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "대구소년원 공고 제2026-37호…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401274",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401274"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제8회 유급강사(과학) 위촉 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9C%A0%EA%B8%89%EA%B0%95%EC%82%AC%28%EA%B3%BC%ED%95%99%29+%EC%9C%84%EC%B4%89+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=7562740100707004&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EC%86%8C%EB%85%84%EC%9B%90"
+    },
+    {
+     "name": "2026년 제8회 유급강사(과학) 위촉 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9C%A0%EA%B8%89%EA%B0%95%EC%82%AC%28%EA%B3%BC%ED%95%99%29+%EC%9C%84%EC%B4%89+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=8462740100440549&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EC%86%8C%EB%85%84%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T12:01:21+09:00",
+   "updated": "2026-12-04T12:01:21+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401239",
    "key": "nara|청주소년원2026년제1회청주소년원전문경력관나군직업훈련교사제과제빵경력경쟁채용공고|법무부청주소년원|2026-12-14",
@@ -2090,6 +2155,84 @@
    "closed": false
   },
   {
+   "id": "ng:400780",
+   "key": "nara|2026년제30차충남사회서비스원본부기간제직원공개채용공고|충남사회서비스원|2026-12-08",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제30차 충남사회서비스원 본부 기간제 직원 공개채용 공고",
+   "org": "충남사회서비스원",
+   "org_type": "공공",
+   "posted": "2026-11-28",
+   "start": "2026-12-08",
+   "deadline": "2026-12-08",
+   "deadline_time": null,
+   "grade": "사무직 6급(주임)상당 육아휴직 대체인력 5명 상담직 6급(주임) 상당 육아휴직 대체인력 1명 공무직(사회심리적 외상지원사업) 육아휴직 대체인력 1명 상담직 6급 상당(도 특화사업, 직업역랑강화 전담인력) 4명 사무직 6급 상당(긴급돌봄지원사업 전담인력) 1명",
+   "grades": [
+    "6급",
+    "6급 상당",
+    "긴급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청남도 천안시, 충청남도 예산군",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "청소년상담사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년 제30차 충남사회서비스원 본부 기간제 직원 공개채용 공고.pdf」",
+     "text": "…1. “청소년 관련 분야”란 상담학, 교육학, 심리학, 사회복지(사업)학, 청…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 제30차 충남사회서비스원 본부 기간제 직원 공개채용 공고.pdf」",
+     "text": "…1. “청소년 관련 분야”란 상담학, 교육학, 심리학, 사회복지(사업)학,…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400780",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400780"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제30차 충남사회서비스원 본부 기간제 직원 공개채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C30%EC%B0%A8+%EC%B6%A9%EB%82%A8%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90+%EB%B3%B8%EB%B6%80+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%9B%90+%EA%B3%B5%EA%B0%9C%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=6101258100091171&saveGbn=employ%2Fkhj5057"
+    },
+    {
+     "name": "응시원서 등(서식).hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1%28%EC%84%9C%EC%8B%9D%29.hwp&uuid=7081258100721928&saveGbn=employ%2Fkhj5057"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T12:01:54+09:00",
+   "updated": "2026-12-04T12:01:54+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
    "id": "ng:400705",
    "key": "nara|2026년제2회공업직공업서기공무원경력경쟁채용시험공고|법무부국립법무병원|2026-12-07",
    "src": [
@@ -3533,6 +3676,84 @@
    "closed": false
   },
   {
+   "id": "ng:400205",
+   "key": "nara|경기도사회서비스원2026년제7차직원공개채용공고|경기도사회서비스원|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "경기도사회서비스원 2026년 제7차 직원 공개채용 공고",
+   "org": "경기도사회서비스원",
+   "org_type": "공공",
+   "posted": "2026-11-20",
+   "start": "2026-11-20",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "임기제 다급 1명 임기제 다급 1명 임기제 다급 1명",
+   "grades": [
+    "임기제 다급"
+   ],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 수원시",
+   "types": [
+    "임기제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "청소년상담사",
+    "전문상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년 제7차 직원 공개채용 공고문.pdf」",
+     "text": "…의사, 간호사, 간호조무사, 요양보호사, 평생교육사, 청소년상담사, 청소년지도사, 장애인재활상담사,…"
+    },
+    {
+     "where": "공고문 「2026년 제7차 직원 공개채용 공고문.pdf」",
+     "text": "…*해당분야 자격증: 공인학회 전문상담사 2급 이상(한국연구재단에 등록된…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400205",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400205"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제7차 직원 공개채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C7%EC%B0%A8+%EC%A7%81%EC%9B%90+%EA%B3%B5%EA%B0%9C%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=9511405180847245&saveGbn=employ%2F%EC%9E%AC%EB%8B%A8%EB%B2%95%EC%9D%B8+%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90"
+    },
+    {
+     "name": "증빙서류 제출방법시 유의사항.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A6%9D%EB%B9%99%EC%84%9C%EB%A5%98+%EC%A0%9C%EC%B6%9C%EB%B0%A9%EB%B2%95%EC%8B%9C+%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD.pdf&uuid=0421505180396965&saveGbn=employ%2F%EC%9E%AC%EB%8B%A8%EB%B2%95%EC%9D%B8+%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90"
+    },
+    {
+     "name": "응시원서 접수(경기도사회서비스원 채용사이트).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EC%A0%91%EC%88%98%28%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90+%EC%B1%84%EC%9A%A9%EC%82%AC%EC%9D%B4%ED%8A%B8%29.hwpx&uuid=1201505180275843&saveGbn=employ%2F%EC%9E%AC%EB%8B%A8%EB%B2%95%EC%9D%B8+%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T12:01:55+09:00",
+   "updated": "2026-12-04T12:01:55+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
    "id": "ng:400175",
    "key": "nara|2027년대구광역시남구우리마을교육나눔사업육아휴직대체인력기간제근로자채용공고|대구광역시남구|2026-12-04",
    "src": [
@@ -4222,8 +4443,48 @@
    "src": "나라일터"
   },
   {
+   "id": "ng:401286",
+   "title": "정부청사관리본부 대체 기간제 근로자(청사안내원) 수시채용 면접시험 합격자 및 제출서류 안내 공고",
+   "org": "행정안전부 정부청사관리본부",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401286",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401278",
+   "title": "기간제 근로자(전문조사관, 사무보조) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "10.29이태원참사진상규명과재발방지를위한특별조사위원회",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401278",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401276",
+   "title": "2026년도 제1회 대구광역공소청 공무직근로자(환경관리사) 채용시험 서류전형 합격자 명단 및 면접시험 일정 공",
+   "org": "공소청 대구광역공소청",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401276",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401272",
+   "title": "[김천소년교도소] 2026년 제2회 일반임기제공무원(시간선택제일반임기제, 의사) 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 대구지방교정청 김천소년교도소",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401272",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401260",
+   "title": "[양주출입국 ·외국인사무소] 2026년 제3회 공무직근로자(사무보조원, 장애인 제한경쟁) 채용 최종 합격자 발표 및 채용 일정 등록 공고",
+   "org": "법무부 양주출입국.외국인사무소",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401260",
+   "src": "나라일터"
+  },
+  {
    "id": "ng:401184",
-   "title": "영등포경찰서 기간제 근로자[시설분야] 채용 서류전형 합격자 및 면접일정 공지",
+   "title": "영등포경찰서 기간제 근로자[시설분야] 채용 서류전형 합격자 및 면접일정 공지(수정)",
    "org": "경찰청 서울특별시경찰청 서울영등포경찰서",
    "posted": "2026-12-03",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401184",
