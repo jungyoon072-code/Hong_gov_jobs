@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-04T12:02:00+09:00",
+ "generated_at": "2026-12-04T14:01:44+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 250
+   "rows": 260
   },
   "서울시": {
    "ok": true,
-   "rows": 21
+   "rows": 22
   },
   "경기도": {
    "ok": true,
@@ -19,17 +19,17 @@
  "messages": [
   {
    "level": "info",
-   "text": "확인할 공고가 9건 남아 다음 실행들에서 이어서 확인합니다."
+   "text": "확인할 공고가 1건 남아 다음 실행들에서 이어서 확인합니다."
   }
  ],
- "queue_left": 9,
- "checked": 28,
- "downloaded": 22,
- "new_items": 3,
- "new_rows": 33,
- "requests": 82,
- "duration_sec": 73,
+ "queue_left": 1,
+ "checked": 13,
+ "downloaded": 13,
+ "new_items": 2,
+ "new_rows": 12,
+ "requests": 61,
+ "duration_sec": 59,
  "first_run": false,
  "rescan": false,
- "items": 61
+ "items": 63
 }

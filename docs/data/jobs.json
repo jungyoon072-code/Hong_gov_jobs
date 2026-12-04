@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-04T12:02:00+09:00",
-  "hash": "d111b3ce40c97f10174c8feef864ad6b45f9f1ba",
+  "saved_at": "2026-12-04T14:01:44+09:00",
+  "hash": "6ea3bfe74b21178f6e107b873d01b9b2aa71d935",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,133 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401304",
+   "key": "nara|한국교육환경보호원직원채용재공고학생정신건강증진정책지원기관사업|재단법인한국교육환경보호원|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "한국교육환경보호원 직원 채용 재공고(학생정신건강증진 정책지원기관 사업)",
+   "org": "재단법인한국교육환경보호원",
+   "org_type": "공공",
+   "posted": "2026-12-04",
+   "start": "2026-12-04",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "기간제근로자 2명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청북도 청주시 흥덕구",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강",
+    "마음건강"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "한국교육환경보호원은 교육부에서 「학교보건법」제16조의 2에 따라 지정한 학생정신건강증진 정책지원기관으로서 학생의 정신건강 증진을 위한 국정과제 및 정책 수립을 지원하고 마음건강 증진을 위한 다양한 사업을 수행…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401304",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401304"
+    }
+   ],
+   "files": [
+    {
+     "name": "(2026. 12. 4.) KEEPA 직원 채용 재공고문 등.zip",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026.+12.+4.%29+KEEPA+%EC%A7%81%EC%9B%90+%EC%B1%84%EC%9A%A9+%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8+%EB%93%B1.zip&uuid=4475449130178657&saveGbn=employ%2F%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%ED%99%98%EA%B2%BD%EB%B3%B4%ED%98%B8%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T14:01:21+09:00",
+   "updated": "2026-12-04T14:01:21+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401302",
+   "key": "nara|2027년영등포구소나무센터상담원초단시간근로자채용공고|서울특별시영등포구|2026-12-11",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년 영등포구 소나무센터 상담원(초단시간 근로자) 채용 공고",
+   "org": "서울특별시 영등포구",
+   "org_type": "지자체",
+   "posted": "2026-12-04",
+   "start": "2026-12-07",
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "초단시간 근로자 2명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 영등포구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2027년 영등포구 소나무센터 상담원(초단시간 근로자) 채용과 관련하여 아래와 같이 게재 하고자 합니다.…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401302",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401302"
+    }
+   ],
+   "files": [
+    {
+     "name": "★2027년 영등포구 소나무센터 상담원(초단시간 근로자) 채용공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E2%98%852027%EB%85%84+%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC+%EC%86%8C%EB%82%98%EB%AC%B4%EC%84%BC%ED%84%B0+%EC%83%81%EB%8B%B4%EC%9B%90%28%EC%B4%88%EB%8B%A8%EC%8B%9C%EA%B0%84+%EA%B7%BC%EB%A1%9C%EC%9E%90%29+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.hwpx&uuid=5882543130948951&saveGbn=employ%2Fchs6225"
+    },
+    {
+     "name": "★제출서류(응시원서 등).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E2%98%85%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1%29.hwpx&uuid=7722543130023679&saveGbn=employ%2Fchs6225"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T14:01:20+09:00",
+   "updated": "2026-12-04T14:01:20+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401274",
    "key": "nara|대구소년원2026년제8회유급강사과학위촉공고|법무부대구소년원|2026-12-14",
@@ -4480,6 +4607,14 @@
    "org": "법무부 양주출입국.외국인사무소",
    "posted": "2026-12-04",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401260",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401298",
+   "title": "[부산교도소] 2026년 제1회 공무직 근로자(조리원) 채용시험 서류전형 합격자 발표 및 면접전형 일정 공고",
+   "org": "법무부 대구지방교정청 부산교도소",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401298",
    "src": "나라일터"
   },
   {
