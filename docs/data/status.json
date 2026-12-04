@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-05T00:01:33+09:00",
+ "generated_at": "2026-12-05T02:01:22+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 300
+   "rows": 217
   },
   "서울시": {
    "ok": true,
-   "rows": 24
+   "rows": 18
   },
   "경기도": {
    "ok": true,
@@ -22,8 +22,8 @@
  "downloaded": 0,
  "new_items": 0,
  "new_rows": 0,
- "requests": 38,
- "duration_sec": 41,
+ "requests": 31,
+ "duration_sec": 23,
  "first_run": false,
  "rescan": false,
  "items": 66
