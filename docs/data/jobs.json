@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-04T09:07:20+09:00",
-  "hash": "8d0ebd35e78dad03e80cfdb9027615d7b86f819e",
+  "saved_at": "2026-12-04T09:49:37+09:00",
+  "hash": "d642a568300f660771907335fa3789444f57ee78",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,70 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401239",
+   "key": "nara|청주소년원2026년제1회청주소년원전문경력관나군직업훈련교사제과제빵경력경쟁채용공고|법무부청주소년원|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[청주소년원] 2026년 제1회 청주소년원 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용 공고",
+   "org": "법무부 청주소년원",
+   "org_type": "국가",
+   "posted": "2026-12-04",
+   "start": "2026-12-10",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "전문경력관 나군 1명",
+   "grades": [
+    "전문경력관나군"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청북도 청주시 서원구",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "교정·보호",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년 제1회 청주년원 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용시험 공고.hwpx」",
+     "text": "…1. 이전의 경우 1급만 적용) - [업무유관 자격증] (국내 자격증에 한함) 상위 자격증 1개에 대해 차등 배점 자 격 증 청소년상담사1급, 청소년지도사1급, 사회복지사1급 청소년상담사2급, 청소년지도사2급, 사회복지사2급 청소년상담사3급, 청소년지도사3급…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401239",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401239"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제1회 청주년원 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용시험 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C1%ED%9A%8C+%EC%B2%AD%EC%A3%BC%EB%85%84%EC%9B%90+%EC%A0%84%EB%AC%B8%EA%B2%BD%EB%A0%A5%EA%B4%80+%EB%82%98%EA%B5%B0+%EC%A7%81%EC%97%85%ED%9B%88%EB%A0%A8%EA%B5%90%EC%82%AC%28%EC%A0%9C%EA%B3%BC%EC%A0%9C%EB%B9%B5%29+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.hwpx&uuid=8603131090783178&saveGbn=employ%2F%EC%B2%AD%EC%A3%BC%EC%86%8C%EB%85%84%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-04T09:40:45+09:00",
+   "updated": "2026-12-04T09:40:45+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401221",
    "key": "nara|2026년국립부곡병원의무직공무원경력경쟁채용시험상시변경공고|보건복지부국립부곡병원|",
@@ -1695,6 +1759,82 @@
    "closed": false
   },
   {
+   "id": "ng:400667",
+   "key": "nara|별정직공무원4급상당이하채용시험공고|1029이태원참사진상규명과재발방지를위한특별조사위원회|2026-12-07",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "별정직 공무원(4급 상당 이하) 채용시험 공고",
+   "org": "10.29이태원참사진상규명과재발방지를위한특별조사위원회",
+   "org_type": "국가",
+   "posted": "2026-11-26",
+   "start": "2026-11-30",
+   "deadline": "2026-12-07",
+   "deadline_time": null,
+   "grade": "별정 4급 상당 1명 별정 5급 상당 1명 별정 6급 상당 7명 별정 7급 상당 4명",
+   "grades": [
+    "4급 상당",
+    "5급 상당",
+    "6급 상당"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 중구",
+   "types": [
+    "별정직"
+   ],
+   "fields": [
+    "범죄·수사",
+    "피해자·인권",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.hwpx」",
+     "text": "…경력이 있는 사람(공무원경력) ※ 관련분야 실무경력 : 행정, 법무, 조사‧수사, 환경·보건, 재난·안전, 인권, 사회복지, 심리, 노동 학 위 | ① 관련분야 석사학위를 취득한 사람 ② 관련분야 학사학위 취득후 1년이상 관련분야 실무경력이 있는 사람 ③…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.hwpx」",
+     "text": "…무경력이 있는 사람 ※ 관련분야 - (실무경력) 행정, 법무, 조사‧수사, 언론, 환경·보건, 재난·안전, 인권, 사회복지, 심리, 노동 - (학위관련) 법학, 법의학, 정치학, 인문·사회(과학)학, 행정학, 경영학, 언론학, 교육학, 사회복지학, 심리학…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400667",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400667"
+    }
+   ],
+   "files": [
+    {
+     "name": "[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-39%ED%98%B8%5D%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%284%EA%B8%89+%EC%83%81%EB%8B%B9+%EC%9D%B4%ED%95%98%29+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.hwpx&uuid=8401912170636112&saveGbn=employ%2F1029%EC%9D%B4%ED%83%9C%EC%9B%90%EC%B0%B8%EC%82%AC+%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C"
+    },
+    {
+     "name": "[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-39%ED%98%B8%5D%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%284%EA%B8%89+%EC%83%81%EB%8B%B9+%EC%9D%B4%ED%95%98%29+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.pdf&uuid=9591912170410947&saveGbn=employ%2F1029%EC%9D%B4%ED%83%9C%EC%9B%90%EC%B0%B8%EC%82%AC+%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:42:28+09:00",
+   "updated": "2026-12-04T09:42:28+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
    "id": "se:471113",
    "key": "seoul|471113",
    "src": [
@@ -2356,6 +2496,104 @@
    "closed": false
   },
   {
+   "id": "ng:400251",
+   "key": "nara|서울특별시강서구마곡안전체험관시간선택제임기제공무원채용공고|서울특별시강서구안전교통국안전체험관|2026-12-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "서울특별시 강서구 마곡안전체험관 시간선택제임기제공무원 채용 공고",
+   "org": "서울특별시 강서구 안전교통국 안전체험관",
+   "org_type": "지자체",
+   "posted": "2026-11-23",
+   "start": "2026-12-02",
+   "deadline": "2026-12-04",
+   "deadline_time": null,
+   "grade": "시간선택제임기제마급 1명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 강서구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "전문상담교사",
+    "청소년상담사",
+    "임상심리사",
+    "심리학",
+    "임상심리학",
+    "아동심리학",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「시간선택제임기제공무원 채용 공고문.hwpx」",
+     "text": "…격범위 중 보건교사, 의료관리자, 소방안전교육사, 보건교육사, 응급구조사, 간호사, 간호조무사, 수상구조사, 교통안전관리자, 전문상담교사, 청소년상담사, 청소년지도사 중 하나 이상의 자격을 갖춘 사람 2. 1년 이상 안전교육 관련 실무경력이 있는 사람…"
+    },
+    {
+     "where": "공고문 「안전교육 전문인력 자격 세부기준 고시(행정안전부고시).pdf」",
+     "text": "…급구조사 간호사 간호조무사 의사 한의사 수상구조사 5-5자살예방 전문상담교사 의사 정신보건간호사 정신보건사회복지사 정신보건임상심리사 청소년상담사 청소년지도사 사회복지사 ■안전교육전문인력자격세부기준고시[별표3] 안전관련분야의학위범위(제4조관련) 1.안전관련…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「안전교육 전문인력 자격 세부기준 고시(행정안전부고시).pdf」",
+     "text": "…안전공학,환경학,환경공학,생태공학산업안전공학,심리학,인지과학,임상심리학, 재활심리학,언론학,신문방송학,미디어학,정보통신공학,컴퓨터공학,인터넷공학, 정보시스템공학,전파공학,정보보…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「안전교육 전문인력 자격 세부기준 고시(행정안전부고시).pdf」",
+     "text": "…4.범죄안전 4-1신변안전 전문상담교사 청소년상담사 청소년지도사 보건교사 사회복지사 일반경비지도사 4-2소비생활안전 - 5.보건안전 5-1식품안전 영양교사 농산물검…"
+    },
+    {
+     "where": "공고문 「안전교육 전문인력 자격 세부기준 고시(행정안전부고시).pdf」",
+     "text": "…4.범죄안전 4-1신변안전 안전학,경찰학,경찰법학,경찰행정학,법학,범죄수사학,해양경찰학,경호학,심리 학,인지과학,임상심리학,아동심리학,가정복지학,청소년복지학,아동복지학,사회…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400251",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400251"
+    }
+   ],
+   "files": [
+    {
+     "name": "시간선택제임기제공무원 채용 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=5135611100891184&saveGbn=employ%2Fsuji1515"
+    },
+    {
+     "name": "시간선택제임기제공무원 응시원서 등 제출서류 서식.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98+%EC%84%9C%EC%8B%9D.hwpx&uuid=9635611100421645&saveGbn=employ%2Fsuji1515"
+    },
+    {
+     "name": "안전교육 전문인력 자격 세부기준 고시(행정안전부고시).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%95%88%EC%A0%84%EA%B5%90%EC%9C%A1+%EC%A0%84%EB%AC%B8%EC%9D%B8%EB%A0%A5+%EC%9E%90%EA%B2%A9+%EC%84%B8%EB%B6%80%EA%B8%B0%EC%A4%80+%EA%B3%A0%EC%8B%9C%28%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EA%B3%A0%EC%8B%9C%29.pdf&uuid=6835711100884651&saveGbn=employ%2Fsuji1515"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-04T09:42:02+09:00",
+   "updated": "2026-12-04T09:42:02+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
    "id": "ng:400289",
    "key": "nara|영도구시간선택제임기제공무원아동보호전담요원채용계획공고|부산광역시영도구|2026-12-04",
    "src": [
@@ -2796,9 +3034,90 @@
    "alias": [],
    "changes": [],
    "closed": false
+  },
+  {
+   "id": "ng:400784",
+   "key": "nara|공군제258기부사관모집|국방부국군조직공군|2026-12-18",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "공군 제258기 부사관 모집",
+   "org": "국방부 국군조직 공군",
+   "org_type": "국가",
+   "posted": "2026-11-16",
+   "start": "2026-11-16",
+   "deadline": "2026-12-18",
+   "deadline_time": null,
+   "grade": "부사관 0명",
+   "grades": [
+    "공군"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "공무원(구분 미상)"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "군·병무"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「[붙임 1] 제258기 공군부사관후보생 모집계획(공지).pdf」",
+     "text": "…응급구조사(2급), 간호조무사, 임상심리사, 의공기사, 의공산업기사, 산업위생관리기사, 산업위생관리산업기사 * 관련 자격 보유자만 지원 가능 별지 - 43 - 10…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400784",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400784"
+    }
+   ],
+   "files": [
+    {
+     "name": "[붙임 1] 제258기 공군부사관후보생 모집계획(공지).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%84+1%5D+%EC%A0%9C258%EA%B8%B0+%EA%B3%B5%EA%B5%B0%EB%B6%80%EC%82%AC%EA%B4%80%ED%9B%84%EB%B3%B4%EC%83%9D+%EB%AA%A8%EC%A7%91%EA%B3%84%ED%9A%8D%28%EA%B3%B5%EC%A7%80%29.pdf&uuid=1464451110058086&saveGbn=employ%2Fair4srecruit"
+    },
+    {
+     "name": "[붙임 2] 항공특수통제사 특별전형 선발계획 및 기준.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%84+2%5D+%ED%95%AD%EA%B3%B5%ED%8A%B9%EC%88%98%ED%86%B5%EC%A0%9C%EC%82%AC+%ED%8A%B9%EB%B3%84%EC%A0%84%ED%98%95+%EC%84%A0%EB%B0%9C%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EA%B8%B0%EC%A4%80.pdf&uuid=3244451110776764&saveGbn=employ%2Fair4srecruit"
+    },
+    {
+     "name": "[붙임 3] 항공구조사 특별전형 선발계획 및 기준.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%84+3%5D+%ED%95%AD%EA%B3%B5%EA%B5%AC%EC%A1%B0%EC%82%AC+%ED%8A%B9%EB%B3%84%EC%A0%84%ED%98%95+%EC%84%A0%EB%B0%9C%EA%B3%84%ED%9A%8D+%EB%B0%8F+%EA%B8%B0%EC%A4%80.pdf&uuid=4364451110757398&saveGbn=employ%2Fair4srecruit"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "국방부",
+   "notes": [],
+   "first_seen": "2026-12-04T09:41:14+09:00",
+   "updated": "2026-12-04T09:41:14+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
   }
  ],
  "followups": [
+  {
+   "id": "ng:401231",
+   "title": "[합격자발표] 국립이천호국원 공무직 근로자(경비실무관) 최종 합격자 발표 공고",
+   "org": "국가보훈부 국립이천호국원",
+   "posted": "2026-12-04",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401231",
+   "src": "나라일터"
+  },
   {
    "id": "ng:401184",
    "title": "영등포경찰서 기간제 근로자[시설분야] 채용 서류전형 합격자 및 면접일정 공지",
