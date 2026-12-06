@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-05T00:01:33+09:00",
-  "hash": "f508c5cf5617b04207bf0f700c99ec94847f9096",
+  "saved_at": "2026-12-07T00:01:07+09:00",
+  "hash": "fd85e18a936c92c4e07faddf5ab6b01ada9fef85",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -1826,7 +1826,7 @@
    "updated": "2026-12-04T08:59:43+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400961",
