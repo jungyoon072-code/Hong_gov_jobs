@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T12:02:05+09:00",
+ "generated_at": "2026-12-07T12:47:12+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 68
+   "rows": 70
   },
   "서울시": {
    "ok": true,
@@ -16,24 +16,15 @@
    "boards": 6
   }
  },
- "messages": [
-  {
-   "level": "info",
-   "text": "확인할 공고가 2건 남아 다음 실행들에서 이어서 확인합니다."
-  },
-  {
-   "level": "info",
-   "text": "공고문을 글자로 읽지 못한 공고가 1건 있습니다(스캔 이미지 PDF 등). 이런 공고는 공고명·본문만으로 판별했습니다."
-  }
- ],
- "queue_left": 2,
- "checked": 23,
- "downloaded": 17,
- "new_items": 7,
- "new_rows": 26,
- "requests": 56,
- "duration_sec": 71,
+ "messages": [],
+ "queue_left": 0,
+ "checked": 4,
+ "downloaded": 4,
+ "new_items": 1,
+ "new_rows": 2,
+ "requests": 24,
+ "duration_sec": 17,
  "first_run": false,
  "rescan": false,
- "items": 75
+ "items": 76
 }

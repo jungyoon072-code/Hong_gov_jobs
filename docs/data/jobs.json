@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-07T12:02:05+09:00",
-  "hash": "b1857598137284fe2afaa5f070b6558826025ac0",
+  "saved_at": "2026-12-07T12:47:12+09:00",
+  "hash": "c43f21edbabe81d21a8ba4c8224d6e51757a30d0",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,66 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401429",
+   "key": "nara|2026년제1회창원보호관찰소진주지소공무직근로자무도실무관채용공고|법무부창원보호관찰소진주지소|2026-12-15",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제1회 창원보호관찰소 진주지소 공무직근로자(무도실무관) 채용 공고",
+   "org": "법무부 창원보호관찰소 진주지소",
+   "org_type": "국가",
+   "posted": "2026-12-07",
+   "start": "2026-12-09",
+   "deadline": "2026-12-15",
+   "deadline_time": null,
+   "grade": "공무직근로자 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 진주시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "보호관찰"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2026년 제1회 창원보호관찰 진주지소 공무직근로자(무도실무관) 채용 공고를 붙임과 같이 공고합니다.…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401429",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401429"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년_제1회_창원보호관찰소진주지소_공무직근로자(무도실무관)_채용_공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84_%EC%A0%9C1%ED%9A%8C_%EC%B0%BD%EC%9B%90%EB%B3%B4%ED%98%B8%EA%B4%80%EC%B0%B0%EC%86%8C%EC%A7%84%EC%A3%BC%EC%A7%80%EC%86%8C_%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%AC%B4%EB%8F%84%EC%8B%A4%EB%AC%B4%EA%B4%80%29_%EC%B1%84%EC%9A%A9_%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=7105303120775027&saveGbn=employ%2Fkwk3800"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-07T12:47:08+09:00",
+   "updated": "2026-12-07T12:47:08+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401407",
    "key": "nara|20266차국군수도병원주관전문임기제군무원의사경력경쟁채용|국방부국군의무사령부국군수도병원|2026-12-20",
