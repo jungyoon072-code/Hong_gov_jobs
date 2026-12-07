@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-07T00:01:07+09:00",
-  "hash": "fd85e18a936c92c4e07faddf5ab6b01ada9fef85",
+  "saved_at": "2026-12-07T10:01:54+09:00",
+  "hash": "67a6375718b3f99d6ef00c66612f4ea4fcbea4c2",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,156 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401365",
+   "key": "nara|고용노동부창원지청기간제직업상담원채용공고|고용노동부부산지방고용노동청창원지청|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "고용노동부 창원지청 기간제 직업상담원 채용 공고",
+   "org": "고용노동부 부산지방고용노동청 창원지청",
+   "org_type": "국가",
+   "posted": "2026-12-07",
+   "start": "2026-12-07",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "기간제근로자 4명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 창원시 성산구, 경상남도 창원시 마산회원구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx」",
+     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx」",
+     "text": "…· 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx」",
+     "text": "…고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재해주십시오. 과 목 명 | 주 요 내 용 | 교육시간 직업심리학 | 직업상담 이론 및, 수행에 필요한 기초 지식 습득 | 16시간…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401365",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401365"
+    }
+   ],
+   "files": [
+    {
+     "name": "[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-118%ED%98%B8%5D%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%B0%BD%EC%9B%90%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=9985738080984390&saveGbn=employ%2Fpess96"
+    },
+    {
+     "name": "[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-118%ED%98%B8%5D%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%B0%BD%EC%9B%90%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=0895838080164057&saveGbn=employ%2Fpess96"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-07T10:01:03+09:00",
+   "updated": "2026-12-07T10:01:03+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401366",
+   "key": "nara|고용노동부익산지청기간제직업상담원채용공고|고용노동부광주지방고용노동청익산지청|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "고용노동부 익산지청 기간제 직업상담원 채용 공고",
+   "org": "고용노동부 광주지방고용노동청 익산지청",
+   "org_type": "국가",
+   "posted": "2026-12-07",
+   "start": "2026-12-07",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "직업상담원 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "전북특별자치도 익산시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「3. (참고)직무설명서.hwpx」",
+     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「3. (참고)직무설명서.hwpx」",
+     "text": "…· 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401366",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401366"
+    }
+   ],
+   "files": [
+    {
+     "name": "1. 고용노동부 익산지청 기간제 직업상담원 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=1.+%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=5033444080330166&saveGbn=employ%2F%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD"
+    },
+    {
+     "name": "2. 입사지원서.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2.+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.hwpx&uuid=6273444080539716&saveGbn=employ%2F%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD"
+    },
+    {
+     "name": "3. (참고)직무설명서.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=3.+%28%EC%B0%B8%EA%B3%A0%29%EC%A7%81%EB%AC%B4%EC%84%A4%EB%AA%85%EC%84%9C.hwpx&uuid=7283444080021957&saveGbn=employ%2F%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-07T10:01:01+09:00",
+   "updated": "2026-12-07T10:01:01+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401338",
    "key": "nara|충북금연지원센터직원채용공고금연사업관리및금연상담상담사계약직|충북대학교보건의료과학연구원보건과학융합연구소충북금연지원센터|2026-12-13",
@@ -4772,6 +4922,38 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:401401",
+   "title": "(취소)통영경찰서 무기계약근로자(청사방호) 채용 취소 공고",
+   "org": "경찰청 경상남도경찰청 통영경찰서",
+   "posted": "2026-12-07",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401401",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401386",
+   "title": "[광주보호관찰소 순천지소] 2026년 제1회 공무직(사무원) 최종합격자 발표 및 채용서류 제출안내 공고",
+   "org": "법무부 광주보호관찰소 순천지소",
+   "posted": "2026-12-07",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401386",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401385",
+   "title": "[화성직업훈련교도소] 2026년 제1회 공무직(방호실무관) 채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 서울지방교정청 화성직업훈련교도소",
+   "posted": "2026-12-07",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401385",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401371",
+   "title": "2026년도 제1회 대구지방공소청 김천지청 공무직근로자(속기사) 경력경쟁채용시험 최종 합격자 공고",
+   "org": "공소청 대구광역공소청 대구지방공소청 김천지청",
+   "posted": "2026-12-07",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401371",
+   "src": "나라일터"
+  },
   {
    "id": "ng:401231",
    "title": "[합격자발표] 국립이천호국원 공무직 근로자(경비실무관) 최종 합격자 발표 공고",
