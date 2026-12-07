@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-07T16:01:29+09:00",
-  "hash": "07b93430f6bea5e956f3690343f5cb072f7f6a02",
+  "saved_at": "2026-12-07T18:02:07+09:00",
+  "hash": "28432323bb7a1e9b175f56f658136886f4c4f8d8",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,279 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401470",
+   "key": "nara|2026년제8회의정부시지방임기제공무원임용시험시행계획공고법률자문노무사아동복지교사체육정책자문관|경기도의정부시|2026-12-16",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제8회 의정부시 지방임기제공무원 임용시험 시행계획 공고(법률자문, 노무사, 아동복지교사, 체육정책 자문관)",
+   "org": "경기도 의정부시",
+   "org_type": "지자체",
+   "posted": "2026-12-07",
+   "start": "2026-12-14",
+   "deadline": "2026-12-16",
+   "deadline_time": null,
+   "grade": "지방시간선택제임기제 가급 2명 지방시간선택제임기제 나급 1명 지방시간선택제임기제 마급 13명",
+   "grades": [
+    "시간선택제임기제 가급",
+    "시간선택제임기제 나급",
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 의정부시",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "드림스타트"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…아동복지교사: 아동돌봄과 드림스타트팀 ☎031-828-4263…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401470",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401470"
+    }
+   ],
+   "files": [
+    {
+     "name": "(공고문) 2026년 제8회 의정부시 지방임기제공무원 임용시험 시행계획 공고.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EA%B3%B5%EA%B3%A0%EB%AC%B8%29+2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.hwp&uuid=5195023160495318&saveGbn=employ%2F%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C+%EC%9E%90%EC%B9%98%ED%96%89%EC%A0%95%EA%B3%BC"
+    },
+    {
+     "name": "(공고문) 2026년 제8회 의정부시 지방임기제공무원 임용시험 시행계획 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EA%B3%B5%EA%B3%A0%EB%AC%B8%29+2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf&uuid=6595023160566081&saveGbn=employ%2F%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C+%EC%9E%90%EC%B9%98%ED%96%89%EC%A0%95%EA%B3%BC"
+    },
+    {
+     "name": "[붙임] (응시원서 등)2026년 제8회 의정부시 지방임기제공무원 임용시험.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%84%5D+%28%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1%292026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C+%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98.hwp&uuid=7645023160808949&saveGbn=employ%2F%EC%9D%98%EC%A0%95%EB%B6%80%EC%8B%9C+%EC%9E%90%EC%B9%98%ED%96%89%EC%A0%95%EA%B3%BC"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [
+    "(공고문) 2026년 제8회 의정부시 지방임기제공무원 임용시험 시행계획 : 배포용 한글 파일(미리보기 글자만 읽음)"
+   ],
+   "first_seen": "2026-12-07T18:01:59+09:00",
+   "updated": "2026-12-07T18:01:59+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401467",
+   "key": "nara|2026년제5회거창군시간선택제임기제공무원임용시험공고|경상남도거창군|2026-12-21",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제5회 거창군 시간선택제임기제공무원 임용시험 공고",
+   "org": "경상남도 거창군",
+   "org_type": "지자체",
+   "posted": "2026-12-07",
+   "start": "2026-12-17",
+   "deadline": "2026-12-21",
+   "deadline_time": null,
+   "grade": "시간선택제임기제(마급) 1명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 거창군",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "치매안심"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…. 12. 7. ~ 12. 21. 3. 접수기간 : 2026. 12. 17. ~ 12. 21.(토일 제외) 4. 임용분야 : 치매안심센터 간호사 / 1명 5. 임용직급 : 시간선택제임기제공무원(마급) 6. 세부내용 : 공고문 참고 붙임 2026년 제5회 시간…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401467",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401467"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제5회 거창군 시간선택제임기제공무원 임용시험 공고(게시).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C5%ED%9A%8C+%EA%B1%B0%EC%B0%BD%EA%B5%B0+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%28%EA%B2%8C%EC%8B%9C%29.hwpx&uuid=0435609160672692&saveGbn=employ%2F%EA%B1%B0%EC%B0%BD%EA%B5%B0"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-07T18:01:47+09:00",
+   "updated": "2026-12-07T18:01:47+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401478",
+   "key": "nara|고용노동부진주지청기간제직업상담원채용공고|고용노동부부산지방고용노동청진주지청|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "고용노동부 진주지청 기간제 직업상담원 채용 공고",
+   "org": "고용노동부 부산지방고용노동청 진주지청",
+   "org_type": "국가",
+   "posted": "2026-12-07",
+   "start": "2026-12-07",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "기간제직업상담원 3명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 진주시, 경상남도 사천시, 경상남도 거창군",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx」",
+     "text": "…고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재해주십시오. 과 목 명 | 주 요 내 용 | 교육시간 직업심리학 | 직업상담 이론 및, 수행에 필요한 기초 지식 습득 | 16시간…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx」",
+     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx」",
+     "text": "…리) · 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401478",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401478"
+    }
+   ],
+   "files": [
+    {
+     "name": "(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EA%B3%B5%EA%B3%A0%EA%B2%8C%EC%8B%9C%29+27%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%84%BC%ED%84%B0+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%84%ED%9A%8D.hwpx&uuid=1741754160464318&saveGbn=employ%2F%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%A7%84%EC%A3%BC%EC%A7%80%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-07T18:01:38+09:00",
+   "updated": "2026-12-07T18:01:38+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "gg:280176950",
+   "key": "gg|280176950",
+   "src": [
+    "경기도"
+   ],
+   "via": "gg",
+   "title": "경기도정신건강복지센터장 신규채용 공고",
+   "org": "경기도의료원",
+   "org_type": "공공",
+   "posted": "2026-12-07",
+   "start": null,
+   "deadline": "2026-12-17",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "정신건강전문요원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…2. 고용형태 및 자격요건 : 1급 정신건강전문요원(필수), 지역사회정신건강증진사업 경력 10년 이상인자…"
+    },
+    {
+     "where": "공고문 「(2026-6호) 경기도정신건강복지센터장 신규채용 공고.hwp」",
+     "text": "…연령 • 연령 및 성별 무관 ※ 단, 18세 이상 60세 이하인 자 (경기도의료원 정년 적용) 자격사항 (필수) • 1급 정신건강전문요원(필수) - 지역사회정신건강증진사업 경력 10년 이상인자(필수) (보건복지부 정신건강사업 안내 지침 기준) ※ 자격증 사…"
+    }
+   ],
+   "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=280176950&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1",
+   "links": [
+    {
+     "label": "경기도",
+     "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=280176950&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1"
+    }
+   ],
+   "files": [
+    {
+     "name": "(2026-6호) 경기도정신건강복지센터장 신규채용 공고.hwp",
+     "url": "https://www.gg.go.kr/cmmn/download.do?idx=908444"
+    }
+   ],
+   "method": null,
+   "board": "공공기관",
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-07T18:01:33+09:00",
+   "updated": "2026-12-07T18:01:33+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401454",
    "key": "nara|268차해병대전문군무경력관및일반임기제군무원채용시험계획공고제202646호|국방부국군조직해군해병대사령부|2026-12-24",
@@ -5677,6 +5950,14 @@
    "org": "서울특별시 원무과",
    "posted": "2026-12-07",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471752",
+   "src": "서울시"
+  },
+  {
+   "id": "se:471739",
+   "title": "서울특별시은평병원 임기제공무원 서류심사 합격자 공고 및 면접심사 안내(병동보호사)",
+   "org": "서울특별시 원무과",
+   "posted": "2026-12-07",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471739",
    "src": "서울시"
   },
   {
