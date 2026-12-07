@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-07T14:01:09+09:00",
-  "hash": "420aaecfc67d30124d36161e1d13ce97bccb7deb",
+  "saved_at": "2026-12-07T16:01:29+09:00",
+  "hash": "07b93430f6bea5e956f3690343f5cb072f7f6a02",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,76 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401454",
+   "key": "nara|268차해병대전문군무경력관및일반임기제군무원채용시험계획공고제202646호|국방부국군조직해군해병대사령부|2026-12-24",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "26-8차 해병대 전문군무경력관 및 일반임기제군무원 채용시험 계획 공고(제2026-46호)",
+   "org": "국방부 국군조직 해군 해병대사령부",
+   "org_type": "국가",
+   "posted": "2026-12-07",
+   "start": "2026-12-21",
+   "deadline": "2026-12-24",
+   "deadline_time": null,
+   "grade": "교관 가군 등 7명",
+   "grades": [
+    "가군",
+    "46호"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "임기제",
+    "군무원"
+   ],
+   "fields": [
+    "상담",
+    "군·병무"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「&apos;26-8차 해병대 전문군무경력관／일반임기제군무원 채용시험 계획 공고.hwpx」",
+     "text": "…(공)무원 퇴직(예정)자로서 5급(상당) 이상 계급에서 인성 또는 상담 분야 2년 이상 근무경력자【공무원 경력】 ③ 교육학, 심리학, 상담학, 윤리학, 철학 분야 석사학위 취득 후 인성 또는 상담 분야 3년 이상 근무경력자(박사는 상기 분야 박사학위 소지자…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401454",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401454"
+    }
+   ],
+   "files": [
+    {
+     "name": "&apos;26-8차 해병대 전문군무경력관／일반임기제군무원 채용시험 계획 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%26apos%3B26-8%EC%B0%A8+%ED%95%B4%EB%B3%91%EB%8C%80+%EC%A0%84%EB%AC%B8%EA%B5%B0%EB%AC%B4%EA%B2%BD%EB%A0%A5%EA%B4%80%EF%BC%8F%EC%9D%BC%EB%B0%98%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B5%B0%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.hwpx&uuid=5173251140569780&saveGbn=employ%2F%ED%95%B4%EB%B3%91%EB%8C%80%EA%B5%B0%EB%AC%B4%EC%9B%90%EA%B3%BC"
+    },
+    {
+     "name": "&apos;26-8차 해병대 전문군무경력관／일반임기제군무원 채용시험 계획 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%26apos%3B26-8%EC%B0%A8+%ED%95%B4%EB%B3%91%EB%8C%80+%EC%A0%84%EB%AC%B8%EA%B5%B0%EB%AC%B4%EA%B2%BD%EB%A0%A5%EA%B4%80%EF%BC%8F%EC%9D%BC%EB%B0%98%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B5%B0%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf&uuid=6233251140479279&saveGbn=employ%2F%ED%95%B4%EB%B3%91%EB%8C%80%EA%B5%B0%EB%AC%B4%EC%9B%90%EA%B3%BC"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "국방부",
+   "notes": [],
+   "first_seen": "2026-12-07T16:01:18+09:00",
+   "updated": "2026-12-07T16:01:18+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401436",
    "key": "nara|부산지방고용노동청기간제근로자직업상담원채용공고|고용노동부부산지방고용노동청|2026-12-16",
@@ -5600,6 +5670,14 @@
    "posted": "2026-12-07",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401371",
    "src": "나라일터"
+  },
+  {
+   "id": "se:471752",
+   "title": "서울특별시 서북병원 일반임기제 공무원 1차 서류전형 합격자 발표 및 면접시험 안내(의사)",
+   "org": "서울특별시 원무과",
+   "posted": "2026-12-07",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471752",
+   "src": "서울시"
   },
   {
    "id": "ng:401231",
