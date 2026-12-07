@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-07T18:02:07+09:00",
-  "hash": "28432323bb7a1e9b175f56f658136886f4c4f8d8",
+  "saved_at": "2026-12-08T00:01:10+09:00",
+  "hash": "f940446b398b2ea85853f14e6a943e96ecca3f8a",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -3646,7 +3646,7 @@
    "updated": "2026-12-04T08:59:23+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400780",
@@ -3785,7 +3785,7 @@
    "updated": "2026-12-04T09:01:02+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401066",
@@ -4079,7 +4079,7 @@
    "updated": "2026-12-04T09:42:28+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:471113",
@@ -4232,7 +4232,7 @@
    "updated": "2026-12-04T08:59:47+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400591",
@@ -4432,7 +4432,7 @@
    "updated": "2026-12-04T10:04:26+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:471071",
@@ -4501,7 +4501,7 @@
    "updated": "2026-12-04T09:03:10+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400566",
@@ -5912,6 +5912,14 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:401489",
+   "title": "(합격자발표) 국가인권위원회 대구인권사무소 기간제근로자(행정실무사 휴직 대체인력) 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "국가인권위원회 대구인권사무소",
+   "posted": "2026-12-08",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401489",
+   "src": "나라일터"
+  },
   {
    "id": "ng:401401",
    "title": "(취소)통영경찰서 무기계약근로자(청사방호) 채용 취소 공고",
