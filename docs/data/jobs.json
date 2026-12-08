@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-08T12:01:57+09:00",
-  "hash": "827baeac1f236dd4e395951e659e8f65392b1a01",
+  "saved_at": "2026-12-08T16:02:14+09:00",
+  "hash": "eaf08f808e7b3ef04995bfd9b0549705635d278d",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,68 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401580",
+   "key": "nara|2026년제13회춘천시한시임기제공무원대체인력뱅크채용재공고아동보호전담|강원특별자치도춘천시|2026-12-23",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제13회 춘천시 한시임기제공무원(대체인력뱅크) 채용 재공고(아동보호전담)",
+   "org": "강원특별자치도 춘천시",
+   "org_type": "지자체",
+   "posted": "2026-12-08",
+   "start": "2026-12-21",
+   "deadline": "2026-12-23",
+   "deadline_time": null,
+   "grade": "한시임기제 8호 1명",
+   "grades": [
+    "한시임기제 8호"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "강원특별자치도 춘천시",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 모집분야 : 아동보호전담 ○ 선발직급 : 8급 상당 등 ○ 고용형태 : 한시임기제공무원 (휴직대체) ○ 자격요건 : 붙임참조 ○ 접수기간 : 20…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401580",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401580"
+    }
+   ],
+   "files": [
+    {
+     "name": "01-2. 2026년 제13회 춘천시 한시임기제공무원(대체인력뱅크) 채용 재공고(아동보호전담).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=01-2.+2026%EB%85%84+%EC%A0%9C13%ED%9A%8C+%EC%B6%98%EC%B2%9C%EC%8B%9C+%ED%95%9C%EC%8B%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EB%8C%80%EC%B2%B4%EC%9D%B8%EB%A0%A5%EB%B1%85%ED%81%AC%29+%EC%B1%84%EC%9A%A9+%EC%9E%AC%EA%B3%B5%EA%B3%A0%28%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%A0%84%EB%8B%B4%29.hwpx&uuid=1302235150047832&saveGbn=employ%2F%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84+%EC%B6%98%EC%B2%9C%EC%8B%9C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-08T16:01:32+09:00",
+   "updated": "2026-12-08T16:01:32+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "se:471761",
    "key": "seoul|471761",
@@ -6172,6 +6234,14 @@
    "org": "법무부 서울지방교정청 화성직업훈련교도소",
    "posted": "2026-12-08",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401539",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401577",
+   "title": "(합격자 발표) 성남수정경찰서 무기계약직(환경미화) 최종 합격자 공고",
+   "org": "경찰청 경기도남부경찰청 성남수정경찰서",
+   "posted": "2026-12-08",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401577",
    "src": "나라일터"
   },
   {
