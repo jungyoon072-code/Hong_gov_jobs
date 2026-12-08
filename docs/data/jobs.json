@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-08T00:01:10+09:00",
-  "hash": "f940446b398b2ea85853f14e6a943e96ecca3f8a",
+  "saved_at": "2026-12-08T10:02:50+09:00",
+  "hash": "03346e060448c85114c1eca66915adff692c2e96",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,220 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:471761",
+   "key": "seoul|471761",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "2026년 제12회 서울연구원 정원외직원 채용 공고",
+   "org": "서울특별시 도시경쟁력담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-08",
+   "start": null,
+   "deadline": "2026-12-16",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "피해자·인권",
+    "연구"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "성폭력",
+    "스토킹",
+    "치료감호",
+    "피해자"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…에 해당하는 죄를 범한 사람으로서 100만 원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 사람 가. 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471761",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471761"
+    }
+   ],
+   "files": [
+    {
+     "name": "(붙임1) 2026년 제12회 정원외직원 채용 공고.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471761&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "(붙임2) 2026년 제12회 정원외직원 채용 직무설명자료.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471761&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-08T10:02:46+09:00",
+   "updated": "2026-12-08T10:02:46+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:471762",
+   "key": "seoul|471762",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "2026년 제12회 서울연구원 대체인력(석사급 연구직) 채용 공고",
+   "org": "서울특별시 도시경쟁력담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-08",
+   "start": null,
+   "deadline": "2026-12-16",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "범죄·수사",
+    "피해자·인권",
+    "연구"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "성폭력",
+    "스토킹",
+    "치료감호",
+    "피해자"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…에 해당하는 죄를 범한 사람으로서 100만 원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 사람 가. 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471762",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471762"
+    }
+   ],
+   "files": [
+    {
+     "name": "(붙임1) 2026년 제12회 대체인력(석사급 연구직) 채용 공고.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471762&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "(붙임1) 2026년 제12회 대체인력(석사급 연구직) 채용 직무설명자료.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471762&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-08T10:02:44+09:00",
+   "updated": "2026-12-08T10:02:44+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401528",
+   "key": "nara|2026년서초구보건소정신건강사업기간제근로자채용재공고|서울특별시서초구보건소|2026-12-10",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 서초구보건소 정신건강사업 기간제근로자 채용 재공고",
+   "org": "서울특별시 서초구 보건소",
+   "org_type": "지자체",
+   "posted": "2026-12-08",
+   "start": "2026-12-08",
+   "deadline": "2026-12-10",
+   "deadline_time": null,
+   "grade": "기간제근로자 1명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 서초구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "임상심리사",
+    "정신건강전문요원",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「서초구보건소 정신건강사업 기간제근로자 채용 재공고문.hwpx」",
+     "text": "…자격요건 | • 간호사·사회복지사·임상심리사·작업치료사 면허/자격증 소지자…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401528",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401528"
+    }
+   ],
+   "files": [
+    {
+     "name": "서초구보건소 정신건강사업 기간제근로자 채용 재공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%84%9C%EC%B4%88%EA%B5%AC%EB%B3%B4%EA%B1%B4%EC%86%8C+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%82%AC%EC%97%85+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90+%EC%B1%84%EC%9A%A9+%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=8373156090454017&saveGbn=employ%2Fjarmian"
+    },
+    {
+     "name": "기간제 제출서류 서식(응시원서 이력서 자기소개서)(2026).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98+%EC%84%9C%EC%8B%9D%28%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EC%9D%B4%EB%A0%A5%EC%84%9C+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C%29%282026%29.hwpx&uuid=9393156090598472&saveGbn=employ%2Fjarmian"
+    },
+    {
+     "name": "채용서류 반환청구서(서식).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9%EC%84%9C%EB%A5%98+%EB%B0%98%ED%99%98%EC%B2%AD%EA%B5%AC%EC%84%9C%28%EC%84%9C%EC%8B%9D%29.hwpx&uuid=0813256090224283&saveGbn=employ%2Fjarmian"
+    },
+    {
+     "name": "취업지원대상자 증명서 발급처.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B7%A8%EC%97%85%EC%A7%80%EC%9B%90%EB%8C%80%EC%83%81%EC%9E%90+%EC%A6%9D%EB%AA%85%EC%84%9C+%EB%B0%9C%EA%B8%89%EC%B2%98.hwpx&uuid=1713256090172570&saveGbn=employ%2Fjarmian"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-08T10:02:21+09:00",
+   "updated": "2026-12-08T10:02:21+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401470",
    "key": "nara|2026년제8회의정부시지방임기제공무원임용시험시행계획공고법률자문노무사아동복지교사체육정책자문관|경기도의정부시|2026-12-16",
@@ -5918,6 +6132,14 @@
    "org": "국가인권위원회 대구인권사무소",
    "posted": "2026-12-08",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401489",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401524",
+   "title": "충청북도경찰청 무기계약근로자(시설관리, 교대근무) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 충청북도경찰청",
+   "posted": "2026-12-08",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401524",
    "src": "나라일터"
   },
   {
