@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:02:00+09:00",
+ "generated_at": "2026-12-09T08:01:18+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
@@ -8,27 +8,22 @@
    "rows": 247
   },
   "서울시": {
-   "ok": false,
-   "message": "HTTPSConnectionPool(host='www.seoul.go.kr', port=443): Max retries exceeded with url: /news/news_employ.do?bbsNo=166&curPage=1&cntPerPage=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.s"
+   "ok": true,
+   "rows": 18
   },
   "경기도": {
    "ok": true,
    "boards": 6
   }
  },
- "messages": [
-  {
-   "level": "warn",
-   "text": "서울시 누리집 채용시험 게시판을 읽지 못했습니다. 서울시 공고 가운데 나라일터에 함께 올라온 것만 보입니다. (ConnectTimeout HTTPSConnectionPool(host='www.seoul.go.kr', port=443): Max retries exceeded with url: /news/news_employ.do?bbsNo=166&cur)"
-  }
- ],
+ "messages": [],
  "queue_left": 0,
  "checked": 0,
  "downloaded": 0,
  "new_items": 0,
  "new_rows": 0,
- "requests": 33,
- "duration_sec": 73,
+ "requests": 34,
+ "duration_sec": 28,
  "first_run": false,
  "rescan": false,
  "items": 88
