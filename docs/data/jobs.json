@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-09T16:02:24+09:00",
-  "hash": "e6ee5605559641341de8dfc01b0b11024636c74f",
+  "saved_at": "2026-12-09T18:01:35+09:00",
+  "hash": "8c0956af87569eba9726f11bb7b325a86006fecb",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,76 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401686",
+   "key": "nara|지역중심금연지원서비스사업기간제근로자금연상담사채용공고|서울특별시영등포구보건소|2026-12-16",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "지역중심 금연지원서비스사업 기간제근로자(금연상담사) 채용 공고",
+   "org": "서울특별시 영등포구 보건소",
+   "org_type": "지자체",
+   "posted": "2026-12-09",
+   "start": "2026-12-14",
+   "deadline": "2026-12-16",
+   "deadline_time": null,
+   "grade": "기간제근로자 3명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 영등포구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「기간제근로자(금연상담사)채용 공고문.hwpx」",
+     "text": "…- 간호학, 보건교육학, 보건학 등 보건의료 관련 전공자 또는 심리학, 상담학, 사회복지학 관련 전공자…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401686",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401686"
+    }
+   ],
+   "files": [
+    {
+     "name": "기간제근로자(금연상담사)채용 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EA%B8%88%EC%97%B0%EC%83%81%EB%8B%B4%EC%82%AC%29%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=1820009170677074&saveGbn=employ%2F%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%EC%B2%AD"
+    },
+    {
+     "name": "응시원서 및 자기소개서.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%B0%8F+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C.hwpx&uuid=2670009170264443&saveGbn=employ%2F%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%EC%B2%AD"
+    },
+    {
+     "name": "채용 후보자 개인정보 수집 및 이용동의서.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%ED%9B%84%EB%B3%B4%EC%9E%90+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EC%88%98%EC%A7%91+%EB%B0%8F+%EC%9D%B4%EC%9A%A9%EB%8F%99%EC%9D%98%EC%84%9C.hwpx&uuid=3420009170290443&saveGbn=employ%2F%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-09T18:01:24+09:00",
+   "updated": "2026-12-09T18:01:24+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401667",
    "key": "nara|2027년검단구보건소기간제근로자금연상담사및금연지도원채용공|인천광역시검단구보건소|2026-12-14",
@@ -6569,6 +6639,22 @@
    "org": "국가보훈부",
    "posted": "2026-12-09",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401660",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401682",
+   "title": "2026년 제1회 공무직 근로자(사무원) 경력경쟁채용시험 최종(추가)합격자 명단 공고",
+   "org": "공소청 서울광역공소청 춘천지방공소청 영월지청",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401682",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401679",
+   "title": "서울지방병무청 일반임기제공무원(복무지도관) 채용 서류전형 합격자 발표 및 면접시험 안내",
+   "org": "병무청 서울지방병무청",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401679",
    "src": "나라일터"
   },
   {
