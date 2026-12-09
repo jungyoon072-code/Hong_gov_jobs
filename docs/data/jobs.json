@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-09T12:01:38+09:00",
-  "hash": "2db0d1e40edfaeee5bfa0af71d00aa2eb9733770",
+  "saved_at": "2026-12-09T14:02:36+09:00",
+  "hash": "68e8dbadda5c1b838eb221f68630ce760bc0e704",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -6459,6 +6459,30 @@
    "org": "경찰청 부산광역시경찰청 부산중부경찰서",
    "posted": "2026-12-09",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401625",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401657",
+   "title": "경기남부보훈지청 직업상담사(공무직) 서류전형 합격자 및 면접시험 공고",
+   "org": "국가보훈부 서울지방보훈청 경기남부보훈지청",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401657",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401655",
+   "title": "영등포경찰서 기간제 근로자(시설분야) 채용 최종합격자 발표",
+   "org": "경찰청 서울특별시경찰청 서울영등포경찰서",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401655",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401648",
+   "title": "서울동작경찰서 기간제 근로자(시설관리, 동절기 난방원) 채용 최종합격자 선발 결과 공고",
+   "org": "경찰청 서울특별시경찰청 서울동작경찰서",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401648",
    "src": "나라일터"
   },
   {
