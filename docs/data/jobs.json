@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-09T20:01:26+09:00",
-  "hash": "9c064844bd620dd997a8c420f44cc25800f52d27",
+  "saved_at": "2026-12-10T00:01:41+09:00",
+  "hash": "6399613db86b32a1e1476965b0171fb43ded47d8",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -2941,7 +2941,7 @@
    "updated": "2026-12-04T08:59:29+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:471453",
@@ -5085,7 +5085,7 @@
    "updated": "2026-12-04T08:59:26+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400545",
@@ -5359,7 +5359,7 @@
    "updated": "2026-12-04T10:04:07+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400407",
@@ -5589,7 +5589,7 @@
    "updated": "2026-12-04T08:59:56+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:470923",
@@ -5726,7 +5726,7 @@
    "updated": "2026-12-04T10:02:37+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400251",
@@ -6632,6 +6632,14 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:401663",
+   "title": "국립괴산호국원 2026년 제2차 공무직 채용 최종합격자 공고",
+   "org": "국가보훈부 국립괴산호국원",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401663",
+   "src": "나라일터"
+  },
   {
    "id": "ng:401602",
    "title": "2026년도 제1회 전주지방공소청 군산지청 공무직 근로자(시설관리사) 서류전형 합격자 및 면접시험 일정 공고",
