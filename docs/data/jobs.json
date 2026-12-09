@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-09T14:02:36+09:00",
-  "hash": "68e8dbadda5c1b838eb221f68630ce760bc0e704",
+  "saved_at": "2026-12-09T16:02:24+09:00",
+  "hash": "e6ee5605559641341de8dfc01b0b11024636c74f",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,68 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401667",
+   "key": "nara|2027년검단구보건소기간제근로자금연상담사및금연지도원채용공|인천광역시검단구보건소|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년 검단구보건소 기간제근로자(금연상담사 및 금연지도원) 채용 공",
+   "org": "인천광역시 검단구 보건소",
+   "org_type": "지자체",
+   "posted": "2026-12-09",
+   "start": "2026-12-07",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "금연상담사 2명 금연지도원 2명",
+   "grades": [],
+   "region": [
+    "인천"
+   ],
+   "region_text": "인천광역시 검단구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2027년 지역사회중심금연지원서비스사업 기간제근로자 채용 공고.hwpx」",
+     "text": "…이상 졸업한 자로 다음 각 호의 어느 하나에 해당하는 자 ① 간호학, 보건교육학, 보건학 등 보건의료 관련 학과전공자 또는 심리학, 상담학, 사회복지학 관련 학과 전공자 ※ 사회복지학 전공자의 경우 상담 관련 자격증 소유자 또는 상담 관련 경력 3년 이상…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401667",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401667"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027년 지역사회중심금연지원서비스사업 기간제근로자 채용 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EC%A4%91%EC%8B%AC%EA%B8%88%EC%97%B0%EC%A7%80%EC%9B%90%EC%84%9C%EB%B9%84%EC%8A%A4%EC%82%AC%EC%97%85+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=2480547140565646&saveGbn=employ%2Fthddl425"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-09T16:01:44+09:00",
+   "updated": "2026-12-09T16:01:44+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401634",
    "key": "nara|2026년제4회성주군시간선택제임기제공무원임용시험계획공고|경상북도성주군|2026-12-24",
@@ -6483,6 +6545,30 @@
    "org": "경찰청 서울특별시경찰청 서울동작경찰서",
    "posted": "2026-12-09",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401648",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401672",
+   "title": "서울성북경찰서 공무직 근로자(청사방호) 서류심사결과안내",
+   "org": "경찰청 서울특별시경찰청 서울성북경찰서",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401672",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401669",
+   "title": "서울특별시경찰청 3기동단 기간제 근로자(시설관리) 서류합격자 및 면접일정 공고",
+   "org": "경찰청 서울특별시경찰청 기동단 3기동대",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401669",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401660",
+   "title": "2026년 심리재활상담사 채용 서류전형 합격자 및 면접시험 계획 공고",
+   "org": "국가보훈부",
+   "posted": "2026-12-09",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401660",
    "src": "나라일터"
   },
   {
