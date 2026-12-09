@@ -1,30 +1,35 @@
 {
- "generated_at": "2026-12-09T10:02:06+09:00",
+ "generated_at": "2026-12-09T12:01:38+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 254
+   "rows": 275
   },
   "서울시": {
    "ok": true,
-   "rows": 18
+   "rows": 20
   },
   "경기도": {
    "ok": true,
    "boards": 6
   }
  },
- "messages": [],
- "queue_left": 0,
- "checked": 3,
- "downloaded": 0,
- "new_items": 0,
- "new_rows": 8,
- "requests": 37,
- "duration_sec": 79,
+ "messages": [
+  {
+   "level": "info",
+   "text": "확인할 공고가 1건 남아 다음 실행들에서 이어서 확인합니다."
+  }
+ ],
+ "queue_left": 1,
+ "checked": 13,
+ "downloaded": 12,
+ "new_items": 1,
+ "new_rows": 24,
+ "requests": 61,
+ "duration_sec": 52,
  "first_run": false,
  "rescan": false,
- "items": 88
+ "items": 89
 }
