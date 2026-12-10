@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-10T16:02:30+09:00",
-  "hash": "2a81c5deab5c4fed31b0ab8e978329cafee21300",
+  "saved_at": "2026-12-10T18:02:44+09:00",
+  "hash": "36f46933581175d24d65d45ab97372c3770ced61",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -778,6 +778,81 @@
    "notes": [],
    "first_seen": "2026-12-08T10:02:21+09:00",
    "updated": "2026-12-08T10:02:21+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401836",
+   "key": "nara|27년고용센터기간제직업상담원일반장애인채용공고성남지청|고용노동부경기지방고용노동청성남지청|2026-12-14",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "\\27년 고용센터 기간제 직업상담원(일반,장애인) 채용 공고(성남지청)",
+   "org": "고용노동부 경기지방고용노동청 성남지청",
+   "org_type": "국가",
+   "posted": "2026-12-07",
+   "start": "2026-12-14",
+   "deadline": "2026-12-14",
+   "deadline_time": null,
+   "grade": "기간제근로자 7명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 성남시, 경기도 하남시, 경기도 이천시, 경기도 광주시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf」",
+     "text": "…련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf」",
+     "text": "…· 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf」",
+     "text": "…고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용 을 기재해주십시오. 과 목 명 주 요 내 용 교육시간 (예)직업심리학 직업상담 이론 및, 수행에 필요한 기초 지식 습득 16시간…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401836",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401836"
+    }
+   ],
+   "files": [
+    {
+     "name": "(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD%EA%B3%B5%EA%B3%A0+2026-174%ED%98%B8%2927%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%84%BC%ED%84%B0+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90%28%EC%9D%BC%EB%B0%98%2C+%EC%9E%A5%EC%95%A0%EC%9D%B8%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=1115632150693597&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD"
+    },
+    {
+     "name": "(붙임) 입사지원서, 경력기술서, 자기소개서, 동의서 등.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C%2C+%EA%B2%BD%EB%A0%A5%EA%B8%B0%EC%88%A0%EC%84%9C%2C+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C%2C+%EB%8F%99%EC%9D%98%EC%84%9C+%EB%93%B1.hwpx&uuid=2465632150238644&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-10T18:02:24+09:00",
+   "updated": "2026-12-10T18:02:24+09:00",
    "alias": [],
    "changes": [],
    "closed": false
