@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-10T18:02:44+09:00",
-  "hash": "36f46933581175d24d65d45ab97372c3770ced61",
+  "saved_at": "2026-12-11T00:01:24+09:00",
+  "hash": "85fb8f48fb5805ffa21c7ccbc7440e353099555f",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -780,7 +780,7 @@
    "updated": "2026-12-08T10:02:21+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401836",
@@ -2211,7 +2211,7 @@
    "updated": "2026-12-04T16:01:27+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401307",
@@ -3040,7 +3040,7 @@
    "updated": "2026-12-04T08:59:30+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401093",
@@ -4198,7 +4198,7 @@
    "updated": "2026-12-04T09:00:05+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400907",
@@ -4264,7 +4264,7 @@
    "updated": "2026-12-04T09:00:04+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400908",
@@ -4357,7 +4357,7 @@
    "updated": "2026-12-04T09:00:03+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400915",
@@ -4443,7 +4443,7 @@
    "updated": "2026-12-04T09:00:01+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400814",
@@ -5463,7 +5463,7 @@
    "updated": "2026-12-04T09:00:46+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:470991",
@@ -6131,7 +6131,7 @@
    "updated": "2026-12-04T12:01:55+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400175",
@@ -6798,6 +6798,14 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:401717",
+   "title": "충남대학교 한시임기제 공무원 8호(행정) 경력경쟁채용시험 최종합격자 공고",
+   "org": "충남대학교",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401717",
+   "src": "나라일터"
+  },
   {
    "id": "ng:401663",
    "title": "국립괴산호국원 2026년 제2차 공무직 채용 최종합격자 공고",
