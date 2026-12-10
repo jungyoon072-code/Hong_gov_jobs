@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T00:01:24+09:00",
-  "hash": "85fb8f48fb5805ffa21c7ccbc7440e353099555f",
+  "saved_at": "2026-12-11T08:02:17+09:00",
+  "hash": "84c3be4041c4f0873d1817657db1ecdbd37f1543",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -6804,6 +6804,14 @@
    "org": "충남대학교",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401717",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401872",
+   "title": "서울경찰청 3기동단 공무직 기간제근로자(시설관리) 최종 합격자 공고문",
+   "org": "경찰청 서울특별시경찰청 기동단 3기동대",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401872",
    "src": "나라일터"
   },
   {
