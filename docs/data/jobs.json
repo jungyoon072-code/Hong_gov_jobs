@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-10T14:01:34+09:00",
-  "hash": "96d11f7214f893257bc39125ad9ebb9b02d9483c",
+  "saved_at": "2026-12-10T16:02:30+09:00",
+  "hash": "2a81c5deab5c4fed31b0ab8e978329cafee21300",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,97 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401828",
+   "key": "nara|국민권익위원회특이민원전문대응관채용공고기간제전국|국민권익위원회|2026-12-21",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "국민권익위원회「특이민원 전문대응관」채용 공고(기간제, 전국)",
+   "org": "국민권익위원회",
+   "org_type": "국가",
+   "posted": "2026-12-10",
+   "start": "2026-12-10",
+   "deadline": "2026-12-21",
+   "deadline_time": null,
+   "grade": "기간제 75명",
+   "grades": [],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고 본문 자격요건에 심리학",
+   "terms": [
+    "심리분야",
+    "심리상담",
+    "임상심리사",
+    "정신건강임상심리사",
+    "전문상담교사",
+    "청소년상담사",
+    "임상심리전문",
+    "상담심리사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…- 근무기관(근무지), 분야별(심리, 법률, 행정) 구분 모집…"
+    },
+    {
+     "where": "공고문 「(제2026–131호)특이민원전문대응관채용공고.hwpx」",
+     "text": "…에 따라 설치된 국ㆍ공립학교를 포함한다) □ 세부 응시자격 및 우대요건 ※ 원서접수 마감일 기준 구분 | 요건 응시 자격 | 심리 | 자격증 |  심리·상담 관련 자격증이 있는 사람 * 인정자격(2급이상) : 임상심리사, 정신건강임상심리사, 정신건강사회…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(제2026–131호)특이민원전문대응관채용공고.hwpx」",
+     "text": "…경력 |  심리·상담 관련 학사학위 취득 후 3년 이상 관련 실무경력 있는 사람  심리·상담 관련 석사학위 취득 후 1년 이상 관련 실무경력 있는 사람 * 관련 학과 : 상담심리학, 심리학, 교육학(상담) 등 *…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(제2026–131호)특이민원전문대응관채용공고.hwpx」",
+     "text": "…원 요청한 특이민원 출장 대응 - (기관 주재형) 주재 기관에 상주하며, 주재 기관에서 발생한 특이민원 위주 현장 대응 * (심리 분야) 경청·공감 및 지속 상담·관리를 통해 민원인 일상복귀 지원 등 * (법률 분야) 민원 해결 불가 사유 법률적 설명, 폭언·…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401828",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401828"
+    }
+   ],
+   "files": [
+    {
+     "name": "(제2026–131호)특이민원전문대응관채용공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%A0%9C2026%E2%80%93131%ED%98%B8%29%ED%8A%B9%EC%9D%B4%EB%AF%BC%EC%9B%90%EC%A0%84%EB%AC%B8%EB%8C%80%EC%9D%91%EA%B4%80%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.hwpx&uuid=9681953140544630&saveGbn=employ%2F%EA%B5%AD%EB%AF%BC%EA%B6%8C%EC%9D%B5%EC%9C%84%EC%9B%90%ED%9A%8C"
+    },
+    {
+     "name": "(제2026–131호)특이민원전문대응관채용공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%A0%9C2026%E2%80%93131%ED%98%B8%29%ED%8A%B9%EC%9D%B4%EB%AF%BC%EC%9B%90%EC%A0%84%EB%AC%B8%EB%8C%80%EC%9D%91%EA%B4%80%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.pdf&uuid=0692053140338250&saveGbn=employ%2F%EA%B5%AD%EB%AF%BC%EA%B6%8C%EC%9D%B5%EC%9C%84%EC%9B%90%ED%9A%8C"
+    },
+    {
+     "name": "제출서류양식.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%EC%96%91%EC%8B%9D.hwpx&uuid=2042053140686519&saveGbn=employ%2F%EA%B5%AD%EB%AF%BC%EA%B6%8C%EC%9D%B5%EC%9C%84%EC%9B%90%ED%9A%8C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "국민권익위원회",
+   "notes": [],
+   "first_seen": "2026-12-10T16:01:56+09:00",
+   "updated": "2026-12-10T16:01:56+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401692",
    "key": "nara|2026년도제15회계약직원영상촬영제작국제교류전문상담원경력경쟁채용공고|전남대학교|2026-12-21",
@@ -6695,6 +6786,14 @@
    "posted": "2026-12-10",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471977",
    "src": "서울시"
+  },
+  {
+   "id": "ng:401839",
+   "title": "26년 화천서 무기계약 근로자(보일러 등 시설관리, 청사방호) 채용 면접일정 변경 공고",
+   "org": "경찰청 강원특별자치도경찰청 화천경찰서",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401839",
+   "src": "나라일터"
   },
   {
    "id": "ng:401602",
