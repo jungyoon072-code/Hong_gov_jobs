@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-10T00:01:41+09:00",
-  "hash": "6399613db86b32a1e1476965b0171fb43ded47d8",
+  "saved_at": "2026-12-10T10:01:58+09:00",
+  "hash": "8be8f759c779af124de5eed032b82d3789fe85d9",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -6638,6 +6638,22 @@
    "org": "국가보훈부 국립괴산호국원",
    "posted": "2026-12-10",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401663",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401726",
+   "title": "국립5.18민주묘지관리소 조경실무관(공무직) 채용시험 최종합격자 및 제출서류 안내 공고",
+   "org": "국가보훈부 국립5.18민주묘지관리소",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401726",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401713",
+   "title": "(서류전형 합격자 발표) 대전충남지방병무청 한시임기제공무원 채용시험 서류전형 합격자 발표 및 면접시험 시행계획 공고",
+   "org": "병무청 대전충남지방병무청",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401713",
    "src": "나라일터"
   },
   {
