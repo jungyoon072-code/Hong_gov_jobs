@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-10T10:01:58+09:00",
-  "hash": "8be8f759c779af124de5eed032b82d3789fe85d9",
+  "saved_at": "2026-12-10T12:01:28+09:00",
+  "hash": "baebebb641f97b26acf1f0946758ee9d3d094a26",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -6654,6 +6654,30 @@
    "org": "병무청 대전충남지방병무청",
    "posted": "2026-12-10",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401713",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401780",
+   "title": "제주서부경찰서 무기계약직(청사방호직) 채용 서류심사 합격자 및 면접시험 일정 알림",
+   "org": "경찰청 제주특별자치도경찰청 제주서부경찰서",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401780",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401758",
+   "title": "충청북도경찰청 무기계약근로자 채용 최종합격자 및 예비합격자 공고",
+   "org": "경찰청 충청북도경찰청",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401758",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401735",
+   "title": "국립4·19민주묘지관리소 공무직 근로자(환경실무관) 서류전형 합격자 발표 및 면접시험 공고",
+   "org": "국가보훈부 국립4.19민주묘지관리소",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401735",
    "src": "나라일터"
   },
   {
