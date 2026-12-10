@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-10T12:01:28+09:00",
-  "hash": "baebebb641f97b26acf1f0946758ee9d3d094a26",
+  "saved_at": "2026-12-10T14:01:34+09:00",
+  "hash": "96d11f7214f893257bc39125ad9ebb9b02d9483c",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -6679,6 +6679,22 @@
    "posted": "2026-12-10",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401735",
    "src": "나라일터"
+  },
+  {
+   "id": "ng:401811",
+   "title": "외교부 영사안전콜센터 공무직 근로자(일반상담관, 통역상담관) 및 기간제 근로자(일반상담관) 채용 시험 최종 합격자 공고",
+   "org": "외교부",
+   "posted": "2026-12-10",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401811",
+   "src": "나라일터"
+  },
+  {
+   "id": "se:471977",
+   "title": "서울특별시 어린이병원 임기제공무원(인지학습치료사 8급) 서류전형 결과 발표 및 면접시험 공고",
+   "org": "서울특별시 원무과",
+   "posted": "2026-12-10",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471977",
+   "src": "서울시"
   },
   {
    "id": "ng:401602",
