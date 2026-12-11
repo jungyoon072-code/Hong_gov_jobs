@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T11:03:11+09:00",
-  "hash": "8f54fa4f09f9c9eb7ab7ba09a712b3f8b2f438c1",
+  "saved_at": "2026-12-11T12:02:00+09:00",
+  "hash": "90ac8e1ecd834497bec1f1f17f7306da7a5e0086",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7442,6 +7442,14 @@
    "org": "국방부",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401919",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401920",
+   "title": "[인천경찰청 경찰특공대] 무기계약직(시설관리) 최종합격자 발표",
+   "org": "경찰청 인천광역시경찰청 특공대",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401920",
    "src": "나라일터"
   },
   {
