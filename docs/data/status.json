@@ -1,46 +1,38 @@
 {
- "generated_at": "2026-12-11T09:50:33+09:00",
+ "generated_at": "2026-12-11T09:54:54+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
-   "ok": false,
-   "message": "접속 실패"
+   "ok": true,
+   "via": "gojobs",
+   "rows": 278
   },
   "서울시": {
    "ok": true,
    "rows": 17
   },
   "경기도": {
-   "ok": false,
-   "message": "HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /ajax/board/getList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7619c59e35"
+   "ok": true,
+   "boards": 6
   }
  },
  "messages": [
   {
-   "level": "warn",
-   "text": "이번 확인에서 나라일터·정책브리핑, 경기도청 누리집에 접속하지 못했습니다. 나라일터 공고는 이번에 새로 모으지 못했지만, 이미 모아 둔 공고는 그대로 보입니다. GitHub 서버(해외)에서 한국 관공서 누리집에 접속할 때 가끔 생기는 일이라, 몇 분 뒤 다른 GitHub 서버에서 자동으로 한 번 더 확인합니다. (나라일터: 응답 없음, 정책브리핑: 응답 없음, 경기도청: 응답 없음)"
+   "level": "info",
+   "text": "확인할 공고가 1건 남아 다음 실행들에서 이어서 확인합니다."
   }
  ],
- "queue_left": 0,
- "checked": 0,
- "downloaded": 0,
- "new_items": 0,
- "new_rows": 3,
- "requests": 1,
- "duration_sec": 74,
+ "queue_left": 1,
+ "checked": 12,
+ "downloaded": 11,
+ "new_items": 2,
+ "new_rows": 29,
+ "requests": 60,
+ "duration_sec": 57,
  "first_run": false,
  "rescan": false,
- "items": 94,
- "retry_run": false,
- "retry_scheduled": true,
- "net_fail": {
-  "나라일터": {
-   "n": 1,
-   "since": "2026-12-11T09:49:56+09:00"
-  },
-  "경기도": {
-   "n": 1,
-   "since": "2026-12-11T09:50:33+09:00"
-  }
- }
+ "items": 96,
+ "retry_run": true,
+ "retry_scheduled": false,
+ "net_fail": {}
 }
