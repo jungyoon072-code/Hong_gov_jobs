@@ -60,8 +60,20 @@ def extract(name, data):
         return "", kind or "?", f"읽기 실패: {type(e).__name__}"
 
 
+_SURROGATE = re.compile("[\ud800-\udfff]")
+
+
+def _fix_surrogates(t):
+    """한글(HWP) 본문은 2바이트씩 읽어 글자로 바꾸므로, 이모지·특수기호 같은 글자가 반쪽짜리 글자 두 개로
+    남을 수 있습니다. 그대로 두면 저장할 때 UnicodeEncodeError 가 나서 그 공고를 건너뛰게 되므로,
+    짝이 맞는 것은 원래 글자로 합치고 짝 없는 것은 지웁니다."""
+    if not _SURROGATE.search(t):
+        return t
+    return t.encode("utf-16-le", "surrogatepass").decode("utf-16-le", "replace").replace("�", "")
+
+
 def _cap(t):
-    t = t or ""
+    t = _fix_surrogates(t or "")
     t = re.sub(r"[ \t ]+", " ", t)
     t = re.sub(r"\n\s*\n+", "\n", t)
     return t[:MAX_CHARS].strip()
