@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T12:02:00+09:00",
-  "hash": "90ac8e1ecd834497bec1f1f17f7306da7a5e0086",
+  "saved_at": "2026-12-11T14:01:27+09:00",
+  "hash": "9e6e95e8fc3dcc2f95ffde5a704f468129ccadb1",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7450,6 +7450,30 @@
    "org": "경찰청 인천광역시경찰청 특공대",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401920",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401939",
+   "title": "2026년 제1회 대전보호관찰소 기간제근로자(청소원) 채용 최종합격자 명단 및 채용서류 제출 안내",
+   "org": "법무부 대전보호관찰소",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401939",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401937",
+   "title": "기간제근로자(직업상담원 출산휴가 육아휴직 대체 인력)채용 서류전형 합격자공고 및 면접일정 안내(성남지청)",
+   "org": "고용노동부 경기지방고용노동청 성남지청",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401937",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401936",
+   "title": "2026년 제1회 국가정보자원관리원 광주센터 공무직(환경실무원) 공개경쟁채용시험 면접전형 합격자 및 서류제출 안내 공고",
+   "org": "행정안전부 국가정보자원관리원 광주센터",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401936",
    "src": "나라일터"
   },
   {
