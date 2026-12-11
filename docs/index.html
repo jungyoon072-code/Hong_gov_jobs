@@ -338,7 +338,7 @@ mark {
     3: "상담·정신건강·피해자 지원처럼 가까운 분야이지만 심리학 언급은 확인하지 못한 공고",
   };
   const TYPE_ORDER = ["임기제", "시간선택제", "일반직", "별정직", "개방형·공모", "군무원", "특정직", "공무원(구분 미상)",
-                      "공무직·기간제", "교원", "공공기관", "교육청", "기타", "전입·파견"];
+                      "공무직·기간제", "공공기관", "교육청", "교원", "기타", "전입·파견"];
   const TYPE_HELP = {
     "특정직": "경찰·소방 등 특정직 공무원", "공무원(구분 미상)": "공무원 채용이지만 고용형태를 공고명에서 확인하지 못함",
     "공무직·기간제": "공무원이 아닌 공무직·기간제·계약직", "전입·파견": "현직 공무원만 지원할 수 있는 전입·파견 모집",
@@ -385,7 +385,7 @@ mark {
 
   // ---------- 상태 ----------
   let DATA = { meta: {}, items: [], followups: [] }, STATUS = null, ITEMS = [], ARCHIVE = null, BASELINE = 0, FIRST_VISIT = false;
-  let DEFAULT_TYPES = TYPE_ORDER.slice(0, 9);  // 공무원 고용형태 + 공무직·기간제(수집기의 default_types 가 오면 그것을 씀)
+  let DEFAULT_TYPES = TYPE_ORDER.slice(0, 11);  // 공무원 고용형태 + 공무직·기간제·공공기관·교육청(수집기의 default_types 가 오면 그것을 씀)
   const view = { q: "", lv: new Set([1, 2, 3]), ty: new Set(DEFAULT_TYPES), rg: new Set(), fd: new Set(), src: new Set(), star: false, applied: false, closed: false, onlyNew: false, sort: "new" };
   let stars = new Set(store.get("psyjobs-star", []));
   let applied = store.get("psyjobs-apply", {});
