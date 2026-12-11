@@ -16,6 +16,8 @@ from datetime import datetime, timedelta
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
 
+import requests
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from classify import (DEFAULT_VISIBLE_TYPES, Rules, classify, employment_types,  # noqa: E402
@@ -110,6 +112,122 @@ class Status:
         write_json(STATUS, self.d)
 
 
+# ---------------------------------------------------------------- 잠시 접속이 안 되는 경우
+
+def is_temporary(e):
+    """접속 시간 초과·연결 끊김·서버 장애처럼, 잠시 뒤나 다른 서버에서 다시 하면 풀릴 만한 문제인지."""
+    if isinstance(e, (requests.ConnectionError, requests.Timeout, SiteDown)):
+        return True
+    if isinstance(e, requests.HTTPError):
+        code = getattr(getattr(e, "response", None), "status_code", 0) or 0
+        return code in (403, 429) or code >= 500
+    return False
+
+
+def short_reason(e):
+    if isinstance(e, SiteDown):
+        return "접속 안 됨"
+    if isinstance(e, requests.exceptions.ConnectTimeout):
+        return "응답 없음"
+    if isinstance(e, requests.exceptions.ReadTimeout):
+        return "응답 늦음"
+    if isinstance(e, requests.exceptions.SSLError):
+        return "보안 연결 실패"
+    if isinstance(e, requests.ConnectionError):
+        return "연결 끊김"
+    if isinstance(e, requests.HTTPError):
+        code = getattr(getattr(e, "response", None), "status_code", None)
+        return f"서버 응답 {code}" if code else "서버 오류"
+    return type(e).__name__
+
+
+class NetTrouble:
+    """관공서 누리집에 잠시 접속이 안 된 일을 기록합니다.
+
+    GitHub 서버(해외)에서 한국 관공서 누리집에 접속하면, 서버에 따라 가끔 연결이 안 될 때가 있습니다.
+    그럴 때는 빨간 '수집 실패' 대신 노란 안내를 하나 띄우고, 새 GitHub 서버에서 한 번 더 수집하도록 알립니다.
+    언제부터 몇 번 연달아 안 됐는지는 state.json 의 net_fail 에 남기고, 반나절 넘게 이어질 때만 빨간 안내로 올립니다.
+    """
+
+    ESCALATE_HOURS = 12
+    WHERE = {"나라일터": "나라일터·정책브리핑", "서울시": "서울시 누리집", "경기도": "경기도청 누리집"}
+
+    def __init__(self, state, status, retry_run):
+        if not isinstance(state.get("net_fail"), dict):
+            state["net_fail"] = {}
+        self.streak = state["net_fail"]
+        self.status = status
+        self.retry_run = retry_run
+        self.now = []  # 이번 실행에서 접속이 안 된 곳
+        self.any_fail = False
+        self.want_retry = False
+
+    def ok(self, name):
+        self.streak.pop(name, None)
+
+    def fail(self, name, reason):
+        cur = self.streak.get(name)
+        if not isinstance(cur, dict) or not cur.get("since"):
+            cur = {"n": 0, "since": iso_now()}
+        cur["n"] = int(cur.get("n") or 0) + 1
+        self.streak[name] = cur
+        try:
+            since = datetime.fromisoformat(cur["since"])
+            hours = (now_kst() - since).total_seconds() / 3600
+            since_txt = f"{since.month}월 {since.day}일 {since:%H:%M}"
+        except (TypeError, ValueError):
+            hours, since_txt = 0, "얼마 전"
+        self.now.append({"name": name, "reason": reason, "n": cur["n"], "hours": hours, "since": since_txt})
+        self.any_fail = True
+        self.want_retry = True
+
+    def _report(self):
+        calm = []
+        for x in self.now:
+            if x["n"] < 2 or x["hours"] < self.ESCALATE_HOURS:
+                calm.append(x)
+                continue
+            long_ = f"{x['since']}부터 {int(x['hours'])}시간 넘게(연달아 {x['n']}번) 접속하지 못하고 있습니다."
+            if x["name"] == "나라일터":
+                self.status.msg("error", f"나라일터와 정책브리핑에 {long_} 그동안 올라온 나라일터 공고는 이 사이트에 빠져 있을 수 "
+                                         "있으니 나라일터에서 직접 확인해 주세요. 하루 넘게 이어지면 Actions 탭에서 '연결점검'을 "
+                                         f"실행해 로그를 Claude에게 보여 주세요. ({x['reason']})")
+            else:
+                where = "서울시" if x["name"] == "서울시" else "경기도청"
+                self.status.msg("warn", f"{where} 누리집에 {long_} {where} 게시판에만 올라오는 공고는 빠질 수 있습니다. "
+                                        f"({x['reason']})")
+        if not calm:
+            return
+        names = [x["name"] for x in calm]
+        text = "이번 확인에서 " + ", ".join(self.WHERE[n] for n in names) + "에 접속하지 못했습니다."
+        top = max(calm, key=lambda x: x["n"])
+        if top["n"] >= 2:
+            text += f" {top['since']}부터 연달아 {top['n']}번째입니다."
+        if "나라일터" in names:
+            text += " 나라일터 공고는 이번에 새로 모으지 못했지만, 이미 모아 둔 공고는 그대로 보입니다."
+        else:
+            text += " " + "·".join(names) + " 공고 가운데 나라일터에 함께 올라온 것은 그대로 모읍니다."
+        if self.retry_run and top["n"] >= 2:
+            text += " 다른 GitHub 서버에서 다시 확인해도 접속되지 않아, 다음 정기 확인 때 다시 시도합니다."
+        elif self.retry_run:
+            text += " 다음 정기 확인 때 다시 시도합니다."
+        else:
+            text += (" GitHub 서버(해외)에서 한국 관공서 누리집에 접속할 때 가끔 생기는 일이라, "
+                     "몇 분 뒤 다른 GitHub 서버에서 자동으로 한 번 더 확인합니다.")
+        why = [x["reason"] if x["name"] == "나라일터" else f"{'서울시' if x['name'] == '서울시' else '경기도청'}: {x['reason']}"
+               for x in calm if x["reason"]]
+        if why:
+            text += " (" + ", ".join(why) + ")"
+        self.status.msg("warn", text)
+
+    def finish(self, state):
+        """안내를 남기고, 새 서버에서 다시 수집해야 하는지 돌려줍니다."""
+        self._report()
+        if not self.streak:
+            state.pop("net_fail", None)
+        return self.want_retry and not self.retry_run
+
+
 # ---------------------------------------------------------------- 공고 열쇠
 
 def pkey(row):
@@ -190,7 +308,8 @@ def read_docs(fetcher, files, budget, notes):
 # ---------------------------------------------------------------- 목록 훑기
 
 def pick_nara(f, status, cfg):
-    tried = []
+    """(읽을 곳, 실패 정보). 나라일터에 직접 안 되면 정책브리핑으로, 둘 다 안 되면 (None, 실패 정보)."""
+    tried, short, temporary = [], [], True
     for cls in (Gojobs, KoreaKr):
         b = cls(f)
         try:
@@ -199,14 +318,14 @@ def pick_nara(f, status, cfg):
                 status.msg("info", "나라일터(gojobs.go.kr)에 직접 접속하지 못해, 나라일터 공고를 그대로 싣는 "
                                    "정책브리핑(korea.kr) 채용정보에서 같은 공고를 읽었습니다. 이 경로로 온 공고는 "
                                    "근무지역·채용직급 칸이 비어 있을 수 있습니다.")
-            return b
+            return b, None
         except Exception as e:
             tried.append(f"{cls.label}: {type(e).__name__} {str(e)[:120]}")
+            short.append(f"{'나라일터' if cls is Gojobs else '정책브리핑'}: {short_reason(e)}")
+            temporary = temporary and is_temporary(e)
             f.mark_down(b.list_url, str(e)[:80])
             log(f"  - {cls.label} 접속 실패: {type(e).__name__} {str(e)[:200]}")
-    status.msg("error", "나라일터와 정책브리핑 둘 다 접속하지 못했습니다. 나라일터 공고는 이번에 새로 모으지 못했습니다. "
-                        "(" + " / ".join(tried) + ")")
-    return None
+    return None, {"temporary": temporary, "detail": " / ".join(tried), "short": ", ".join(short)}
 
 
 def scan_pages(fetch_page, since, max_pages, deadline_ts, label):
@@ -493,6 +612,9 @@ def main():
     cache = TextCache(CACHE)
     found = []
     new_rows = 0
+    trouble = NetTrouble(state, status, retry_run=os.environ.get("RETRY") == "true")
+    if trouble.retry_run:
+        log("(앞선 실행에서 접속이 안 된 곳이 있어, 새 GitHub 서버에서 다시 확인하는 실행입니다)\n")
 
     def scan_since(name):
         last = state["scan"].get(name)
@@ -505,8 +627,9 @@ def main():
     nara = None
     if cfg["sources"].get("나라일터", True):
         log("■ 나라일터")
-        nara = pick_nara(f, status, cfg)
+        nara, why = pick_nara(f, status, cfg)
         if nara:
+            trouble.ok("나라일터")
             since, deep = scan_since("nara")
             per = 10 if nara.key == "gojobs" else 20
             maxp = (backfill * 140 // per + 20) if deep else 30
@@ -522,8 +645,16 @@ def main():
             except Exception as e:
                 status.src("나라일터", ok=False, via=nara.key, message=str(e)[:200])
                 status.msg("warn", f"나라일터 목록을 읽다가 멈췄습니다: {type(e).__name__} {str(e)[:160]}")
+                if is_temporary(e):
+                    trouble.want_retry = True
         else:
             status.src("나라일터", ok=False, message="접속 실패")
+            if why["temporary"]:
+                trouble.fail("나라일터", why["short"])
+            else:
+                status.msg("error", "나라일터와 정책브리핑 목록을 둘 다 읽지 못했습니다(누리집 화면이 바뀌었을 수 있습니다). "
+                                    "나라일터 공고는 이번에 새로 모으지 못했습니다. Actions 탭에서 '연결점검'을 실행해 "
+                                    "로그를 Claude에게 보여 주세요. (" + why["detail"] + ")")
 
     # ---------------- 서울시
     if cfg["sources"].get("서울시", True):
@@ -534,13 +665,18 @@ def main():
             rows, done = scan_pages(lambda p: se.list_page(p, per=50), since, 60 if deep else 4, scan_end, "서울시")
             found += rows
             status.src("서울시", ok=True, rows=len(rows))
+            trouble.ok("서울시")
             log(f"  {since} 이후 공고 {len(rows)}건")
             if done:
                 state["scan"]["seoul"] = tstr
         except Exception as e:
             status.src("서울시", ok=False, message=str(e)[:200])
-            status.msg("warn", "서울시 누리집 채용시험 게시판을 읽지 못했습니다. 서울시 공고 가운데 나라일터에 함께 "
-                               f"올라온 것만 보입니다. ({type(e).__name__} {str(e)[:120]})")
+            log(f"  - 서울시 접속 실패: {type(e).__name__} {str(e)[:200]}")
+            if is_temporary(e):
+                trouble.fail("서울시", short_reason(e))
+            else:
+                status.msg("warn", "서울시 누리집 채용시험 게시판을 읽지 못했습니다. 서울시 공고 가운데 나라일터에 함께 "
+                                   f"올라온 것만 보입니다. ({type(e).__name__} {str(e)[:120]})")
 
     # ---------------- 경기도
     if cfg["sources"].get("경기도", True):
@@ -565,10 +701,15 @@ def main():
                     break
         if ok_boards:
             status.src("경기도", ok=True, boards=ok_boards)
+            trouble.ok("경기도")
         else:
             status.src("경기도", ok=False, message=str(fail)[:200])
-            status.msg("warn", "경기도청 누리집에 접속하지 못했습니다(해외 서버 접속을 막아 두었을 수 있습니다). "
-                               "경기도·시군 공고 가운데 나라일터에 함께 올라온 것은 그대로 모읍니다.")
+            if is_temporary(fail):
+                trouble.fail("경기도", short_reason(fail))
+            else:
+                status.msg("warn", "경기도청 채용 게시판을 읽지 못했습니다(누리집 화면이 바뀌었을 수 있습니다). "
+                                   "경기도·시군 공고 가운데 나라일터에 함께 올라온 것은 그대로 모읍니다. "
+                                   f"({type(fail).__name__} {str(fail)[:120]})")
 
     # ---------------- 공고명으로 먼저 가르기
     queued = {q["key"] for q in state["queue"]}
@@ -786,6 +927,7 @@ def main():
     state["orgs"] = sorted(o for o in orgs if o)[-400:]
     state["config_hash"] = cfg_hash
     state.pop("updated", None)
+    retry_needed = trouble.finish(state)
     if json.dumps(state, ensure_ascii=False, sort_keys=True) != json.dumps(read_json(STATE, {}), ensure_ascii=False, sort_keys=True):
         write_json(STATE, state, compact_out=True)
     keep_keys = {it["key"] for it in items.values()} | {q["key"] for q in state["queue"]} | {
@@ -826,15 +968,20 @@ def main():
     status.save({"queue_left": len(state["queue"]), "checked": checked, "downloaded": budget["downloaded"],
                  "new_items": new_items, "new_rows": new_rows, "requests": f.count,
                  "duration_sec": round(time.time() - t_start), "first_run": first_run,
-                 "rescan": rescan, "items": len(out_items)})
+                 "rescan": rescan, "items": len(out_items),
+                 "retry_run": trouble.retry_run, "retry_scheduled": retry_needed,
+                 "net_fail": dict(trouble.streak)})
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
         with open(gh_out, "a", encoding="utf-8") as fp:
             fp.write(f"cache_changed={'true' if cache_changed else 'false'}\n")
+            fp.write(f"retry_needed={'true' if retry_needed else 'false'}\n")
     log(f"\n완료: 공고 {len(out_items)}건(새 {new_items}건), 요청 {f.count}회, {round(time.time() - t_start)}초")
-    if not ok_sources:
-        return 1
+    if retry_needed:
+        log("접속이 안 된 곳이 있어, 몇 분 뒤 새 GitHub 서버에서 한 번 더 수집하도록 알립니다.")
     if any(m["level"] == "error" for m in status.d["messages"]):
+        return 1
+    if not ok_sources and not trouble.any_fail:
         return 1
     return 0
 
