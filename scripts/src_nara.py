@@ -33,7 +33,7 @@ class Gojobs:
         return f"{GOJOBS}/apmList.do?menuNo=401&mngrMenuYn=N&selMenuNo=400&upperMenuNo="
 
     def probe(self):
-        r = self.f.get(self.home(), retries=0, timeout=(8, 25))
+        r = self.f.get(self.home(), retries=1, timeout=(8, 25))
         r.raise_for_status()
         if "apmTbl" not in decode_html(r):
             raise ValueError("모집공고 목록 표(apmTbl)를 찾지 못했습니다")
@@ -148,7 +148,7 @@ class KoreaKr:
         self.list_url = f"{KOREA}/archive/recruitInfoList.do"
 
     def probe(self):
-        r = self.f.get(self.list_url, retries=0, timeout=(8, 25))
+        r = self.f.get(self.list_url, retries=1, timeout=(8, 25))
         r.raise_for_status()
         if "recruitInfoView" not in decode_html(r):
             raise ValueError("채용정보 목록을 찾지 못했습니다")
