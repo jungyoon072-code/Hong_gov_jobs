@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T16:01:58+09:00",
-  "hash": "8ea6c7dd35d832e516e8a797dafd1b18e7b8567f",
+  "saved_at": "2026-12-11T20:01:55+09:00",
+  "hash": "8a52ea0645128dab77e1c8dcb76d24473b591b49",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,72 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "gg:281156766",
+   "key": "gg|281156766",
+   "src": [
+    "경기도"
+   ],
+   "via": "gg",
+   "title": "경기연구원 경기의정연구센터 계약직 연구인력 모집(초빙선임 가급)",
+   "org": "경기연구원",
+   "org_type": "공공",
+   "posted": "2026-12-11",
+   "start": null,
+   "deadline": "2026-12-21",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [
+    "가급"
+   ],
+   "region": [
+    "경기"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년",
+    "연구"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담센터"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…계법령에 의한다 . ※ 취업보호 ( 지원 ) 대상자 여부와 가점비율은 본인이 사전에 직접 국가보훈처 및 지방보훈청 등 ( 보훈상담센터 ☏ 1577-0606) 에서 확인하여야 함 . ④ 장애인 가점부여대상은 「 장애인 고용촉진 및 직업재활법 」 제 2 조에 따…"
+    }
+   ],
+   "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=281156766&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1",
+   "links": [
+    {
+     "label": "경기도",
+     "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=281156766&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1"
+    }
+   ],
+   "files": [
+    {
+     "name": "경기연구원 채용공고문(의정센터_초빙선임가급).hwp",
+     "url": "https://www.gg.go.kr/cmmn/download.do?idx=908886"
+    }
+   ],
+   "method": null,
+   "board": "공공기관",
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-11T20:01:55+09:00",
+   "updated": "2026-12-11T20:01:55+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401913",
    "key": "nara|2026년제6회국립나주병원공무직근로자정신건강전문요원채용공고|보건복지부국립나주병원|2026-12-18",
@@ -7482,6 +7548,14 @@
    "org": "경찰청 경상북도경찰청",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401941",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401983",
+   "title": "행정안전부 임기제 공무원(지방자치인재개발원) 경력경쟁채용시험 최종합격자 공고",
+   "org": "행정안전부",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401983",
    "src": "나라일터"
   },
   {
