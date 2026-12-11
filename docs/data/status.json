@@ -1,37 +1,32 @@
 {
- "generated_at": "2026-12-11T10:18:14+09:00",
- "mode": "다시훑기",
+ "generated_at": "2026-12-11T10:53:58+09:00",
+ "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 2410
+   "rows": 2662
   },
   "서울시": {
    "ok": true,
-   "rows": 0
+   "rows": 178
   },
   "경기도": {
    "ok": true,
    "boards": 6
   }
  },
- "messages": [
-  {
-   "level": "info",
-   "text": "나라일터 목록을 시간 안에 다 넘기지 못해, 다음 실행에서 이어서 훑습니다."
-  }
- ],
+ "messages": [],
  "queue_left": 0,
- "checked": 431,
- "downloaded": 26,
- "new_items": 4,
- "new_rows": 688,
- "requests": 298,
- "duration_sec": 783,
- "first_run": false,
- "rescan": true,
- "items": 100,
+ "checked": 82,
+ "downloaded": 18,
+ "new_items": 2,
+ "new_rows": 108,
+ "requests": 385,
+ "duration_sec": 862,
+ "first_run": true,
+ "rescan": false,
+ "items": 102,
  "retry_run": false,
  "retry_scheduled": false,
  "net_fail": {}

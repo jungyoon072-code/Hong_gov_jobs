@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T10:18:14+09:00",
-  "hash": "10d5fdfc62cc2248b0b747199d04e70821431003",
+  "saved_at": "2026-12-11T10:53:58+09:00",
+  "hash": "e1a6f56002556749baa1617902d90de0c2e2fe12",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -38,7 +38,8 @@
    "개방형·공모",
    "군무원",
    "특정직",
-   "공무원(구분 미상)"
+   "공무원(구분 미상)",
+   "공무직·기간제"
   ],
   "backfill_days": 30,
   "archive_years": [],
@@ -46,6 +47,86 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401913",
+   "key": "nara|2026년제6회국립나주병원공무직근로자정신건강전문요원채용공고|보건복지부국립나주병원|2026-12-18",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제6회 국립나주병원 공무직근로자(정신건강전문요원) 채용 공고",
+   "org": "보건복지부 국립나주병원",
+   "org_type": "국가",
+   "posted": "2026-12-11",
+   "start": "2026-12-16",
+   "deadline": "2026-12-18",
+   "deadline_time": null,
+   "grade": "공무직근로자(정신건강전문요원) 2명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "전남광주통합특별시 나주시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "정신건강전문요원",
+    "정신건강임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 채용분야 : 공무직 근로자(정신건강전문요원) ○ 선발예정인원 : 2명 ○ 선발방법 : 1차 서류전형, 2차 면접전형 * 서류합격자에 한하여 인성검사 실시 ○ 접수기간…"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립나주병원 공무직 근로자(정신건강전문요원) 채용공고.pdf」",
+     "text": "…법률[시행2026.10.8.] 제17조(정신건강전문요원의자격등)에해당하는정신건강임상심리사, 정신건강간호사,정신건강사회복지사및정신건강작업치료사자격증소지자에한함. ** 관련분야라 함은국가(지자체) 및 공공기관, 정…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립나주병원 공무직 근로자(정신건강전문요원) 채용공고.pdf」",
+     "text": "…[시행2026.10.8.] 제17조(정신건강전문요원의자격등)에해당하는정신건강임상심리사,정신건강간호사, 정신건강사회복지사및정신건강작업치료사자격증소지자에한함. **관련분야라함은국가(지자체)및공공기관,정신건강증진…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년 제6회 국립나주병원 공무직 근로자(정신건강전문요원) 채용공고.pdf」",
+     "text": "- 1 - [국립나주병원 공고 제2026–66호] 2026년도 제6회 국립나주병원 공무직근로자(정신건강전문요원) 채용 공고문 국립나주병원에서 공무직근로자(정신건강전문요원)를 다음과 같이 공개모집 하니, 역량 있는 분들의 많은 지원…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401913",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401913"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제6회 국립나주병원 공무직 근로자(정신건강전문요원) 채용공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C6%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EB%82%98%EC%A3%BC%EB%B3%91%EC%9B%90+%EA%B3%B5%EB%AC%B4%EC%A7%81+%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%84%EB%AC%B8%EC%9A%94%EC%9B%90%29+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.pdf&uuid=8914822100548128&saveGbn=employ%2F%EA%B5%AD%EB%A6%BD%EB%82%98%EC%A3%BC%EB%B3%91%EC%9B%90"
+    },
+    {
+     "name": "제출서류(양식).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%96%91%EC%8B%9D%29.hwpx&uuid=0074922100788034&saveGbn=employ%2F%EA%B5%AD%EB%A6%BD%EB%82%98%EC%A3%BC%EB%B3%91%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-11T10:46:44+09:00",
+   "updated": "2026-12-11T10:46:44+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401877",
    "key": "nara|한경국립대학교대학공무직환경미화및기간제근로자심리상담원시설관리원채용공고|한경국립대학교|2026-12-21",
@@ -1025,7 +1106,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-08T10:02:46+09:00",
-   "updated": "2026-12-08T10:02:46+09:00",
+   "updated": "2026-12-11T10:50:03+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1094,7 +1175,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-08T10:02:44+09:00",
-   "updated": "2026-12-08T10:02:44+09:00",
+   "updated": "2026-12-11T10:50:03+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1590,7 +1671,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T18:01:33+09:00",
-   "updated": "2026-12-07T18:01:33+09:00",
+   "updated": "2026-12-11T10:46:46+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2307,7 +2388,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T12:01:15+09:00",
-   "updated": "2026-12-07T12:01:15+09:00",
+   "updated": "2026-12-11T10:46:41+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3228,7 +3309,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:04:11+09:00",
-   "updated": "2026-12-04T10:04:11+09:00",
+   "updated": "2026-12-11T10:50:59+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3293,7 +3374,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:28+09:00",
-   "updated": "2026-12-04T09:00:28+09:00",
+   "updated": "2026-12-11T10:46:44+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3562,7 +3643,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:04:10+09:00",
-   "updated": "2026-12-04T10:04:10+09:00",
+   "updated": "2026-12-11T10:50:04+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3627,7 +3708,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:04:10+09:00",
-   "updated": "2026-12-04T10:04:10+09:00",
+   "updated": "2026-12-11T10:50:04+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3694,7 +3775,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:04:09+09:00",
-   "updated": "2026-12-04T10:04:09+09:00",
+   "updated": "2026-12-11T10:50:01+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3758,7 +3839,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:04:08+09:00",
-   "updated": "2026-12-04T10:04:08+09:00",
+   "updated": "2026-12-11T10:48:44+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3985,7 +4066,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:40+09:00",
-   "updated": "2026-12-04T09:00:40+09:00",
+   "updated": "2026-12-11T10:46:46+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -4109,7 +4190,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:22+09:00",
-   "updated": "2026-12-04T09:00:22+09:00",
+   "updated": "2026-12-11T10:46:44+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -5276,7 +5357,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:04:07+09:00",
-   "updated": "2026-12-04T10:04:07+09:00",
+   "updated": "2026-12-11T10:48:44+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -5421,7 +5502,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:11+09:00",
-   "updated": "2026-12-04T09:00:11+09:00",
+   "updated": "2026-12-11T10:46:44+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -6209,6 +6290,68 @@
    "alias": [],
    "changes": [],
    "closed": true
+  },
+  {
+   "id": "se:471706",
+   "key": "seoul|471706",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울시북부여성발전센터 직원 채용공고(접수기간연장)",
+   "org": "서울특별시 양성평등담당관",
+   "org_type": "지자체",
+   "posted": "2026-11-23",
+   "start": null,
+   "deadline": "2026-12-20",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담사",
+    "상담직"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…아래 가,나,다 자격 중 1가지 이상 필수 가. 평생교육사 자격증을 소지한 사람이거나 대학의 관련학과를 졸업한 사람 나. 직업상담사 또는 직업능력개발훈련교사…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471706",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471706"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고_관리(육아대체)_기간연장.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471706&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-11T10:51:02+09:00",
+   "updated": "2026-12-11T10:51:02+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
   },
   {
    "id": "se:470923",
@@ -7281,6 +7424,14 @@
    "org": "경찰청 서울특별시경찰청 서울서대문경찰서",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401908",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401915",
+   "title": "[김해공항출입국·외국인사무소]2026년도 제1회 공무직근로자(출국대기실 경비원(여성)) 채용시험 최종합격자 공고",
+   "org": "법무부 김해공항출입국.외국인사무소",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401915",
    "src": "나라일터"
   },
   {
