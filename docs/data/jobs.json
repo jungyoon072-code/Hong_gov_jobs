@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T09:54:54+09:00",
-  "hash": "2e01c103cd80a39fbb1a4cf891c03c73f8c2641c",
+  "saved_at": "2026-12-11T10:18:14+09:00",
+  "hash": "10d5fdfc62cc2248b0b747199d04e70821431003",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -46,6 +46,82 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:401877",
+   "key": "nara|한경국립대학교대학공무직환경미화및기간제근로자심리상담원시설관리원채용공고|한경국립대학교|2026-12-21",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "한경국립대학교 대학공무직(환경미화) 및 기간제근로자(심리상담원, 시설관리원) 채용 공고",
+   "org": "한경국립대학교",
+   "org_type": "국가",
+   "posted": "2026-12-11",
+   "start": null,
+   "deadline": "2026-12-21",
+   "deadline_time": null,
+   "grade": "대학공무직(환경미화) 1명 기간제근로자(심리상담원) 1명 기간제근로자(시설관리원) 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 평택시, 경기도 안성시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "심리상담",
+    "상담심리학",
+    "상담심리사",
+    "전문상담사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…한경국립대학교 대학공무직(환경미화) 및 기간제근로자(심리상담원, 시설관리원) 채용 공고…"
+    },
+    {
+     "where": "공고문 「(2026-124) 대학공무직(환경미화) 및 기간제근로자(심리상담원, 시설관리원) 채용 공고.hwp」",
+     "text": "…가족 ※ 중복시 1개 분야만 인정 ◦ (장애인) 장애인고용촉진 및 직업재활법 시행령 제3조에 따른 장애인 기간제근로자 (심리상담원) ◦ 공통 응시자격 요건을 충족한 자 ◦ (학력) 심리 또는 상담 관련 학과 석사 이상 학위 소지자 ◦ (자격증) (…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(2026-124) 대학공무직(환경미화) 및 기간제근로자(심리상담원, 시설관리원) 채용 공고.hwp」",
+     "text": "…◦ (경력) 대학(교)에서 심리상담 업무 경력자 기간제근로자 (시설관리원) ◦ 공통 응시자격 요건을 충족한 자 ◦ (자격증) 「국가기술자격법 시행규칙」 […",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401877",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401877"
+    }
+   ],
+   "files": [
+    {
+     "name": "(2026-124) 대학공무직(환경미화) 및 기간제근로자(심리상담원, 시설관리원) 채용 공고.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026-124%29+%EB%8C%80%ED%95%99%EA%B3%B5%EB%AC%B4%EC%A7%81%28%ED%99%98%EA%B2%BD%EB%AF%B8%ED%99%94%29+%EB%B0%8F+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%8B%AC%EB%A6%AC%EC%83%81%EB%8B%B4%EC%9B%90%2C+%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EC%9B%90%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwp&uuid=7890749080414870&saveGbn=employ%2F%ED%95%9C%EA%B2%BD%EB%8C%80%ED%95%99%EA%B5%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-11T10:17:22+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:401896",
    "key": "nara|2026년제5회재공고분야파주시지방임기제공무원임용시험공고|경기도파주시|2026-12-21",
@@ -123,7 +199,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-11T09:54:47+09:00",
-   "updated": "2026-12-11T09:54:47+09:00",
+   "updated": "2026-12-11T10:17:59+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -192,7 +268,7 @@
    "watch": "국방부",
    "notes": [],
    "first_seen": "2026-12-11T09:54:32+09:00",
-   "updated": "2026-12-11T09:54:32+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -283,7 +359,90 @@
    "watch": "국민권익위원회",
    "notes": [],
    "first_seen": "2026-12-10T16:01:56+09:00",
-   "updated": "2026-12-10T16:01:56+09:00",
+   "updated": "2026-12-11T10:17:30+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401662",
+   "key": "nara|117학교폭력신고센터교육공무직원전문상담사채용공고|서울특별시교육청|2026-12-20",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "117학교폭력신고센터 교육공무직원(전문상담사) 채용 공고",
+   "org": "서울특별시교육청",
+   "org_type": "교육",
+   "posted": "2026-12-09",
+   "start": "2026-12-20",
+   "deadline": "2026-12-20",
+   "deadline_time": null,
+   "grade": "전문상담사 1명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 종로구",
+   "types": [
+    "공무직·기간제",
+    "교육청"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "전문상담사",
+    "전문상담교사",
+    "심리학",
+    "청소년상담사",
+    "임상심리사",
+    "상담심리사",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "117학교폭력신고센터 교육공무직원(전문상담사) 채용 공고 세부내용 붙임 파일 공고문 참고"
+    },
+    {
+     "where": "공고문 「117학교폭력신고센터 교육공무직원(전문상담사) 채용 공고(2026-391).hwp」",
+     "text": "…] 직 종 필수자격 조건 전문상담사 ￭ 아래 ① ~ ⑦ 중 한 개만 충족하면 됨 ① 전문상담교사 자격증 소지자 ② 상담학, 심리학 관련 석사·박사(학과명에 ‘상담’ 또는‘심리’를 포함하는 학과) 학위 소지자(최종학력증명서 제출)…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「117학교폭력신고센터 교육공무직원(전문상담사) 채용 공고(2026-391).hwp」",
+     "text": "…부) 소지자 ⑤ 임상심리사 1, 2급(한국산업인력공단) 소지자 ⑥ 전문상담사 1, 2급(사단법인 한국상담학회) 소지자 ⑦ 상담심리사 1, 2급(사단법인 한국상담심리학회) 소지자…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「117학교폭력신고센터 교육공무직원(전문상담사) 채용 공고(2026-391).hwp」",
+     "text": "서울특별시교육청 공고 제2026 - 391 호 2026년 서울특별시교육청 117학교폭력신고센터 교육공무직원(전문상담사) 공개 채용공고(안) 2026년 서울특별시교육청 117학교폭력신고센터 교육공무직원 (전문상담사) 채용계획을 다음과 같이 공고…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401662",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401662"
+    }
+   ],
+   "files": [
+    {
+     "name": "117학교폭력신고센터 교육공무직원(전문상담사) 채용 공고(2026-391).hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=117%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%EC%8B%A0%EA%B3%A0%EC%84%BC%ED%84%B0+%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%A0%84%EB%AC%B8%EC%83%81%EB%8B%B4%EC%82%AC%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%282026-391%29.hwp&uuid=4780529140495554&saveGbn=employ%2Fajang1215"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-11T10:17:20+09:00",
+   "updated": "2026-12-11T10:17:20+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -354,7 +513,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-09T20:01:18+09:00",
-   "updated": "2026-12-09T20:01:18+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -424,7 +583,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-09T18:01:24+09:00",
-   "updated": "2026-12-09T18:01:24+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -486,7 +645,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-09T16:01:44+09:00",
-   "updated": "2026-12-09T16:01:44+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -570,7 +729,89 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-09T12:01:32+09:00",
-   "updated": "2026-12-09T12:01:32+09:00",
+   "updated": "2026-12-11T10:18:08+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:401532",
+   "key": "nara|부산교육대학교계약직연구원전임상담공개경쟁채용공고|부산교육대학교|2026-12-13",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고",
+   "org": "부산교육대학교",
+   "org_type": "국가",
+   "posted": "2026-12-08",
+   "start": "2026-12-08",
+   "deadline": "2026-12-13",
+   "deadline_time": null,
+   "grade": "계약직연구원 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "부산광역시 연제구",
+   "types": [
+    "일반직"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년",
+    "연구"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리상담",
+    "심리학",
+    "전문상담사",
+    "상담심리사",
+    "상담심리학",
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp」",
+     "text": "…- 상담관련 전공: 교육학, 상담학, 심리학 등 ※ 응시자격요건에 기재된 사항 모두 충족하는 자만 응시 가능 □ 우대사항 공통사항 ∙장애인 및 국가유공자, 취업지원대상…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp」",
+     "text": "…- 상담관련 자격: 전문상담사 2급 이상(한국상담학회), 상담심리사 2급 이상(한국상담심리학회), 청소년 상담사 2급 이상(성평등가족부)…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp」",
+     "text": "…∙ 학생상담센터 업무(구성원 심리상담 및 심리상담 사업 운영)…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401532",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401532"
+    }
+   ],
+   "files": [
+    {
+     "name": "부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90+%EA%B3%84%EC%95%BD%EC%A7%81+%EC%97%B0%EA%B5%AC%EC%9B%90%28%EC%A0%84%EC%9E%84%EC%83%81%EB%8B%B4%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwp&uuid=6534007100305861&saveGbn=employ%2F%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90"
+    },
+    {
+     "name": "부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90+%EA%B3%84%EC%95%BD%EC%A7%81+%EC%97%B0%EA%B5%AC%EC%9B%90%28%EC%A0%84%EC%9E%84%EC%83%81%EB%8B%B4%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=7764007100313586&saveGbn=employ%2F%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-11T10:17:41+09:00",
+   "updated": "2026-12-11T10:17:41+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -652,7 +893,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-08T20:01:40+09:00",
-   "updated": "2026-12-08T20:01:40+09:00",
+   "updated": "2026-12-11T10:17:56+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -714,7 +955,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-08T16:01:32+09:00",
-   "updated": "2026-12-08T16:01:32+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1003,7 +1244,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-10T18:02:24+09:00",
-   "updated": "2026-12-10T18:02:24+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1078,7 +1319,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-08T20:01:34+09:00",
-   "updated": "2026-12-08T20:01:34+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1149,11 +1390,9 @@
    "method": null,
    "board": null,
    "watch": null,
-   "notes": [
-    "(공고문) 2026년 제8회 의정부시 지방임기제공무원 임용시험 시행계획 : 배포용 한글 파일(미리보기 글자만 읽음)"
-   ],
+   "notes": [],
    "first_seen": "2026-12-07T18:01:59+09:00",
-   "updated": "2026-12-07T18:01:59+09:00",
+   "updated": "2026-12-11T10:18:08+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1216,7 +1455,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T18:01:47+09:00",
-   "updated": "2026-12-07T18:01:47+09:00",
+   "updated": "2026-12-11T10:18:04+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1287,7 +1526,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T18:01:38+09:00",
-   "updated": "2026-12-07T18:01:38+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1421,7 +1660,7 @@
    "watch": "국방부",
    "notes": [],
    "first_seen": "2026-12-07T16:01:18+09:00",
-   "updated": "2026-12-07T16:01:18+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1492,7 +1731,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T14:01:03+09:00",
-   "updated": "2026-12-07T14:01:03+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1552,7 +1791,7 @@
    "watch": "법무부",
    "notes": [],
    "first_seen": "2026-12-07T12:47:08+09:00",
-   "updated": "2026-12-07T12:47:08+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1617,7 +1856,7 @@
    "watch": "국방부",
    "notes": [],
    "first_seen": "2026-12-07T12:01:37+09:00",
-   "updated": "2026-12-07T12:01:37+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1690,7 +1929,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T12:01:34+09:00",
-   "updated": "2026-12-07T12:01:34+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1765,7 +2004,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T12:01:32+09:00",
-   "updated": "2026-12-07T12:01:32+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1840,7 +2079,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T12:01:28+09:00",
-   "updated": "2026-12-07T12:01:28+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1907,7 +2146,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T12:01:24+09:00",
-   "updated": "2026-12-07T12:01:24+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -1994,7 +2233,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T12:01:22+09:00",
-   "updated": "2026-12-07T12:01:22+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2143,7 +2382,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T10:01:03+09:00",
-   "updated": "2026-12-07T10:01:03+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2218,7 +2457,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T10:01:01+09:00",
-   "updated": "2026-12-07T10:01:01+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2291,7 +2530,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T18:01:35+09:00",
-   "updated": "2026-12-04T18:01:35+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2445,7 +2684,7 @@
    "watch": "보건복지부",
    "notes": [],
    "first_seen": "2026-12-04T16:01:25+09:00",
-   "updated": "2026-12-04T16:01:25+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2508,7 +2747,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T14:01:21+09:00",
-   "updated": "2026-12-04T14:01:21+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2572,7 +2811,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T14:01:20+09:00",
-   "updated": "2026-12-04T14:01:20+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2637,7 +2876,7 @@
    "watch": "법무부",
    "notes": [],
    "first_seen": "2026-12-04T12:01:21+09:00",
-   "updated": "2026-12-04T12:01:21+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2701,7 +2940,7 @@
    "watch": "법무부",
    "notes": [],
    "first_seen": "2026-12-04T09:40:45+09:00",
-   "updated": "2026-12-04T09:40:45+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2769,7 +3008,7 @@
    "watch": "보건복지부",
    "notes": [],
    "first_seen": "2026-12-04T09:01:30+09:00",
-   "updated": "2026-12-04T09:01:30+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2852,7 +3091,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:25+09:00",
-   "updated": "2026-12-04T09:00:25+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -2920,7 +3159,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:07+09:00",
-   "updated": "2026-12-04T09:00:07+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3121,7 +3360,7 @@
    "watch": "보건복지부",
    "notes": [],
    "first_seen": "2026-12-04T08:59:31+09:00",
-   "updated": "2026-12-04T08:59:31+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3588,7 +3827,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:03:09+09:00",
-   "updated": "2026-12-04T10:03:09+09:00",
+   "updated": "2026-12-11T10:17:37+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3655,7 +3894,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:03:07+09:00",
-   "updated": "2026-12-04T10:03:07+09:00",
+   "updated": "2026-12-11T10:17:37+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3810,7 +4049,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:33+09:00",
-   "updated": "2026-12-04T09:00:33+09:00",
+   "updated": "2026-12-11T10:17:47+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -3934,7 +4173,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:09+09:00",
-   "updated": "2026-12-04T09:00:09+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -4208,7 +4447,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T10:03:11+09:00",
-   "updated": "2026-12-04T10:03:11+09:00",
+   "updated": "2026-12-11T10:17:37+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -4275,7 +4514,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:36+09:00",
-   "updated": "2026-12-04T09:00:36+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -5403,6 +5642,69 @@
    "alias": [],
    "changes": [],
    "closed": true
+  },
+  {
+   "id": "ng:400433",
+   "key": "nara|2026년제1회순창군시간선택제임기제공무원임용시험계획공고|전북특별자치도순창군|2026-12-11",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제1회 순창군 시간선택제임기제공무원 임용시험계획 공고",
+   "org": "전북특별자치도 순창군",
+   "org_type": "지자체",
+   "posted": "2026-11-25",
+   "start": "2026-12-06",
+   "deadline": "2026-12-11",
+   "deadline_time": null,
+   "grade": "시간선택제임기제 라급 1명",
+   "grades": [
+    "시간선택제임기제 라급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 채용분야: 아동보호전담요원 분야 ○ 선발직급: 시간선택제임기제 라급 ○ 공고기간: 2026. 11. 25.(수)~2026.12.6.(11일간)…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400433",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400433"
+    }
+   ],
+   "files": [
+    {
+     "name": "2-1. 2026년 제1회 순창군 시간선택제임기제 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2-1.+2026%EB%85%84+%EC%A0%9C1%ED%9A%8C+%EC%88%9C%EC%B0%BD%EA%B5%B0+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=6230012160056064&saveGbn=employ%2F%EC%88%9C%EC%B0%BD%EA%B5%B0"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-11T10:17:38+09:00",
+   "updated": "2026-12-11T10:17:38+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
   },
   {
    "id": "ng:400545",
@@ -6869,7 +7171,7 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-04T09:00:49+09:00",
-   "updated": "2026-12-04T09:00:49+09:00",
+   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -6942,7 +7244,7 @@
    "watch": "국방부",
    "notes": [],
    "first_seen": "2026-12-04T09:41:14+09:00",
-   "updated": "2026-12-04T09:41:14+09:00",
+   "updated": "2026-12-11T10:17:30+09:00",
    "alias": [],
    "changes": [],
    "closed": false
@@ -6971,6 +7273,14 @@
    "org": "행정안전부 지방자치인재개발원",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401894",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401908",
+   "title": "서울서대문경찰서 공무직 근로자[시설관리 분야] 서류전형 합격자 발표 및 면접 일정공고",
+   "org": "경찰청 서울특별시경찰청 서울서대문경찰서",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401908",
    "src": "나라일터"
   },
   {

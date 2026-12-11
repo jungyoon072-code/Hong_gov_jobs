@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-11T10:01:33+09:00",
- "mode": "수집",
+ "generated_at": "2026-12-11T10:18:14+09:00",
+ "mode": "다시훑기",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 281
+   "rows": 2410
   },
   "서울시": {
    "ok": true,
-   "rows": 19
+   "rows": 0
   },
   "경기도": {
    "ok": true,
@@ -19,19 +19,19 @@
  "messages": [
   {
    "level": "info",
-   "text": "확인할 공고가 1건 남아 다음 실행들에서 이어서 확인합니다."
+   "text": "나라일터 목록을 시간 안에 다 넘기지 못해, 다음 실행에서 이어서 훑습니다."
   }
  ],
- "queue_left": 1,
- "checked": 3,
- "downloaded": 1,
- "new_items": 0,
- "new_rows": 5,
- "requests": 41,
- "duration_sec": 50,
+ "queue_left": 0,
+ "checked": 431,
+ "downloaded": 26,
+ "new_items": 4,
+ "new_rows": 688,
+ "requests": 298,
+ "duration_sec": 783,
  "first_run": false,
- "rescan": false,
- "items": 96,
+ "rescan": true,
+ "items": 100,
  "retry_run": false,
  "retry_scheduled": false,
  "net_fail": {}
