@@ -51,6 +51,7 @@ DEFAULT_CFG = {
     "max_checks_per_run": 220,
     "max_downloads_per_run": 120,
     "time_budget_minutes": 22,
+    "deep_scan_minutes": 20,
 }
 RULE_KEYS = ("watch_orgs", "core_terms", "related_terms", "exclude_title_words")
 SEARCH_TERMS = ["심리", "상담", "정신건강", "범죄", "진술", "피해자", "중독", "아동보호", "학대", "위기",
@@ -633,8 +634,14 @@ def main():
             since, deep = scan_since("nara")
             per = 10 if nara.key == "gojobs" else 20
             maxp = (backfill * 140 // per + 20) if deep else 30
+            nara_end = scan_end
+            if deep:
+                # 처음 실행·다시훑기처럼 30일 치 목록(2,000~3,000건)을 처음부터 넘길 때는 시간을 더 주고,
+                # 공고문을 확인할 시간도 그만큼 뒤로 늘립니다.
+                nara_end = max(scan_end, t_start + float(cfg["deep_scan_minutes"]) * 60)
+                budget_end = max(budget_end, nara_end + 6 * 60)
             try:
-                rows, done = scan_pages(lambda p: nara.list_page(p), since, maxp, scan_end, "나라일터")
+                rows, done = scan_pages(lambda p: nara.list_page(p), since, maxp, nara_end, "나라일터")
                 found += rows
                 status.src("나라일터", ok=True, via=nara.key, rows=len(rows))
                 log(f"  {since} 이후 공고 {len(rows)}건")
@@ -662,7 +669,9 @@ def main():
         se = Seoul(f)
         since, deep = scan_since("seoul")
         try:
-            rows, done = scan_pages(lambda p: se.list_page(p, per=50), since, 60 if deep else 4, scan_end, "서울시")
+            # 나라일터 목록을 넘기느라 시간을 다 써도 서울시 게시판은 꼭 훑도록 최소 2분 30초를 줍니다
+            seoul_end = max(scan_end, time.time() + 150)
+            rows, done = scan_pages(lambda p: se.list_page(p, per=50), since, 60 if deep else 4, seoul_end, "서울시")
             found += rows
             status.src("서울시", ok=True, rows=len(rows))
             trouble.ok("서울시")
@@ -683,12 +692,13 @@ def main():
         log("■ 경기도청 채용 게시판")
         gg = Gyeonggi(f)
         ok_boards, fail = 0, None
+        gg_end = max(scan_end, time.time() + 180)  # 경기도 게시판도 최소 3분은 훑습니다
         for bd in GG_BOARDS:
             name = "gg:" + bd[0]
             since, deep = scan_since(name)
             try:
                 rows, done = scan_pages(lambda p, bd=bd: gg.list_board(bd, (p - 1) * 50, 50)[0], since,
-                                        12 if deep else 2, scan_end, f"경기도 {bd[2]}")
+                                        12 if deep else 2, gg_end, f"경기도 {bd[2]}")
                 found += rows
                 ok_boards += 1
                 log(f"  '{bd[2]}' {since} 이후 {len(rows)}건")
