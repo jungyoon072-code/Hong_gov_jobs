@@ -385,7 +385,7 @@ mark {
 
   // ---------- 상태 ----------
   let DATA = { meta: {}, items: [], followups: [] }, STATUS = null, ITEMS = [], ARCHIVE = null, BASELINE = 0, FIRST_VISIT = false;
-  let DEFAULT_TYPES = TYPE_ORDER.slice(0, 8);
+  let DEFAULT_TYPES = TYPE_ORDER.slice(0, 9);  // 공무원 고용형태 + 공무직·기간제(수집기의 default_types 가 오면 그것을 씀)
   const view = { q: "", lv: new Set([1, 2, 3]), ty: new Set(DEFAULT_TYPES), rg: new Set(), fd: new Set(), src: new Set(), star: false, applied: false, closed: false, onlyNew: false, sort: "new" };
   let stars = new Set(store.get("psyjobs-star", []));
   let applied = store.get("psyjobs-apply", {});
