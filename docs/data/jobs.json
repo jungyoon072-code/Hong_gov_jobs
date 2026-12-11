@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-11T14:01:27+09:00",
-  "hash": "9e6e95e8fc3dcc2f95ffde5a704f468129ccadb1",
+  "saved_at": "2026-12-11T16:01:58+09:00",
+  "hash": "8ea6c7dd35d832e516e8a797dafd1b18e7b8567f",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7474,6 +7474,14 @@
    "org": "행정안전부 국가정보자원관리원 광주센터",
    "posted": "2026-12-11",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401936",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:401941",
+   "title": "2026년 경북경찰청 기간제 근로자(청사방호직) 서류심사 합격자 및 면접심사 일정 공고",
+   "org": "경찰청 경상북도경찰청",
+   "posted": "2026-12-11",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401941",
    "src": "나라일터"
   },
   {
