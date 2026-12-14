@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-14T11:10:31+09:00",
-  "hash": "316d4d1dba9691d5bf591afc400307645dab1be4",
+  "saved_at": "2026-12-14T14:01:19+09:00",
+  "hash": "96a467389e578e73013e29570c2accf508898f76",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,69 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402064",
+   "key": "nara|부산소년원2026년도제1회감호실무관공무직근로자채용시험공고|법무부부산소년원|2026-12-23",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "(부산소년원) 2026년도 제1회 감호실무관(공무직근로자) 채용시험 공고",
+   "org": "법무부 부산소년원",
+   "org_type": "국가",
+   "posted": "2026-12-14",
+   "start": "2026-12-21",
+   "deadline": "2026-12-23",
+   "deadline_time": null,
+   "grade": "감호실무관(공무직근로자) 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "부산광역시 금정구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「부산소년원 공고 제2026-29호.hwpx」",
+     "text": "…차등 배점 ※ 응급구조사: 한국보건의료인국가시험원 발급 자격증 ※ 판단 기준일: 원서접수 마감일 자격증 종류 | 배점 기준 청소년상담사1급, 청소년지도사1급, 응급구조사1급, 경비지도사 | 20점…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402064",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402064"
+    }
+   ],
+   "files": [
+    {
+     "name": "부산소년원 공고 제2026-29호.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%80%EC%82%B0%EC%86%8C%EB%85%84%EC%9B%90+%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-29%ED%98%B8.hwpx&uuid=1565756130900462&saveGbn=employ%2F%EB%B6%80%EC%82%B0%EC%86%8C%EB%85%84%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-14T14:01:05+09:00",
+   "updated": "2026-12-14T14:01:05+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402009",
    "key": "nara|대구지방보훈청제대군인지원센터공무직근로자직업상담채용공고|국가보훈부대구지방보훈청제대군인지원센터|2026-12-21",
@@ -7629,6 +7692,22 @@
    "org": "법무부 서울지방교정청 서울구치소",
    "posted": "2026-12-14",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402035",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402063",
+   "title": "서대문구 시간선택제임기제공무원(라급_심리상담분야) 서류전형 합격자 및 면접시험 안내",
+   "org": "서울특별시 서대문구 보건소",
+   "posted": "2026-12-14",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402063",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402049",
+   "title": "2026년 제6회 국립과학수사연구원 공무직 채용시험 서류 합격자 발표 및 면접전형 안내",
+   "org": "행정안전부 국립과학수사연구원",
+   "posted": "2026-12-14",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402049",
    "src": "나라일터"
   },
   {
