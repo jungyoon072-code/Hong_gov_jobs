@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-14T20:01:52+09:00",
-  "hash": "52e18894f792cb3d9a892be3640a35540f045970",
+  "saved_at": "2026-12-15T00:01:12+09:00",
+  "hash": "9cd4c58844a99b6f2bc6d1ae5a958acd0c120d75",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -989,7 +989,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401634",
@@ -1588,7 +1588,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401610",
@@ -1663,7 +1663,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401470",
@@ -1870,7 +1870,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "gg:280176950",
@@ -2348,7 +2348,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401420",
@@ -2423,7 +2423,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401421",
@@ -2490,7 +2490,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401426",
@@ -2726,7 +2726,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401366",
@@ -2801,7 +2801,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401338",
@@ -3091,7 +3091,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401302",
@@ -3220,7 +3220,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401239",
@@ -3284,7 +3284,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401221",
@@ -3435,7 +3435,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401145",
@@ -3637,7 +3637,7 @@
    "updated": "2026-12-11T10:46:44+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401172",
@@ -3704,7 +3704,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401194",
@@ -7577,7 +7577,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:400784",
