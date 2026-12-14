@@ -1,29 +1,34 @@
 {
- "generated_at": "2026-12-14T16:01:35+09:00",
+ "generated_at": "2026-12-14T18:02:03+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 93
+   "rows": 111
   },
   "서울시": {
    "ok": true,
-   "rows": 5
+   "rows": 7
   },
   "경기도": {
    "ok": true,
    "boards": 6
   }
  },
- "messages": [],
+ "messages": [
+  {
+   "level": "info",
+   "text": "공고문을 글자로 읽지 못한 공고가 1건 있습니다(스캔 이미지 PDF 등). 이런 공고는 공고명·본문만으로 판별했습니다."
+  }
+ ],
  "queue_left": 0,
- "checked": 15,
- "downloaded": 4,
+ "checked": 13,
+ "downloaded": 10,
  "new_items": 0,
- "new_rows": 26,
- "requests": 37,
- "duration_sec": 52,
+ "new_rows": 27,
+ "requests": 43,
+ "duration_sec": 67,
  "first_run": false,
  "rescan": false,
  "items": 106,
