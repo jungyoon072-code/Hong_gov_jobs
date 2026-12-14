@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-14T10:01:48+09:00",
-  "hash": "cb49a0efc8b2fb1e9a0b34be236bda90abbeed85",
+  "saved_at": "2026-12-14T11:10:31+09:00",
+  "hash": "316d4d1dba9691d5bf591afc400307645dab1be4",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7621,6 +7621,14 @@
    "org": "법무부 대전보호관찰소 천안지소",
    "posted": "2026-12-14",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401998",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402035",
+   "title": "[서울구치소] 2026년 제3회 기간제(상담원) 공개경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 서울지방교정청 서울구치소",
+   "posted": "2026-12-14",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402035",
    "src": "나라일터"
   },
   {
