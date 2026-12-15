@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-15T18:01:44+09:00",
-  "hash": "7fd9a782ecab4dbce49d75c1f53b011e4ff11871",
+  "saved_at": "2026-12-15T20:01:16+09:00",
+  "hash": "c0c11ca93898905375d1019b3065efc661e83534",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7967,6 +7967,14 @@
    "posted": "2026-12-15",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472226",
    "src": "서울시"
+  },
+  {
+   "id": "ng:402219",
+   "title": "국가청렴권익교육원 공무직근로자[일반경비] 채용 최종 합격자 발표(국가청렴권익교육원제2026-8호)",
+   "org": "국민권익위원회 국가청렴권익교육원",
+   "posted": "2026-12-15",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402219",
+   "src": "나라일터"
   },
   {
    "id": "ng:402020",
