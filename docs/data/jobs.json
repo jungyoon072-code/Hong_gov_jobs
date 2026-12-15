@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-15T10:02:14+09:00",
-  "hash": "bd4816673fcc843114f535aa0328be263e0c4f89",
+  "saved_at": "2026-12-15T12:01:24+09:00",
+  "hash": "23e039503fdcdcdfa98dce6283231bbd36ab97ae",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,76 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402156",
+   "key": "nara|2026년도제6회강화군지방시간선택제임기제공무원채용시험시행계획재공고조리사관광체험청소년상담복지센터장재난안전상횡실농기계은행|인천광역시강화군|2026-12-18",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년도 제6회 강화군 지방시간선택제임기제공무원 채용시험 시행계획 재공고(조리사,관광체험,청소년상담복지_센터장,재난안전상횡실,농기계은행)",
+   "org": "인천광역시 강화군",
+   "org_type": "지자체",
+   "posted": "2026-12-15",
+   "start": "2026-12-16",
+   "deadline": "2026-12-18",
+   "deadline_time": null,
+   "grade": "마급 3명 라급 1명 나급 1명",
+   "grades": [
+    "마급",
+    "라급",
+    "나급"
+   ],
+   "region": [
+    "인천"
+   ],
+   "region_text": "인천광역시 강화군",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(재공고문)2026년도 제6회 강화군 지방시간선택제임기제공무원 채용시험 시행계획.hwpx」",
+     "text": "…업하거나 이와 같은 수준 이상의 학력이 있다고 다른 법령에서 인정받고, 청소년상담복지 관련 실무경력이 5년 이상인 사람 4. 청소년상담사 1급인 사람 5. 청소년상담복지 관련 실무 경력이 3년 이상인 사람으로서 청소년상담복지 분야에 능력과 자질이 있다고 전문기관…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402156",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402156"
+    }
+   ],
+   "files": [
+    {
+     "name": "(재공고문)2026년도 제6회 강화군 지방시간선택제임기제공무원 채용시험 시행계획.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8%292026%EB%85%84%EB%8F%84+%EC%A0%9C6%ED%9A%8C+%EA%B0%95%ED%99%94%EA%B5%B0+%EC%A7%80%EB%B0%A9%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D.hwpx&uuid=3632227110297047&saveGbn=employ%2Feast17"
+    },
+    {
+     "name": "(재공고문)2026년도 제6회 강화군 지방시간선택제임기제공무원 채용시험 시행계획.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8%292026%EB%85%84%EB%8F%84+%EC%A0%9C6%ED%9A%8C+%EA%B0%95%ED%99%94%EA%B5%B0+%EC%A7%80%EB%B0%A9%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D.pdf&uuid=4502227110940356&saveGbn=employ%2Feast17"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-15T12:01:12+09:00",
+   "updated": "2026-12-15T12:01:12+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402064",
    "key": "nara|부산소년원2026년도제1회감호실무관공무직근로자채용시험공고|법무부부산소년원|2026-12-23",
@@ -7676,6 +7746,30 @@
    "org": "국가보훈부 국립3.15민주묘지관리소",
    "posted": "2026-12-15",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402127",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402151",
+   "title": "2026년 제2회 의정부지방공소청 공무직근로자(사무원, 환경관리사) 채용 서류전형 합격자 발표 및 면접공고",
+   "org": "공소청 서울광역공소청 의정부지방공소청",
+   "posted": "2026-12-15",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402151",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402149",
+   "title": "병무청 일반임기제(전산주사보) 경력경쟁채용 최종합격자 공고 및 채용후보자 등록 안내",
+   "org": "병무청",
+   "posted": "2026-12-15",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402149",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402148",
+   "title": "(서류전형 합격자 발표) 대구경북지방병무청 기간제근로자(병역진로상담) 서류전형 합격자 및 면접시험 공고",
+   "org": "병무청 대구경북지방병무청",
+   "posted": "2026-12-15",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402148",
    "src": "나라일터"
   },
   {
