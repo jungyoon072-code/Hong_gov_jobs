@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-15T16:01:32+09:00",
-  "hash": "e9d0bc18655f4040ccc7adf90d63849800f4310b",
+  "saved_at": "2026-12-15T18:01:44+09:00",
+  "hash": "7fd9a782ecab4dbce49d75c1f53b011e4ff11871",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7951,6 +7951,22 @@
    "posted": "2026-12-15",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402189",
    "src": "나라일터"
+  },
+  {
+   "id": "ng:402209",
+   "title": "2026년 한국법무보호복지공단 개방형직위(미래전략부장) 경력경쟁채용 면접시험 결과 안내 공고",
+   "org": "한국법무보호복지공단",
+   "posted": "2026-12-15",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402209",
+   "src": "나라일터"
+  },
+  {
+   "id": "se:472226",
+   "title": "서울특별시 은평병원 마약관리센터 기간제노동자(정신건강사회복지사, 작업치료사) 서류전형결과 발표 및 면접시험 공고",
+   "org": "서울특별시 마약관리센터",
+   "posted": "2026-12-15",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472226",
+   "src": "서울시"
   },
   {
    "id": "ng:402020",
