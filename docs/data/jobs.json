@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-15T12:01:24+09:00",
-  "hash": "23e039503fdcdcdfa98dce6283231bbd36ab97ae",
+  "saved_at": "2026-12-15T14:01:30+09:00",
+  "hash": "87d97ef85ceb0489aea6bd5a061495c88fd847f8",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,89 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402167",
+   "key": "nara|공고경상남도교육청지방임기제공무원학교미술관전문인력6급교권보호관6급7급학교폭력관계회복전문가7급공개모집공고|경상남도교육청|2026-12-31",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[공고] 경상남도교육청 지방임기제공무원 학교미술관 전문인력(6급)·교권보호관(6급·7급)·학교폭력관계회복전문가(7급) 공개모집 공고",
+   "org": "경상남도교육청",
+   "org_type": "교육",
+   "posted": "2026-12-15",
+   "start": "2026-12-29",
+   "deadline": "2026-12-31",
+   "deadline_time": null,
+   "grade": "6급 7명 7급 3명",
+   "grades": [
+    "6급",
+    "7급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 창원시, 경상남도 진주시, 경상남도 김해시, 경상남도 거제시, 경상남도 양산시",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리지원",
+    "심리상담",
+    "전문상담교사",
+    "전문상담사",
+    "상담심리사",
+    "상담심리학",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「공고문.pdf」",
+     "text": "…력 ※ 우대사항 - 상담 관련 자격 소지자 · 전문상담교사 2급 이상 · 전문상담사(한국상담학회) 2급 이상 · 상담심리사(한국상담심리학회) 2급 이상…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「공고문.pdf」",
+     "text": "…속한 현장 1:1 맞춤 대응 ◦(회복 모니터링) 피해교원 회복 및 교육활동 정상화를 위한 1:1 회복 모니터링 ◦(법률·심리 지원) 피해교원 법률지원단 및 심리상담…"
+    },
+    {
+     "where": "공고문 「공고문.pdf」",
+     "text": "…- 피해교원 법률지원단 및 심리상담 연계를 통한 1:1 맞춤형 지원 - 지역교권보호위원회 사안조사·심의 운영 및 지원 - 지역교권보호위원회 조치 이행 사…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402167",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402167"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=2523928130929341&saveGbn=employ%2F%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+    },
+    {
+     "name": "별지서식.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B3%84%EC%A7%80%EC%84%9C%EC%8B%9D.hwpx&uuid=3593928130939840&saveGbn=employ%2F%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-15T14:01:21+09:00",
+   "updated": "2026-12-15T14:01:21+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402156",
    "key": "nara|2026년도제6회강화군지방시간선택제임기제공무원채용시험시행계획재공고조리사관광체험청소년상담복지센터장재난안전상횡실농기계은행|인천광역시강화군|2026-12-18",
@@ -7770,6 +7853,14 @@
    "org": "병무청 대구경북지방병무청",
    "posted": "2026-12-15",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402148",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402166",
+   "title": "(서류전형 합격자 발표) 공주서 무기계약직(청사방호) 채용",
+   "org": "경찰청 충청남도경찰청 공주경찰서",
+   "posted": "2026-12-15",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402166",
    "src": "나라일터"
   },
   {
