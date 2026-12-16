@@ -1,37 +1,32 @@
 {
- "generated_at": "2026-12-16T10:01:55+09:00",
+ "generated_at": "2026-12-16T12:02:29+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
-   "via": "korea",
-   "rows": 206
+   "via": "gojobs",
+   "rows": 254
   },
   "서울시": {
    "ok": true,
-   "rows": 27
+   "rows": 29
   },
   "경기도": {
    "ok": true,
    "boards": 6
   }
  },
- "messages": [
-  {
-   "level": "info",
-   "text": "나라일터(gojobs.go.kr)에 직접 접속하지 못해, 나라일터 공고를 그대로 싣는 정책브리핑(korea.kr) 채용정보에서 같은 공고를 읽었습니다. 이 경로로 온 공고는 근무지역·채용직급 칸이 비어 있을 수 있습니다."
-  }
- ],
+ "messages": [],
  "queue_left": 0,
- "checked": 7,
- "downloaded": 7,
- "new_items": 2,
- "new_rows": 12,
- "requests": 34,
- "duration_sec": 59,
+ "checked": 17,
+ "downloaded": 14,
+ "new_items": 6,
+ "new_rows": 40,
+ "requests": 66,
+ "duration_sec": 104,
  "first_run": false,
  "rescan": false,
- "items": 112,
+ "items": 118,
  "retry_run": false,
  "retry_scheduled": false,
  "net_fail": {}
