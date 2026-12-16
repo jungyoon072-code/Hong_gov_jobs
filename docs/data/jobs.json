@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-16T14:03:07+09:00",
-  "hash": "acf1a9c7370d387a229e23714de765b3d662f1e4",
+  "saved_at": "2026-12-16T18:02:16+09:00",
+  "hash": "909a135b979886963ffbb12e107fc20aca6d7249",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,89 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:472333",
+   "key": "seoul|472333",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울식물원 전시교육과 기간제노동자 채용 공고",
+   "org": "서울특별시 전시교육과",
+   "org_type": "지자체",
+   "posted": "2026-12-16",
+   "start": null,
+   "deadline": "2027-01-21",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "교육심리상담",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…- 조경기사, 식물보호기사, 건축기사, 아동원예교육심리상담사, 원예치료사, 산림치유지도사, 치유농업사, 숲해설가 등 관련 분야 자격증 소지자 - 컴퓨터 활용 능력(한글, 엑셀, 워드프…"
+    },
+    {
+     "where": "본문",
+     "text": "…숲해설가, 유아숲지도사, 어린이교육 관련자격증, 보육교사,환경·생태·원예·조경기사, 식물보호기사, 건축기사, 아동원예교육심리상담사, 원예치료사, 산림치유지도사, 치유농업사 등 관련 분야 자격증 소지자, 서울식물원 정원·식물관리 전문가 양성과정 수료자…"
+    },
+    {
+     "where": "공고문 「2027 전시교육과 기간제 노동자 채용 공고문.hwpx」",
+     "text": "…경력 제외 ※ 우대사항 - 서울식물원 정원·식물관리 전문가 양성과정 수료자 - 조경기사, 식물보호기사, 건축기사, 아동원예교육심리상담사, 원예치료사, 산림치유지도사, 치유농업사, 숲해설가 등 관련 분야 자격증 소지자 - 컴퓨터 활용 능력(한글, 엑셀, 워…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472333",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472333"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027 전시교육과 기간제 노동자 채용 공고문.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472333&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "2027 전시교육과 기간제 노동자 채용 공고문.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472333&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    },
+    {
+     "name": "응시원서 등 제출서류(1).pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472333&fileTy=ATTACH&fileNo=3&bbsNo=166"
+    },
+    {
+     "name": "응시원서 등 제출서류(1).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472333&fileTy=ATTACH&fileNo=4&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-16T18:02:16+09:00",
+   "updated": "2026-12-16T18:02:16+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402262",
    "key": "nara|2026년제10회여주시임기제공무원임용시험공고무단투기단속원공동주택집합건물관리요원치매안심센터전문요원|경기도여주시|2026-12-30",
