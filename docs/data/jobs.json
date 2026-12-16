@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-16T00:02:29+09:00",
-  "hash": "e9c48fcf14f96d5648e52c980a3af354b4c5af4d",
+  "saved_at": "2026-12-16T10:01:55+09:00",
+  "hash": "c23f3b00dec781d38abc2cbfdca533b75182558c",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,148 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:471875",
+   "key": "seoul|471875",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "2027년 남산골한옥마을 기간제노동자 채용 공고",
+   "org": "서울특별시 문화유산과",
+   "org_type": "지자체",
+   "posted": "2026-12-16",
+   "start": null,
+   "deadline": "2027-03-05",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강",
+    "아동학대"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…ㅇ 전통정원 야외·현장 업무수행의 여건을 고려하여 원활한 업무수행이 가능한 신체 및 정신 건강한 자 ㅇ 응시자격의 제한 - 서울특별시(자치구 포함)에서 공무직, 기간제 노동자 등으로 근무하면서 근로불성실 (근태불량, 지…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471875",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471875"
+    }
+   ],
+   "files": [
+    {
+     "name": "응시원서외 4종.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471875&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-16T10:01:55+09:00",
+   "updated": "2026-12-16T10:01:55+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:472256",
+   "key": "seoul|472256",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "2027년 서울특별시 북부공원여가센터 기간제노동자 채용시험 공고",
+   "org": "서울특별시 공원운영과",
+   "org_type": "지자체",
+   "posted": "2026-12-16",
+   "start": null,
+   "deadline": "2027-01-08",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동학대"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…1-2) ㅇ 균형성 검사 심사표 1 부 (서식 2) ㅇ 개인정보 제공 및 이용동의서 1 부 (서식 3) ㅇ 성범죄 경력 및 아동학대관련범죄 전력 조회 동의서…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472256",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472256"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027 북부공원여가센터 기간제노동자 채용시험 공고문(직인날인).pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472256&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "2027 북부공원여가센터 기간제노동자 채용시험 공고문.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472256&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    },
+    {
+     "name": "2027년 기간제노동자 제출서류(서식1~5).pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472256&fileTy=ATTACH&fileNo=3&bbsNo=166"
+    },
+    {
+     "name": "2027년 기간제노동자 제출서류(서식1~5).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472256&fileTy=ATTACH&fileNo=4&bbsNo=166"
+    },
+    {
+     "name": "국민체력100 체력인증제 및 균형성심사 안내문.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472256&fileTy=ATTACH&fileNo=5&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [
+    "2027 북부공원여가센터 기간제노동자 채용시험 공고문(직인날인).pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
+   ],
+   "first_seen": "2026-12-16T10:01:54+09:00",
+   "updated": "2026-12-16T10:01:54+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402186",
    "key": "nara|2026년제5회함양군시간선택제임기제공무원채용시험변경공고간호사임상심리사사회복지사|경상남도함양군|2026-12-28",
@@ -7953,6 +8095,14 @@
    "posted": "2026-12-16",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402218",
    "src": "나라일터"
+  },
+  {
+   "id": "se:472263",
+   "title": "서울특별시 어린이병원 임기제공무원(행동치료사9급) 최종 합격자 공고",
+   "org": "서울특별시 원무과",
+   "posted": "2026-12-16",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472263",
+   "src": "서울시"
   },
   {
    "id": "ng:402140",
