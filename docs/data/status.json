@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:01:13+09:00",
+ "generated_at": "2026-12-17T04:02:30+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
@@ -22,8 +22,8 @@
  "downloaded": 0,
  "new_items": 0,
  "new_rows": 0,
- "requests": 29,
- "duration_sec": 20,
+ "requests": 52,
+ "duration_sec": 97,
  "first_run": false,
  "rescan": false,
  "items": 121,
