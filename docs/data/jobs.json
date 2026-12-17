@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-17T16:02:04+09:00",
-  "hash": "cd8e683c6375d0b7ae335e3f2840744186c4605b",
+  "saved_at": "2026-12-17T18:02:26+09:00",
+  "hash": "4d17b3acaeebd0b6cd87a23c59e1256582beef35",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -9119,6 +9119,30 @@
    "org": "한국법무보호복지공단",
    "posted": "2026-12-17",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402378",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402399",
+   "title": "방호관 최종합격자 선발결과 공고",
+   "org": "경찰청 서울특별시경찰청 서울성북경찰서",
+   "posted": "2026-12-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402399",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402390",
+   "title": "별정직 공무원(4급 상당 이하) 채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "10.29이태원참사진상규명과재발방지를위한특별조사위원회",
+   "posted": "2026-12-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402390",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402388",
+   "title": "별정직 고위공무원(나등급 상당) 채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "10.29이태원참사진상규명과재발방지를위한특별조사위원회",
+   "posted": "2026-12-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402388",
    "src": "나라일터"
   },
   {
