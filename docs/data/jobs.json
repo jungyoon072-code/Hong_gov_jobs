@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-17T00:01:31+09:00",
-  "hash": "4d4c79d0ceea00fef1663fd9e715c0dd4e02c4f5",
+  "saved_at": "2026-12-17T10:02:31+09:00",
+  "hash": "1520d1e317d0d2deb218edd31b880e432335a04b",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,134 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:472365",
+   "key": "seoul|472365",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울특별시남부여성발전센터 채용 공고",
+   "org": "서울특별시 양성평등담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-17",
+   "start": null,
+   "deadline": "2027-01-04",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담사",
+    "상담직"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…1명 - 직업능력개발훈련 여성일자리 활성화 기획 및 행정지원 평생교육사 자격을 소지한 사람이거나 대학의 관련학과 졸업자 직업상담사 또는 직업능력개발훈련교사 자격증 소지자…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472365",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472365"
+    }
+   ],
+   "files": [
+    {
+     "name": "남부여성발전센터입사지원서.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472365&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "남부여성발전센터 채용공고_교육팀원 대체.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472365&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-17T10:02:30+09:00",
+   "updated": "2026-12-17T10:02:30+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:402333",
+   "key": "nara|강원특별자치도교육청일반임기제공무원임용시험시행계획공고행동중재운영|강원특별자치도교육청|2026-12-31",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "강원특별자치도교육청 일반임기제공무원 임용시험 시행계획 공고(행동중재운영)",
+   "org": "강원특별자치도교육청",
+   "org_type": "교육",
+   "posted": "2026-12-17",
+   "start": "2026-12-29",
+   "deadline": "2026-12-31",
+   "deadline_time": null,
+   "grade": "7급(일반임기제) 1명",
+   "grades": [
+    "7급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "강원특별자치도 춘천시",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "범죄·수사"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "행동분석"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「일반임기제공무원 임용시험 시행계획 공고문(행동중재운영).hwpx」",
+     "text": "…행동중재운영 | 7급 (일반임기제) | 【자격 요건: 다음 각 호의 어느 하나에 해당하는 사람】 1. 응용행동분석전문가 1급(ABAS-1급) 2. 행동분석전문가(KBA) 3. Board Certified Behavior Analyst(BC…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402333",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402333"
+    }
+   ],
+   "files": [
+    {
+     "name": "일반임기제공무원 임용시험 시행계획 공고문(행동중재운영).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%BC%EB%B0%98%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8%28%ED%96%89%EB%8F%99%EC%A4%91%EC%9E%AC%EC%9A%B4%EC%98%81%29.hwpx&uuid=5013828090260591&saveGbn=employ%2Fpauldemian"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-17T10:02:10+09:00",
+   "updated": "2026-12-17T10:02:10+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402299",
    "key": "nara|부산광역시교육청지방임기제공무원부산학생안전체험관안전교육분야임용시험공고|부산광역시교육청|2026-12-28",
@@ -8775,6 +8903,22 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:402334",
+   "title": "2026년도 제1회 전주지방공소청 군산지청 공무직 근로자(시설관리사) 최종합격자 공고",
+   "org": "공소청 광주광역공소청 전주지방공소청 군산지청",
+   "posted": "2026-12-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402334",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402328",
+   "title": "기간제 직업상담원 서류전형 합격자 발표 및 면접전형 계획 공고",
+   "org": "고용노동부 광주지방고용노동청 익산지청",
+   "posted": "2026-12-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402328",
+   "src": "나라일터"
+  },
   {
    "id": "ng:402218",
    "title": "(합격자발표) 국가인권위원회 대구인권사무소 기간제근로자(행정실무사 휴직 대체인력) 최종합격자 공고",
