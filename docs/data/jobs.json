@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-17T11:46:05+09:00",
-  "hash": "f1c1b535b74606e54cd4e48965e35ab134600c95",
+  "saved_at": "2026-12-17T14:01:51+09:00",
+  "hash": "ab59ecb92b475173390d45c7c5160e5b59333a0d",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -9025,6 +9025,14 @@
    "org": "국가보훈부 국립4.19민주묘지관리소",
    "posted": "2026-12-17",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402339",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402362",
+   "title": "경기남부보훈지청 직업상담사(공무직) 최종합격자 및 예비합격자 공고",
+   "org": "국가보훈부 서울지방보훈청 경기남부보훈지청",
+   "posted": "2026-12-17",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402362",
    "src": "나라일터"
   },
   {
