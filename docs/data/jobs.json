@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-18T16:01:37+09:00",
-  "hash": "3e00ec47c2958043280ad53eb3e6ad0e14506e27",
+  "saved_at": "2026-12-18T17:43:35+09:00",
+  "hash": "feef2e5584ffefc4d696de3dfe95b92d735f8ab6",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,73 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402510",
+   "key": "nara|보건복지부정신건강정책과파견근무희망자모집안내재공고지방자치단체공무원대상|보건복지부|2026-12-24",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "보건복지부 정신건강정책과 파견근무 희망자 모집 안내 재공고(지방자치단체 공무원 대상)",
+   "org": "보건복지부",
+   "org_type": "국가",
+   "posted": "2026-12-18",
+   "start": "2026-12-18",
+   "deadline": "2026-12-24",
+   "deadline_time": null,
+   "grade": "6~8급 0명",
+   "grades": [
+    "8급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "세종특별자치시",
+   "types": [
+    "공무원(구분 미상)",
+    "전입·파견"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "정신건강"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "보건복지부 공고 2026-1020호 정신건강 관리체계 강화 등을 위하여 행정입원 등 입원 관련 업무 경험이 있는 지방자치단체 공무원을 대상으로 보건복지부 파견근무 희망자…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402510",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402510"
+    }
+   ],
+   "files": [
+    {
+     "name": "(붙임) 지자체공무원 파견자 모집 안내(재공고)_보건복지부 정신건강정책과.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B3%B5%EB%AC%B4%EC%9B%90+%ED%8C%8C%EA%B2%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EC%95%88%EB%82%B4%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%29_%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EC%B1%85%EA%B3%BC.hwpx&uuid=8474024170502516&saveGbn=employ%2Ftaejin417"
+    },
+    {
+     "name": "(붙임) 지자체공무원 파견자 모집 안내(재공고)_보건복지부 정신건강정책과.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B3%B5%EB%AC%B4%EC%9B%90+%ED%8C%8C%EA%B2%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EC%95%88%EB%82%B4%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%29_%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EC%B1%85%EA%B3%BC.pdf&uuid=9334024170464983&saveGbn=employ%2Ftaejin417"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-18T17:43:27+09:00",
+   "updated": "2026-12-18T17:43:27+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402447",
    "key": "nara|대구소년원2027년도제1회공무직근로자상담전문인력채용공고|법무부대구소년원|2026-12-28",
@@ -9282,6 +9349,22 @@
    "org": "행정안전부 국립재난안전연구원",
    "posted": "2026-12-18",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402484",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402503",
+   "title": "제천경찰수련원 무기계약근로자(시설관리) 최종합격자 및 예비합격자 공고",
+   "org": "경찰청 충청북도경찰청",
+   "posted": "2026-12-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402503",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402501",
+   "title": "2026년 일산동부경찰서 무기직근로자(청사방호) 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "경찰청 경기도북부경찰청 일산동부경찰서",
+   "posted": "2026-12-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402501",
    "src": "나라일터"
   },
   {
