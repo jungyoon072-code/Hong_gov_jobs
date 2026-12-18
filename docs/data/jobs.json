@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-18T14:01:23+09:00",
-  "hash": "a1e92e532be4d6326d1c7a9675601b7820881e2b",
+  "saved_at": "2026-12-18T16:01:37+09:00",
+  "hash": "3e00ec47c2958043280ad53eb3e6ad0e14506e27",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -9274,6 +9274,14 @@
    "org": "행정안전부 정부청사관리본부",
    "posted": "2026-12-18",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402452",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402484",
+   "title": "2026년 제2회 국립재난안전연구원 공무직 및 기간제 근로자 서류전형 합격자 및 면접전형 일정 공고",
+   "org": "행정안전부 국립재난안전연구원",
+   "posted": "2026-12-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402484",
    "src": "나라일터"
   },
   {
