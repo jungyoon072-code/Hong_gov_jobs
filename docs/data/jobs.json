@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-18T17:43:35+09:00",
-  "hash": "feef2e5584ffefc4d696de3dfe95b92d735f8ab6",
+  "saved_at": "2026-12-18T18:07:12+09:00",
+  "hash": "9b8e23c979572c78487f5ed025935046686a9cde",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,70 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "gg:282630218",
+   "key": "gg|282630218",
+   "src": [
+    "경기도"
+   ],
+   "via": "gg",
+   "title": "경기연구원 기획조정부 계약직 연구인력 모집",
+   "org": "경기연구원",
+   "org_type": "공공",
+   "posted": "2026-12-18",
+   "start": null,
+   "deadline": "2026-12-28",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년",
+    "연구"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담센터"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…계법령에 의한다 . ※ 취업보호 ( 지원 ) 대상자 여부와 가점비율은 본인이 사전에 직접 국가보훈처 및 지방보훈청 등 ( 보훈상담센터 ☏ 1577-0606) 에서 확인하여야 함 . ④ 장애인 가점부여대상은 「 장애인 고용촉진 및 직업재활법 」 제 2 조에 따…"
+    }
+   ],
+   "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=282630218&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1",
+   "links": [
+    {
+     "label": "경기도",
+     "url": "https://www.gg.go.kr/bbs/boardView.do?bIdx=282630218&bsIdx=475&bcIdx=0&menuId=1563&isManager=false&isCharge=false&page=1"
+    }
+   ],
+   "files": [
+    {
+     "name": "경기연구원 채용공고문(기획조정부_지속가능경영).hwp",
+     "url": "https://www.gg.go.kr/cmmn/download.do?idx=909326"
+    }
+   ],
+   "method": null,
+   "board": "공공기관",
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-18T18:07:02+09:00",
+   "updated": "2026-12-18T18:07:02+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402510",
    "key": "nara|보건복지부정신건강정책과파견근무희망자모집안내재공고지방자치단체공무원대상|보건복지부|2026-12-24",
@@ -9353,7 +9417,7 @@
   },
   {
    "id": "ng:402503",
-   "title": "제천경찰수련원 무기계약근로자(시설관리) 최종합격자 및 예비합격자 공고",
+   "title": "제천경찰수련원 무기계약근로자(시설관리) 최종합격자 및 예비합격자 공고(수정)",
    "org": "경찰청 충청북도경찰청",
    "posted": "2026-12-18",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402503",
