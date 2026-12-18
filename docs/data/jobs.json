@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-18T10:01:38+09:00",
-  "hash": "3ef8cedfc345bc8a734c00ea4cf1cc4a6a41c84e",
+  "saved_at": "2026-12-18T10:44:00+09:00",
+  "hash": "56a96858624445a979f52b3f8c9551bb8c54aba2",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -49,6 +49,71 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402442",
+   "key": "nara|대구소년원2026년제8회유급강사과학위촉재공고|법무부대구소년원|2026-12-28",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "[대구소년원]2026년 제8회 유급강사(과학) 위촉 재공고",
+   "org": "법무부 대구소년원",
+   "org_type": "국가",
+   "posted": "2026-12-18",
+   "start": "2026-12-18",
+   "deadline": "2026-12-28",
+   "deadline_time": null,
+   "grade": "유급강사 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대구광역시 북구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "교정·보호",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "소년원"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "대구소년원 공고 제2026-38호…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402442",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402442"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년 제8회 유급강사(과학) 위촉 재공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9C%A0%EA%B8%89%EA%B0%95%EC%82%AC%28%EA%B3%BC%ED%95%99%29+%EC%9C%84%EC%B4%89+%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=8301825100118170&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EC%86%8C%EB%85%84%EC%9B%90"
+    },
+    {
+     "name": "2026년 제8회 유급강사(과학) 위촉 재공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9C%A0%EA%B8%89%EA%B0%95%EC%82%AC%28%EA%B3%BC%ED%95%99%29+%EC%9C%84%EC%B4%89+%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=9691825100355120&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EC%86%8C%EB%85%84%EC%9B%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "법무부",
+   "notes": [],
+   "first_seen": "2026-12-18T10:43:27+09:00",
+   "updated": "2026-12-18T10:43:27+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402365",
    "key": "nara|269차해병대3급일반임기제군무원채용시험계획공고제202647호|국방부국군조직해군해병대사령부|2026-12-28",
@@ -9087,6 +9152,30 @@
    "org": "부산교육대학교",
    "posted": "2026-12-18",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402417",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402444",
+   "title": "[수원구치소] 2026년 제4회 공무직 근로자(조리원) 채용 최종합격자 발표 및 채용후보자 등록 공고",
+   "org": "법무부 서울지방교정청 수원구치소",
+   "posted": "2026-12-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402444",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402443",
+   "title": "2026년도 제3회 대통령기록관 공무직 및 기간제 근로자 채용 최종합격자 발표 및 채용후보자 등록 안내",
+   "org": "행정안전부 대통령기록관",
+   "posted": "2026-12-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402443",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402434",
+   "title": "2026년 제3회 서울소년분류심사원 공무직근로자(감호실무관) 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "법무부 서울소년분류심사원",
+   "posted": "2026-12-18",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402434",
    "src": "나라일터"
   },
   {
