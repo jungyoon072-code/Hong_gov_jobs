@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-19T00:01:16+09:00",
-  "hash": "97e9f82094495f6c99962d1ce211ee2faf26719a",
+  "saved_at": "2026-12-21T00:11:03+09:00",
+  "hash": "f5d2be6fdd2c9bca3c34b74c4dd1f7fb4c5a3a8b",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -2403,7 +2403,7 @@
    "updated": "2026-12-11T10:17:20+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401692",
@@ -3883,7 +3883,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401422",
@@ -6203,72 +6203,6 @@
    "closed": true
   },
   {
-   "id": "ng:400978",
-   "key": "nara|2027학년도인천마전고수학전문상담기간제교원채용공고|인천광역시교육청인천마전고등학교|2026-12-06",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2027학년도 인천마전고 수학, 전문상담 기간제 교원 채용 공고",
-   "org": "인천광역시교육청 인천마전고등학교",
-   "org_type": "교육",
-   "posted": "2026-12-01",
-   "start": "2026-12-02",
-   "deadline": "2026-12-06",
-   "deadline_time": null,
-   "grade": "기간제교사 2명",
-   "grades": [],
-   "region": [
-    "인천"
-   ],
-   "region_text": "인천광역시 검단구",
-   "types": [
-    "공무직·기간제",
-    "교원"
-   ],
-   "fields": [
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 1,
-   "reason": "공고 본문에 심리 직무",
-   "terms": [
-    "전문상담교사"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…자 - 채용 분야별 해당 교원자격증 소지자 · 수학: 수학 교과의 중등학교 2급 정교사 이상 교원자격증 소지자 · 전문상담: 전문상담교사 1급 또는 2급 교원자격증 소지자…"
-    },
-    {
-     "where": "공고문 「2027학년도 인천마전고 계약제 교원 (수학, 전문상담 기간제 교원) 채용 공고문.hwpx」",
-     "text": "…나. 채용 분야별 해당 교원자격증 소지자 - 수학: 수학 교과의 중등학교 2급 정교사 이상 교원자격증 소지자 - 전문상담: 전문상담교사 1급 또는 2급 교원자격증 소지자…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400978",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400978"
-    }
-   ],
-   "files": [
-    {
-     "name": "2027학년도 인천마전고 계약제 교원 (수학, 전문상담 기간제 교원) 채용 공고문.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%ED%95%99%EB%85%84%EB%8F%84+%EC%9D%B8%EC%B2%9C%EB%A7%88%EC%A0%84%EA%B3%A0+%EA%B3%84%EC%95%BD%EC%A0%9C+%EA%B5%90%EC%9B%90+%28%EC%88%98%ED%95%99%2C+%EC%A0%84%EB%AC%B8%EC%83%81%EB%8B%B4+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EA%B5%90%EC%9B%90%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=1613323150771309&saveGbn=employ%2F%EC%9D%B8%EC%B2%9C%EB%A7%88%EC%A0%84%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T08:59:43+09:00",
-   "updated": "2026-12-04T08:59:43+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:400961",
    "key": "nara|서울구치소2026년제3회기간제상담원공개경쟁채용시험공고|법무부서울지방교정청서울구치소|2026-12-08",
    "src": [
@@ -7916,7 +7850,7 @@
    "updated": "2026-12-11T10:51:02+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:470923",
