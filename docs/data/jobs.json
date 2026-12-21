@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-21T20:01:11+09:00",
-  "hash": "542ebe1e6a01eb3885b299ad843e6d4ef53df008",
+  "saved_at": "2026-12-22T00:01:16+09:00",
+  "hash": "f8760b07dd43829f8158448540b1a3f47a6a65e3",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -2682,7 +2682,7 @@
    "updated": "2026-12-14T10:01:34+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401900",
@@ -2812,7 +2812,7 @@
    "updated": "2026-12-11T20:01:55+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401913",
@@ -2968,7 +2968,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401896",
@@ -3050,7 +3050,7 @@
    "updated": "2026-12-11T10:17:59+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401881",
@@ -3210,7 +3210,7 @@
    "updated": "2026-12-11T10:17:30+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401662",
@@ -3364,7 +3364,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401686",
@@ -4372,7 +4372,7 @@
    "updated": "2026-12-11T10:18:04+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:401478",
@@ -7684,95 +7684,6 @@
    "closed": true
   },
   {
-   "id": "ng:400814",
-   "key": "nara|충남대학교대학회계직원계약직공개채용공고기간제계약직주차행정미화주30대체계약직심리상담사|충남대학교|2026-12-07",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "충남대학교 대학회계직원(계약직) 공개채용 공고[기간제계약직 주차(행정), 미화(주30) / 대체계약직 심리상담사]",
-   "org": "충남대학교",
-   "org_type": "국가",
-   "posted": "2026-11-30",
-   "start": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": null,
-   "grade": "기간제계약직 주차(행정) 1명 기간제계약직 미화 내부(주30) 12명 기간제계약직 미화 외부(주30) 2명 대체계약직 심리상담사 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 1,
-   "reason": "공고명에 심리 직무",
-   "terms": [
-    "심리상담",
-    "임상심리",
-    "상담심리학",
-    "상담심리사",
-    "전문상담사",
-    "임상심리학",
-    "임상심리전문",
-    "정신건강임상심리사"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…기간제계약직 주차(행정) 1명, 기간제계약직 미화 내부(주30) 12명, 기간제계약직 미화 외부(주30) 2명, 대체계약직 심리상담사 1명 ○ 고용형태 : 기간제 ○ 접수기간 : 2026. 12. 1.(화) 09:00 ~ 12. 7.(월) 18:00 ○ 응…"
-    },
-    {
-     "where": "공고문 「제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp」",
-     "text": "…참가증’은 불인정) 교육전문행정원 대체계약직 심리상담사 (학생상담센터) 1명 ◦ 개인심리상담, 심리검사 실시 및 해석 ◦ 학생심리상담 프로그램 기획 및 운영…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp」",
-     "text": "…1개 이상 해당자 -(사)한국상담심리학회 상담심리사 2급 이상 -(사)한국상담학회 전문상담사 2급 이상 -(사)한국임상심리학회 임상심리전문가 -보건복지부 정신건강임상심리사 2급 이상 ※ 졸업증명서, 자격증 등 증빙 제출 시 인정 □ 우대사항(서류…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp」",
-     "text": "…주30) 월 ~ 금 07:00~14:00 약 2,430만원 (1년 기준) 근무시작일(2027. 1월)부터 1년 [계약직] 심리상담사 (학생상담센터) 교육전문행정원 대체계약직 심리상담사 월 ~ 금 09:00~18:00 약 3,440만원 (1년 기준) 근무시…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400814",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400814"
-    }
-   ],
-   "files": [
-    {
-     "name": "제2026-45호 충남대학교 대학회계직원(계약직) 공개채용 공고.hwp",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C2026-45%ED%98%B8+%EC%B6%A9%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90+%EB%8C%80%ED%95%99%ED%9A%8C%EA%B3%84%EC%A7%81%EC%9B%90%28%EA%B3%84%EC%95%BD%EC%A7%81%29+%EA%B3%B5%EA%B0%9C%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwp&uuid=6034803100037853&saveGbn=employ%2F%EC%B6%A9%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90"
-    },
-    {
-     "name": "(별첨) 온라인 접수 방법.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B3%84%EC%B2%A8%29+%EC%98%A8%EB%9D%BC%EC%9D%B8+%EC%A0%91%EC%88%98+%EB%B0%A9%EB%B2%95.pdf&uuid=6974803100082022&saveGbn=employ%2F%EC%B6%A9%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [
-    "(별첨) 온라인 접수 방법.pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
-   ],
-   "first_seen": "2026-12-04T08:59:23+09:00",
-   "updated": "2026-12-04T08:59:23+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:400780",
    "key": "nara|2026년제30차충남사회서비스원본부기간제직원공개채용공고|충남사회서비스원|2026-12-08",
    "src": [
@@ -7851,67 +7762,6 @@
    "closed": true
   },
   {
-   "id": "ng:400705",
-   "key": "nara|2026년제2회공업직공업서기공무원경력경쟁채용시험공고|법무부국립법무병원|2026-12-07",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2026년 제2회 공업직(공업서기) 공무원 경력경쟁채용시험 공고",
-   "org": "법무부 국립법무병원",
-   "org_type": "국가",
-   "posted": "2026-11-27",
-   "start": "2026-12-03",
-   "deadline": "2026-12-07",
-   "deadline_time": null,
-   "grade": "공업서기 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "충청남도 공주시",
-   "types": [
-    "일반직"
-   ],
-   "fields": [
-    "교정·보호",
-    "임상·정신건강"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "법무병원"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "<p>[국립법무병원 공고 제2026-65호]</p>…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400705",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400705"
-    }
-   ],
-   "files": [
-    {
-     "name": "2026년 제2회 공업직(공업서기) 공무원 경력경쟁채용시험 공고문[수정].hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C2%ED%9A%8C+%EA%B3%B5%EC%97%85%EC%A7%81%28%EA%B3%B5%EC%97%85%EC%84%9C%EA%B8%B0%29+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8%5B%EC%88%98%EC%A0%95%5D.hwpx&uuid=9595944090942498&saveGbn=employ%2F%EC%B9%98%EB%A3%8C%EA%B0%90%ED%98%B8%EC%86%8C"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": "법무부",
-   "notes": [],
-   "first_seen": "2026-12-04T09:01:02+09:00",
-   "updated": "2026-12-04T09:01:02+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "se:471073",
    "key": "seoul|471073",
    "src": [
@@ -7972,82 +7822,6 @@
    "notes": [],
    "first_seen": "2026-12-04T10:04:07+09:00",
    "updated": "2026-12-11T10:48:44+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:400667",
-   "key": "nara|별정직공무원4급상당이하채용시험공고|1029이태원참사진상규명과재발방지를위한특별조사위원회|2026-12-07",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "별정직 공무원(4급 상당 이하) 채용시험 공고",
-   "org": "10.29이태원참사진상규명과재발방지를위한특별조사위원회",
-   "org_type": "국가",
-   "posted": "2026-11-26",
-   "start": "2026-11-30",
-   "deadline": "2026-12-07",
-   "deadline_time": null,
-   "grade": "별정 4급 상당 1명 별정 5급 상당 1명 별정 6급 상당 7명 별정 7급 상당 4명",
-   "grades": [
-    "4급 상당",
-    "5급 상당",
-    "6급 상당"
-   ],
-   "region": [
-    "서울"
-   ],
-   "region_text": "서울특별시 중구",
-   "types": [
-    "별정직"
-   ],
-   "fields": [
-    "범죄·수사",
-    "피해자·인권",
-    "아동·청소년"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.hwpx」",
-     "text": "…경력이 있는 사람(공무원경력) ※ 관련분야 실무경력 : 행정, 법무, 조사‧수사, 환경·보건, 재난·안전, 인권, 사회복지, 심리, 노동 학 위 | ① 관련분야 석사학위를 취득한 사람 ② 관련분야 학사학위 취득후 1년이상 관련분야 실무경력이 있는 사람 ③…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.hwpx」",
-     "text": "…무경력이 있는 사람 ※ 관련분야 - (실무경력) 행정, 법무, 조사‧수사, 언론, 환경·보건, 재난·안전, 인권, 사회복지, 심리, 노동 - (학위관련) 법학, 법의학, 정치학, 인문·사회(과학)학, 행정학, 경영학, 언론학, 교육학, 사회복지학, 심리학…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400667",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400667"
-    }
-   ],
-   "files": [
-    {
-     "name": "[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-39%ED%98%B8%5D%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%284%EA%B8%89+%EC%83%81%EB%8B%B9+%EC%9D%B4%ED%95%98%29+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.hwpx&uuid=8401912170636112&saveGbn=employ%2F1029%EC%9D%B4%ED%83%9C%EC%9B%90%EC%B0%B8%EC%82%AC+%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C"
-    },
-    {
-     "name": "[공고 제2026-39호]별정직공무원(4급 상당 이하) 채용시험 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-39%ED%98%B8%5D%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%284%EA%B8%89+%EC%83%81%EB%8B%B9+%EC%9D%B4%ED%95%98%29+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.pdf&uuid=9591912170410947&saveGbn=employ%2F1029%EC%9D%B4%ED%83%9C%EC%9B%90%EC%B0%B8%EC%82%AC+%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T09:42:28+09:00",
-   "updated": "2026-12-04T09:42:28+09:00",
    "alias": [],
    "changes": [],
    "closed": true
@@ -8117,90 +7891,6 @@
    "notes": [],
    "first_seen": "2026-12-04T09:00:11+09:00",
    "updated": "2026-12-11T10:46:44+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:400607",
-   "key": "nara|대구경북지방병무청기간제근로자병역진로상담채용공고|병무청대구경북지방병무청|2026-12-07",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "대구경북지방병무청 기간제근로자(병역진로상담) 채용 공고",
-   "org": "병무청 대구경북지방병무청",
-   "org_type": "국가",
-   "posted": "2026-11-26",
-   "start": "2026-12-03",
-   "deadline": "2026-12-07",
-   "deadline_time": null,
-   "grade": "기간제근로자 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "대구광역시 동구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년",
-    "군·병무"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "정신건강임상심리사",
-    "전문상담교사",
-    "임상심리사",
-    "심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「공고문.hwpx」",
-     "text": "…자격증 | ․직무관련 자격증 (등급별 차등) (정신건강)임상심리사 2급 이상, 전문상담교사 2급 이상, 청소년상담(지도)사 3급 이상, 직업상담사 2급 이상 * 복수 소지 시 유리한 1건만…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「공고문.hwpx」",
-     "text": "…충족 이후 초과되는 근무경력 * 우대요건 경력은 공무원경력과 민간경력 합산 가능 ② 직무관련 분야 및 정보화 자격증 - 임상심리사 2급 이상, 전문상담교사 2급 이상, 청소년상담(지도)사 3급 이상, 직업상담사 2급 이상 - 정보화 : 정보처리기사, 사…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「공고문.hwpx」",
-     "text": "…11. 직무관련 자격증 사본 1부 | ㅇ 해당자에 한함 - (정신건강)임상심리사 2급 이상, 전문상담교사 2급 이상, 청소년상담(지도)사 3급 이상, 직업상담사 2급 이상…"
-    },
-    {
-     "where": "공고문 「공고문.hwpx」",
-     "text": "…장 (4급) | 전임 /비전임 (주 00시간 근무) 직 자 무 격 증 | 자격증명 | 자격증 취득(예정)일 | 자격 검정기관 임상심리사 2급 정 자 보 격 화 증 | 정보화 자격증명 | 자격증 취득(예정)일 | 자격 검정기관 위에 기재한 사항은 사실과 다름이…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400607",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400607"
-    }
-   ],
-   "files": [
-    {
-     "name": "공고문.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=7273829100462126&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EC%A7%80%EB%B0%A9%EB%B3%91%EB%AC%B4%EC%B2%AD"
-    },
-    {
-     "name": "공고문.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=8423829100600452&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EC%A7%80%EB%B0%A9%EB%B3%91%EB%AC%B4%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": "병무청",
-   "notes": [],
-   "first_seen": "2026-12-04T08:59:47+09:00",
-   "updated": "2026-12-04T08:59:47+09:00",
    "alias": [],
    "changes": [],
    "closed": true
@@ -8333,142 +8023,6 @@
    "notes": [],
    "first_seen": "2026-12-11T10:17:38+09:00",
    "updated": "2026-12-11T10:17:38+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:400545",
-   "key": "nara|2026년도제5차기간제직원채용재공고|재단법인전남여성가족재단|2026-12-07",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2026년도 제5차 기간제 직원채용 재공고",
-   "org": "재단법인전남여성가족재단",
-   "org_type": "공공",
-   "posted": "2026-11-25",
-   "start": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": null,
-   "grade": "취업상담사(완도) 1명 통합사례관리사(가급) 1명 현장상담원 1명",
-   "grades": [
-    "가급"
-   ],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "전남광주통합특별시 무안군, 전남광주통합특별시 완도군",
-   "types": [
-    "공무직·기간제",
-    "공공기관"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "상담원"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…○ 선발직급 : 취업상담사(완도), 통합사례관리사(가급), 현장상담원 ○ 고용형태 : 기간제 및 대체인력 ○ 자격요건 : 자격증, 경력 등 ○ 접수기간 : 2026.12.1.(화)~12.7.(월…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400545",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400545"
-    }
-   ],
-   "files": [
-    {
-     "name": "(재공고)2026년 제5차 기간제 직원 채용.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%292026%EB%85%84+%EC%A0%9C5%EC%B0%A8+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%9B%90+%EC%B1%84%EC%9A%A9.pdf&uuid=2310439160463721&saveGbn=employ%2F%EC%A0%84%EB%82%A8%EC%97%AC%EC%84%B1%EA%B0%80%EC%A1%B1%EC%9E%AC%EB%8B%A8"
-    },
-    {
-     "name": "(서식)2026년 제5차 기간제 직원 채용.hwp",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%84%9C%EC%8B%9D%292026%EB%85%84+%EC%A0%9C5%EC%B0%A8+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%9B%90+%EC%B1%84%EC%9A%A9.hwp&uuid=3220439160240593&saveGbn=employ%2F%EC%A0%84%EB%82%A8%EC%97%AC%EC%84%B1%EA%B0%80%EC%A1%B1%EC%9E%AC%EB%8B%A8"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T10:04:26+09:00",
-   "updated": "2026-12-04T10:04:26+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "se:471071",
-   "key": "seoul|471071",
-   "src": [
-    "서울시"
-   ],
-   "via": "seoul",
-   "title": "서울특별시 어린이병원 임기제공무원(인지학습치료사) 채용시험 계획 공고",
-   "org": "서울특별시 원무과",
-   "org_type": "지자체",
-   "posted": "2026-11-25",
-   "start": null,
-   "deadline": "2026-12-07",
-   "deadline_time": null,
-   "grade": "",
-   "grades": [],
-   "region": [
-    "서울"
-   ],
-   "region_text": "",
-   "types": [
-    "임기제"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리상담",
-    "심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「공고문(인지8).hwpx」",
-     "text": "…무한 경험 ◈ 우대요건 - 특수교육 및 유아특수교육 전공자로서 교원자격증(특수교사, 일반교사) 또는 해당분야 민간자격(인지행동심리상담사, 인지학습지도사, 특수 아동지도사, 인지학습상담전문가 등) 소지자 ※ 민간자격증은 민간자격정보서비스(www.pqi.or…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「공고문(인지8).hwpx」",
-     "text": "…우대요건 | ○ 특수교육 및 유아특수교육 전공자로서 교원자격증(특수교사, 일반교사) 또는 해당분야 민간자격(인지행동심리상담사, 인지학습지도사, 특수아동지도사, 인지학습상담전문가 등) 소지자 ※ 민간자격증은 민간자격정보서비스 (www.pqi.or…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471071",
-   "links": [
-    {
-     "label": "서울시",
-     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471071"
-    }
-   ],
-   "files": [
-    {
-     "name": "공고문(인지8).hwpx",
-     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471071&fileTy=ATTACH&fileNo=2&bbsNo=166"
-    }
-   ],
-   "method": "담당부서 서울시 원무과",
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T09:03:10+09:00",
-   "updated": "2026-12-04T09:03:10+09:00",
    "alias": [],
    "changes": [],
    "closed": true
