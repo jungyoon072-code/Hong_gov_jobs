@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-21T10:01:25+09:00",
-  "hash": "a18653a97f6775f2f52118552550d0cb15d17ab7",
+  "saved_at": "2026-12-21T10:31:47+09:00",
+  "hash": "abb0afcb814cc588d849f67a1e59d50132f2b672",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -8413,6 +8413,14 @@
    "posted": "2026-12-21",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472597",
    "src": "서울시"
+  },
+  {
+   "id": "ng:402545",
+   "title": "국가보훈부 심리재활상담사(기간제근로자) 최종합격자 발표",
+   "org": "국가보훈부",
+   "posted": "2026-12-21",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402545",
+   "src": "나라일터"
   },
   {
    "id": "ng:402432",
