@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-22T16:01:25+09:00",
-  "hash": "67d76a2d921eea19d872562fdedb5b2751a1be6a",
+  "saved_at": "2026-12-22T18:03:47+09:00",
+  "hash": "c3dfc61184eb018a820016070925e0e3fa3d0e5b",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,76 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402756",
+   "key": "nara|2027년한국남동발전주별정직펜싱감독및선수채용공고|한국남동발전㈜|2027-01-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년 한국남동발전(주) 별정직(펜싱 감독 및 선수) 채용공고",
+   "org": "한국남동발전㈜",
+   "org_type": "공공",
+   "posted": "2026-12-22",
+   "start": "2026-12-29",
+   "deadline": "2027-01-06",
+   "deadline_time": null,
+   "grade": "6직급 체육직 6명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상남도 진주시",
+   "types": [
+    "별정직",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "피해자·인권"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "심리치료"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2027년 한국남동발전(주) 별정직(체육직) 채용 공고문.pdf」",
+     "text": "…라.학내외전문가,교육감이정한기관에의한특별교육이수또는심리치료:8개월 마.사회봉사:8개월 바.출석정지:10개월 사.학급교체:10개월 아.전학:12개월 5.강간,유사강간및이에준하는성폭력의죄…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402756",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402756"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027년 한국남동발전(주) 별정직(체육직) 채용 직무기술서.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%ED%95%9C%EA%B5%AD%EB%82%A8%EB%8F%99%EB%B0%9C%EC%A0%84%28%EC%A3%BC%29+%EB%B3%84%EC%A0%95%EC%A7%81%28%EC%B2%B4%EC%9C%A1%EC%A7%81%29+%EC%B1%84%EC%9A%A9+%EC%A7%81%EB%AC%B4%EA%B8%B0%EC%88%A0%EC%84%9C.pdf&uuid=5502702170867966&saveGbn=employ%2F%ED%95%9C%EA%B5%AD%EB%82%A8%EB%8F%99%EB%B0%9C%EC%A0%84"
+    },
+    {
+     "name": "2027년 한국남동발전(주) 별정직(체육직) 채용 입사지원서.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%ED%95%9C%EA%B5%AD%EB%82%A8%EB%8F%99%EB%B0%9C%EC%A0%84%28%EC%A3%BC%29+%EB%B3%84%EC%A0%95%EC%A7%81%28%EC%B2%B4%EC%9C%A1%EC%A7%81%29+%EC%B1%84%EC%9A%A9+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.pdf&uuid=4712702170709630&saveGbn=employ%2F%ED%95%9C%EA%B5%AD%EB%82%A8%EB%8F%99%EB%B0%9C%EC%A0%84"
+    },
+    {
+     "name": "2027년 한국남동발전(주) 별정직(체육직) 채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%ED%95%9C%EA%B5%AD%EB%82%A8%EB%8F%99%EB%B0%9C%EC%A0%84%28%EC%A3%BC%29+%EB%B3%84%EC%A0%95%EC%A7%81%28%EC%B2%B4%EC%9C%A1%EC%A7%81%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=6232411170662438&saveGbn=employ%2F%ED%95%9C%EA%B5%AD%EB%82%A8%EB%8F%99%EB%B0%9C%EC%A0%84"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-22T18:03:33+09:00",
+   "updated": "2026-12-22T18:03:33+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402720",
    "key": "nara|울산광역시교육청한시임기제공무원교육정책연구소연구원임용시험공고|울산광역시교육청|2027-01-04",
@@ -9080,6 +9150,30 @@
    "org": "경찰청 부산광역시경찰청 부산영도경찰서",
    "posted": "2026-12-22",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402724",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402755",
+   "title": "제천경찰서 공무직 근로자(무기직, 시설관리) 채용 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "경찰청 충청북도경찰청 제천경찰서",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402755",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402746",
+   "title": "제천경찰수련원 기간제근로자(일반행정·시설관리) 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "경찰청 충청북도경찰청",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402746",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402745",
+   "title": "2026년도 국가기록원 제1회 전문임기제 및 제3회 한시임기제 채용시험 최종합격자 발표 및 채용후보자 등록 안내",
+   "org": "행정안전부 국가기록원",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402745",
    "src": "나라일터"
   },
   {
