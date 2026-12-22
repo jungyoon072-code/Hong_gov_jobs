@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-22T10:01:41+09:00",
-  "hash": "05ebc6fa09ad8959799f15d6892ec60461aef56a",
+  "saved_at": "2026-12-22T12:01:35+09:00",
+  "hash": "d2e52d9826514a8de985466503bf84063f3a133d",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,74 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:472693",
+   "key": "seoul|472693",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울특별시 공익활동지원센터 기간제 직원(매니저 4급) 공개채용",
+   "org": "서울특별시 시민협력과",
+   "org_type": "지자체",
+   "posted": "2026-12-22",
+   "start": null,
+   "deadline": "2027-01-04",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [
+    "4급"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "교정·보호",
+    "피해자·인권",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "성폭력",
+    "스토킹",
+    "치료감호",
+    "피해자"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…당하는 죄를 범한 사람으로서 100 만 원 이상의 벌금형을 선고받고 그 형이 확정된 후 3 년이 지나지 아니한 사람 가 . 「성폭력범죄의 처벌 등에 관한 특례법」 제…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472693",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472693"
+    }
+   ],
+   "files": [
+    {
+     "name": "서울특별시 공익활동지원센터 기간제 매니저 공개채용 공고문.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472693&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-22T12:01:34+09:00",
+   "updated": "2026-12-22T12:01:34+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402662",
    "key": "nara|수원청소년비행예방센터2026년제2회수원청소년비행예방센터공무직근로자정신건강임상심리사채용공고|법무부서울소년분류심사원수원청소년비행예방센터|2027-01-04",
@@ -8732,6 +8800,14 @@
    "org": "법무부 서울지방교정청 화성직업훈련교도소",
    "posted": "2026-12-22",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402667",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402697",
+   "title": "춘천지방공소청 원주지청 2026년 제2회 공무직근로자(환경관리사) 채용 최종합격자 공고",
+   "org": "공소청 서울광역공소청 춘천지방공소청 원주지청",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402697",
    "src": "나라일터"
   },
   {
