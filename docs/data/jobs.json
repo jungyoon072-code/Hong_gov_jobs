@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-22T14:02:00+09:00",
-  "hash": "5301be40a1132d7e65d0f1e445aaf97c6fcfadd1",
+  "saved_at": "2026-12-22T16:01:25+09:00",
+  "hash": "67d76a2d921eea19d872562fdedb5b2751a1be6a",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -9040,6 +9040,46 @@
    "org": "국가보훈부 국립5.18민주묘지관리소",
    "posted": "2026-12-22",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402718",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402743",
+   "title": "(최종합격자 발표)2026년도 제1회 인천지방공소청 공무직근로자(환경관리사) 최종합격자 공고",
+   "org": "공소청 서울광역공소청 인천지방공소청",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402743",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402741",
+   "title": "(서류전형합격자발표)2026년 제9회 경찰병원 공무직[무기계약직]채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 경찰병원",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402741",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402739",
+   "title": "인천 부평경찰서 환경미화 공무직 서류합격자 공고",
+   "org": "경찰청 인천광역시경찰청 인천부평경찰서",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402739",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402726",
+   "title": "[서울구치소] 2026년 제3회 기간제(상담원) 공개경쟁채용시험 최종합격자 발표 및 채용후보자 등록 일정 공고",
+   "org": "법무부 서울지방교정청 서울구치소",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402726",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402724",
+   "title": "2026년 부산영도경찰서 무기계약직(환경미화) 채용 서류전형 합격자 및 면접일정 공고",
+   "org": "경찰청 부산광역시경찰청 부산영도경찰서",
+   "posted": "2026-12-22",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402724",
    "src": "나라일터"
   },
   {
