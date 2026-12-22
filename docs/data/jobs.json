@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-22T12:01:35+09:00",
-  "hash": "d2e52d9826514a8de985466503bf84063f3a133d",
+  "saved_at": "2026-12-22T12:31:02+09:00",
+  "hash": "6ebb57305c652401a136029ea44f5960d612597b",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -115,6 +115,76 @@
    "notes": [],
    "first_seen": "2026-12-22T12:01:34+09:00",
    "updated": "2026-12-22T12:01:34+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:472713",
+   "key": "seoul|472713",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서부여성발전센터 직원 채용 공고",
+   "org": "서울특별시 양성평등담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-21",
+   "start": null,
+   "deadline": "2027-01-05",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담사",
+    "상담직"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…간 적용 (* 시용기간 만료 후 평가에 따라 임용이 취소될 수 있음 .) 응시자격 구 분 지 원 자 격 취업 상담사 가. 직업상담사 또는 직업능력개발훈련교사 자격증을 소지한 사람…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472713",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472713"
+    }
+   ],
+   "files": [
+    {
+     "name": "1. 직원채용공고문.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472713&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "2. 자사양식지원서_교육팀원.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472713&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    },
+    {
+     "name": "3. 자사양식지원서_취업상담사.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=472713&fileTy=ATTACH&fileNo=3&bbsNo=166"
+    }
+   ],
+   "method": "기간제",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-22T12:31:02+09:00",
+   "updated": "2026-12-22T12:31:02+09:00",
    "alias": [],
    "changes": [],
    "closed": false
