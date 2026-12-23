@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-23T20:01:58+09:00",
-  "hash": "2bcf76a39459af0f1751dcee9de8fefd27f753d1",
+  "saved_at": "2026-12-24T00:01:51+09:00",
+  "hash": "e2b8691dcd4a46f1f022d6db0a80885773702a1c",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -2641,7 +2641,7 @@
    "updated": "2026-12-16T14:02:53+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402260",
@@ -2718,7 +2718,7 @@
    "updated": "2026-12-16T12:01:46+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:472274",
@@ -3214,7 +3214,7 @@
    "updated": "2026-12-14T14:01:05+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402009",
@@ -4469,7 +4469,7 @@
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:471761",
@@ -6944,73 +6944,6 @@
    "closed": true
   },
   {
-   "id": "ng:401093",
-   "key": "nara|2026년도제3회서울소년분류심사원공무직근로자남성감호실무관채용공고|법무부서울소년분류심사원|2026-12-09",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고",
-   "org": "법무부 서울소년분류심사원",
-   "org_type": "국가",
-   "posted": "2026-12-02",
-   "start": "2026-12-09",
-   "deadline": "2026-12-09",
-   "deadline_time": null,
-   "grade": "공무직 1명",
-   "grades": [],
-   "region": [
-    "경기"
-   ],
-   "region_text": "경기도 안양시",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "교정·보호",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 2,
-   "reason": "공고문에 심리 직무",
-   "terms": [
-    "전문상담교사",
-    "청소년상담사"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고.hwpx」",
-     "text": "…항 (적극적 전형 시 반영) ❍ 직무관련 자격증 소지자 ※ 복수 자격증 소지 시 상위 자격 1개 인정, 등급별 차등 배점 ▪ 전문상담교사, 정신보건사회복지사, 사회복지사, 청소년지도사, 청소년상담사, 응급구조사, 경비지도사 ▪ 응시 원서접수 마감일 기준으로 제출…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401093",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401093"
-    }
-   ],
-   "files": [
-    {
-     "name": "2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C3%ED%9A%8C+%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%82%A8%EC%84%B1+%EA%B0%90%ED%98%B8%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=1382012150643810&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90"
-    },
-    {
-     "name": "2026년도 제3회 서울소년분류심사원 공무직근로자(남성 감호실무관) 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C3%ED%9A%8C+%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EB%82%A8%EC%84%B1+%EA%B0%90%ED%98%B8%EC%8B%A4%EB%AC%B4%EA%B4%80%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=2342012150909334&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": "법무부",
-   "notes": [],
-   "first_seen": "2026-12-04T08:59:29+09:00",
-   "updated": "2026-12-04T08:59:29+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "se:471453",
    "key": "seoul|471453",
    "src": [
@@ -8283,75 +8216,6 @@
    "closed": true
   },
   {
-   "id": "ng:400595",
-   "key": "nara|서대문구시간선택제임기제공무원라급심리상담분야채용시험계획공고|서울특별시서대문구|2026-12-09",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "서대문구 시간선택제임기제공무원(라급_심리상담분야) 채용시험 계획 공고",
-   "org": "서울특별시 서대문구",
-   "org_type": "지자체",
-   "posted": "2026-11-26",
-   "start": "2026-12-07",
-   "deadline": "2026-12-09",
-   "deadline_time": null,
-   "grade": "시간선택제임기제공무원 라급(심리상담분야) 1명",
-   "grades": [
-    "시간선택제임기제 라급"
-   ],
-   "region": [
-    "서울"
-   ],
-   "region_text": "서울특별시 서대문구",
-   "types": [
-    "임기제",
-    "시간선택제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 1,
-   "reason": "공고명에 심리 직무",
-   "terms": [
-    "심리상담"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…응모 바랍니다. 2026년 11월 26일 서대문구인사위원회위원장 ○ 채용직급 : 시간선택제임기제공무원 라급 ○ 채용분야 : 심리상담분야 1명 ○ 채용기간 : 임용일로부터 1년(주 35시간) ○ 접수기간 : 2026. 12. 7.(월)~12. 9.(수) <3…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400595",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400595"
-    }
-   ],
-   "files": [
-    {
-     "name": "1. 공고문.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=1.+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=1701910100139250&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
-    },
-    {
-     "name": "2. 응시원서 등 제출서식.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2.+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%A0%9C%EC%B6%9C%EC%84%9C%EC%8B%9D.hwpx&uuid=3951910100578602&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [
-    "1. 공고문.pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
-   ],
-   "first_seen": "2026-12-04T08:59:26+09:00",
-   "updated": "2026-12-04T08:59:26+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:400433",
    "key": "nara|2026년제1회순창군시간선택제임기제공무원임용시험계획공고|전북특별자치도순창군|2026-12-11",
    "src": [
@@ -8491,137 +8355,6 @@
    "closed": true
   },
   {
-   "id": "se:470991",
-   "key": "seoul|470991",
-   "src": [
-    "서울시"
-   ],
-   "via": "seoul",
-   "title": "시립고덕양로원 직원 채용공고(생활지도원)",
-   "org": "서울특별시 고덕양로원",
-   "org_type": "지자체",
-   "posted": "2026-11-24",
-   "start": null,
-   "deadline": "2026-12-09",
-   "deadline_time": null,
-   "grade": "",
-   "grades": [],
-   "region": [
-    "서울"
-   ],
-   "region_text": "",
-   "types": [
-    "공무직·기간제",
-    "공공기관"
-   ],
-   "fields": [
-    "범죄·수사",
-    "피해자·인권"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "성폭력"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…하지 않는 자 ① 사회복지사업법에 따라 사회복지시설 종사자 결격사유에 해당되지 않는 자(법 제35조의 2제2항) ② 범죄 및 성폭력범죄 조회 시 결격사유가 없는 자…"
-    }
-   ],
-   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470991",
-   "links": [
-    {
-     "label": "서울시",
-     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=470991"
-    }
-   ],
-   "files": [
-    {
-     "name": "(양식)시립고덕양로원 이력서.자기소개서.개인정보동의서 (5).hwpx",
-     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=470991&fileTy=ATTACH&fileNo=1&bbsNo=166"
-    }
-   ],
-   "method": "기타",
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T10:04:07+09:00",
-   "updated": "2026-12-04T10:04:07+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:400441",
-   "key": "nara|서대문구시간선택제임기제공무원아동보호전담요원라급채용시험계획공고|서울특별시서대문구|2026-12-09",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "서대문구 시간선택제임기제공무원(아동보호전담요원, 라급) 채용시험계획 공고",
-   "org": "서울특별시 서대문구",
-   "org_type": "지자체",
-   "posted": "2026-11-24",
-   "start": "2026-12-07",
-   "deadline": "2026-12-09",
-   "deadline_time": null,
-   "grade": "시간선택제임기제라급 1명",
-   "grades": [
-    "시간선택제임기제 라급"
-   ],
-   "region": [
-    "서울"
-   ],
-   "region_text": "서울특별시 서대문구",
-   "types": [
-    "임기제",
-    "시간선택제"
-   ],
-   "fields": [
-    "아동·청소년"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "아동보호"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "서울특별시 서대문구 시간선택제 임기제공무원을 다음과 같이 공개 모집하오니 많은 참여 바랍니다 1. 채용분야 : 아동보호전담요원 2. 채용인원 : 1명 3. 임용직급 : 시간선택제 임기제 라급 4. 접수기간 : 2026년 12월 7일(월) ~ 1…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400441",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400441"
-    }
-   ],
-   "files": [
-    {
-     "name": "채용 공고문.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=4633158160925595&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
-    },
-    {
-     "name": "채용 제출서류(서식).hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9+%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%84%9C%EC%8B%9D%29.hwpx&uuid=5543158160325916&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [
-    "채용 공고문.pdf: 글자가 없는 PDF(스캔 이미지일 수 있음)"
-   ],
-   "first_seen": "2026-12-04T08:59:56+09:00",
-   "updated": "2026-12-04T08:59:56+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "se:471706",
    "key": "seoul|471706",
    "src": [
@@ -8679,74 +8412,6 @@
    "notes": [],
    "first_seen": "2026-12-11T10:51:02+09:00",
    "updated": "2026-12-11T10:51:02+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:400264",
-   "key": "nara|2026년제8회경주시임기제공무원임용시험공고|경상북도경주시|2026-12-09",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2026년 제8회 경주시 임기제 공무원 임용시험 공고",
-   "org": "경상북도 경주시",
-   "org_type": "지자체",
-   "posted": "2026-11-23",
-   "start": "2026-12-07",
-   "deadline": "2026-12-09",
-   "deadline_time": null,
-   "grade": "지방시간선택제임기제 라급 2명 지방시간선택제임기제 마급 1명",
-   "grades": [
-    "시간선택제임기제 라급",
-    "시간선택제임기제 마급"
-   ],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "경상북도 경주시",
-   "types": [
-    "임기제",
-    "시간선택제"
-   ],
-   "fields": [
-    "임상·정신건강"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "치매안심"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…○ 임용분야 : 농화학 정밀분석, 귀농귀촌 체류시설 운영·관리, 치매안심센터 운영 ○ 원서접수 : 2026. 12. 7.(월) ~ 9.(수)【3일간】 ○ 접 수 처 : 경주시청 총무새마을과(인사팀)…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400264",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=400264"
-    }
-   ],
-   "files": [
-    {
-     "name": "2026년 제8회 임기제공무원 임용시험 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.pdf&uuid=4342527110369228&saveGbn=employ%2F%EA%B2%BD%EC%A3%BC%EC%8B%9C%EC%B2%AD"
-    },
-    {
-     "name": "응시원서 등 서식(26년 제8회).hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EB%93%B1+%EC%84%9C%EC%8B%9D%2826%EB%85%84+%EC%A0%9C8%ED%9A%8C%29.hwpx&uuid=5812527110008706&saveGbn=employ%2F%EA%B2%BD%EC%A3%BC%EC%8B%9C%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T10:02:37+09:00",
-   "updated": "2026-12-04T10:02:37+09:00",
    "alias": [],
    "changes": [],
    "closed": true
@@ -9004,6 +8669,14 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:402798",
+   "title": "[공군 제11전투비행단] 공무직근로자(시설관리원) 채용 최종 합격자 공고",
+   "org": "국방부 국군조직 공군 공군제11전투비행단",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402798",
+   "src": "나라일터"
+  },
   {
    "id": "ng:402797",
    "title": "제군지원실무관 공무직 근로자(직업상담직)최종합격자 및 예비합격자 공고",
