@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-24T00:01:51+09:00",
-  "hash": "e2b8691dcd4a46f1f022d6db0a80885773702a1c",
+  "saved_at": "2026-12-24T08:01:25+09:00",
+  "hash": "d62bebcbaab2c64db1eb999f76586a9a25667607",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -8675,6 +8675,14 @@
    "org": "국방부 국군조직 공군 공군제11전투비행단",
    "posted": "2026-12-24",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402798",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402898",
+   "title": "(최종합격자 발표)2026년 공주경찰서 무기계약(청사방호) 채용 최종합격자 및 제출서류 공고",
+   "org": "경찰청 충청남도경찰청 공주경찰서",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402898",
    "src": "나라일터"
   },
   {

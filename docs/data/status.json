@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T06:01:11+09:00",
+ "generated_at": "2026-12-24T08:01:25+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 228
+   "rows": 229
   },
   "서울시": {
    "ok": true,
@@ -21,9 +21,9 @@
  "checked": 0,
  "downloaded": 0,
  "new_items": 0,
- "new_rows": 0,
+ "new_rows": 1,
  "requests": 32,
- "duration_sec": 23,
+ "duration_sec": 35,
  "first_run": false,
  "rescan": false,
  "items": 118,
