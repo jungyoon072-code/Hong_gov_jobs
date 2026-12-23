@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-23T18:02:19+09:00",
-  "hash": "ce9f058d1b9a8e88ade73b236f6589464618855a",
+  "saved_at": "2026-12-23T18:08:13+09:00",
+  "hash": "f556714b04cc0d56f43be62a15f8720c2fe7b9d6",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,166 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402882",
+   "key": "nara|중대범죄수사청2026년제1차공무직근로자관리사사무원분석관모니터링요원채용시험시행계획공고|중대범죄수사청|2026-12-30",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "중대범죄수사청 2026년 제1차 공무직근로자(관리사, 사무원, 분석관, 모니터링요원) 채용시험 시행계획 공고",
+   "org": "중대범죄수사청",
+   "org_type": "국가",
+   "posted": "2026-12-23",
+   "start": "2026-12-28",
+   "deadline": "2026-12-30",
+   "deadline_time": null,
+   "grade": "사무원(장애인 구분 모집 포함) 18명 환경,시설관리사 6명 통번역 사무원 2명 진술분석관, 임상심리분석관 14명 모니터링요원 4명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 중구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "피해자·인권",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "채용직급에 심리 직무",
+   "terms": [
+    "진술분석",
+    "임상심리분석",
+    "임상심리",
+    "임상심리평가",
+    "심리학",
+    "범죄심리사",
+    "상담심리",
+    "임상심리사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "중대범죄수사청 2026년 제1회 공무직근로자[환경·시설관리사, 사무원[일반, 통·번역, ※장애인 구분 모집), 분석관(진술·임상심리), 모니터링요원] 채용시험 시행계획을 다음과 같이 공고하오니 많은 응모 바랍니다.…"
+    },
+    {
+     "where": "공고문 「중대범죄수사청 공무직근로자 채용시험 공고문.hwpx」",
+     "text": "…공무직 (진술분석관) | ▪ 관련학과 석사학위 이상 취득한 사람 ⭗관련학과: 심리학, 사회복지학, 상담학 등 시험위원들이 진술분석과 관련이 있다고 인정하는 학과 ▪ 관련분야에서 3년 이상 연구 또는 근무경력이…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「중대범죄수사청 공무직근로자 채용시험 공고문.hwpx」",
+     "text": "…구 · 공공기관 범위: 공공기관 경영정보공개시스템(alio.go.kr)에서 지정된 공공기관 ▪ 자격증(건별 점수 배점) ⭗임상심리사, 청소년상담사, 사회복지사, 상담심리사, 범죄심리사…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「중대범죄수사청 공무직근로자 채용시험 공고문.hwpx」",
+     "text": "…공고 중대범죄수사청에서 근무할 공무직근로자[환경·시설관리사, 사무원(일반, 통·번역, ※ 장애인 구분 모집), 분석관(진술·임상심리), 모니터링요원] 채용시험 시행계획을 다음과 같이 공고하오니 많은 응모 바랍니다. 2026년 12월 23일 중대범죄수사청장…"
+    },
+    {
+     "where": "공고문 「중대범죄수사청 공무직근로자 채용시험 공고문.hwpx」",
+     "text": "…| 2명 | 회의자료, 의사록 등 번역, 화상회의 및 면담 전문 통역, 관련 행정업무 지원 | 중대범죄수사청 공무직근로자 (진술분석관) | 6명 | 성폭력·아동학대 피해자 면담 등 진술분석 관련 업무 | 중대범죄수사청…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402882",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402882"
+    }
+   ],
+   "files": [
+    {
+     "name": "중대범죄수사청 공무직근로자 채용시험 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD+%EA%B3%B5%EB%AC%B4%EC%A7%81%EA%B7%BC%EB%A1%9C%EC%9E%90+%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=7332723170393253&saveGbn=employ%2Fbkilh"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "중대범죄수사청",
+   "notes": [],
+   "first_seen": "2026-12-23T18:07:48+09:00",
+   "updated": "2026-12-23T18:07:48+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:402885",
+   "key": "nara|2027년제1회부산광역시연제구임기제공무원치매안심센터간호사사회복지사임용시험공고|부산광역시연제구|2027-01-13",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년 제1회 부산광역시 연제구 임기제공무원(치매안심센터 간호사, 사회복지사) 임용시험 공고",
+   "org": "부산광역시 연제구",
+   "org_type": "지자체",
+   "posted": "2026-12-23",
+   "start": "2027-01-11",
+   "deadline": "2027-01-13",
+   "deadline_time": null,
+   "grade": "지방시간선택제임기제마급 2명",
+   "grades": [
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "부산광역시 연제구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "치매안심"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2027년 제1회 부산광역시 연제구 임기제공무원(치매안심센터 간호사, 사회복지사) 임용시험에 관하여 아래와 같이 공고합니다.…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402885",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402885"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027년 제1회 부산광역시 연제구 임기제공무원 임용시험 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%EC%A0%9C1%ED%9A%8C+%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C+%EC%97%B0%EC%A0%9C%EA%B5%AC+%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=0891239170504302&saveGbn=employ%2F%EC%97%B0%EC%A0%9C%EA%B5%AC%EC%B2%AD"
+    },
+    {
+     "name": "[붙임]직무기술서.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%84%5D%EC%A7%81%EB%AC%B4%EA%B8%B0%EC%88%A0%EC%84%9C.hwpx&uuid=1771239170277555&saveGbn=employ%2F%EC%97%B0%EC%A0%9C%EA%B5%AC%EC%B2%AD"
+    },
+    {
+     "name": "[별지1~5]제출서식.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B3%84%EC%A7%801~5%5D%EC%A0%9C%EC%B6%9C%EC%84%9C%EC%8B%9D.hwpx&uuid=2941239170751957&saveGbn=employ%2F%EC%97%B0%EC%A0%9C%EA%B5%AC%EC%B2%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-23T18:07:46+09:00",
+   "updated": "2026-12-23T18:07:46+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402831",
    "key": "nara|부산지방고용노동청울산동부지청공무직근로자모집공고|고용노동부부산지방고용노동청|2026-12-31",
@@ -8931,6 +9091,38 @@
    "posted": "2026-12-23",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472805",
    "src": "서울시"
+  },
+  {
+   "id": "ng:402883",
+   "title": "(서류전형 합격자) 보건복지부 재정운용담당관 기간제 근로자 모집",
+   "org": "보건복지부",
+   "posted": "2026-12-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402883",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402880",
+   "title": "2026년 화천경찰서 보일러 등 시설관리 무기계약직 최종합격자 공고",
+   "org": "경찰청 강원특별자치도경찰청 화천경찰서",
+   "posted": "2026-12-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402880",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402879",
+   "title": "2026년 화천경찰서 청사방호 무기계약직 최종합격자 공고",
+   "org": "경찰청 강원특별자치도경찰청 화천경찰서",
+   "posted": "2026-12-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402879",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402878",
+   "title": "반포고등학교 2026학년도 교유공무직원 대체직원(구학부모회사무) 채용 취소 공고",
+   "org": "서울특별시교육청 반포고등학교",
+   "posted": "2026-12-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402878",
+   "src": "나라일터"
   },
   {
    "id": "ng:402688",
