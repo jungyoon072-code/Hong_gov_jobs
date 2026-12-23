@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-23T18:08:13+09:00",
-  "hash": "f556714b04cc0d56f43be62a15f8720c2fe7b9d6",
+  "saved_at": "2026-12-23T20:01:58+09:00",
+  "hash": "2bcf76a39459af0f1751dcee9de8fefd27f753d1",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -9122,6 +9122,14 @@
    "org": "서울특별시교육청 반포고등학교",
    "posted": "2026-12-23",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402878",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402892",
+   "title": "2026년도 제3회 국가기록원 공무직 등 채용 추가합격자 발표 및 채용후보자 등록 안내",
+   "org": "행정안전부 국가기록원",
+   "posted": "2026-12-23",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402892",
    "src": "나라일터"
   },
   {
