@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-23T16:02:04+09:00",
-  "hash": "e3c605c4178389828035736587fd5f78fddd5ba9",
+  "saved_at": "2026-12-23T18:02:19+09:00",
+  "hash": "ce9f058d1b9a8e88ade73b236f6589464618855a",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -8915,6 +8915,22 @@
    "posted": "2026-12-23",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402832",
    "src": "나라일터"
+  },
+  {
+   "id": "se:472809",
+   "title": "서울특별시 은평병원 마약관리센터 기간제노동자(작업치료사) 최종합격자 공고",
+   "org": "서울특별시 마약관리센터",
+   "posted": "2026-12-23",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472809",
+   "src": "서울시"
+  },
+  {
+   "id": "se:472805",
+   "title": "서울특별시 은평병원 마약관리센터 기간제노동자(정신건강사회복지사) 최종합격자 공고",
+   "org": "서울특별시 마약관리센터",
+   "posted": "2026-12-23",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472805",
+   "src": "서울시"
   },
   {
    "id": "ng:402688",
