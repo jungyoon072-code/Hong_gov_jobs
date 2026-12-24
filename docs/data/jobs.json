@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-24T16:01:55+09:00",
-  "hash": "6f7ca2d5cf5aaf9a6af8ba4797bd24b709319134",
+  "saved_at": "2026-12-24T18:01:44+09:00",
+  "hash": "76a3c94aff65d083f7dbf93b2f625a685a86048f",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -8979,6 +8979,38 @@
    "posted": "2026-12-24",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472877",
    "src": "서울시"
+  },
+  {
+   "id": "ng:403032",
+   "title": "(합격자공고) 아산경찰서 공무직(기간제, 환경미화) 최종합격자 공고",
+   "org": "경찰청 충청남도경찰청 아산경찰서",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403032",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403030",
+   "title": "나주경찰서 공무직 근로자(환경미화) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 전남경찰청 나주경찰서",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403030",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403027",
+   "title": "성남수정경찰서 공무직(환경미화) 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 경기도남부경찰청 성남수정경찰서",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403027",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403023",
+   "title": "경상남도경찰청 무기계약근로자[환경미화원] 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "경찰청 경상남도경찰청",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403023",
+   "src": "나라일터"
   },
   {
    "id": "ng:402797",
