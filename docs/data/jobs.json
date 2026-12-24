@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-24T14:01:58+09:00",
-  "hash": "4c268c894c26f9ef50e4c9b976316508ca302128",
+  "saved_at": "2026-12-24T16:01:55+09:00",
+  "hash": "6f7ca2d5cf5aaf9a6af8ba4797bd24b709319134",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,80 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:403020",
+   "key": "nara|2026년도제6회홍성군지방시간선택제임기제공무원임용시험시행계획공고|충청남도홍성군|2027-01-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년도 제6회 홍성군 지방시간선택제임기제공무원 임용시험 시행계획 공고",
+   "org": "충청남도 홍성군",
+   "org_type": "지자체",
+   "posted": "2026-12-24",
+   "start": "2027-01-04",
+   "deadline": "2027-01-06",
+   "deadline_time": null,
+   "grade": "지방한시임기제9호 7명",
+   "grades": [
+    "한시임기제 9호"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청남도 홍성군",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "임상·정신건강"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "임상심리업무",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「261223_2026년도 제6회 홍성군 지방시간선택제임기제공무원 임용시험 시행계획 공고.hwpx」",
+     "text": "…력이 있는 사람 <근무경력 인정 분야> • 국가, 지자체, 의료기관, 치매안심센터, 노인복지관, 요양시설 등에서 간호 및 임상심리 업무 또는 노인 관련 분야 실무경력…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「261223_2026년도 제6회 홍성군 지방시간선택제임기제공무원 임용시험 시행계획 공고.hwpx」",
+     "text": "…관련분야 실무경력 | ○ 국가, 지자체, 의료기관, 치매안심센터, 노인복지관, 요양시설 등에서 간호 및 임상심리 업무 또는 노인 관련 분야 실무경력…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403020",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403020"
+    }
+   ],
+   "files": [
+    {
+     "name": "261223_2026년도 제6회 홍성군 지방시간선택제임기제공무원 임용시험 시행계획 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=261223_2026%EB%85%84%EB%8F%84+%EC%A0%9C6%ED%9A%8C+%ED%99%8D%EC%84%B1%EA%B5%B0+%EC%A7%80%EB%B0%A9%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.hwpx&uuid=7972651150614766&saveGbn=employ%2F%ED%99%8D%EC%84%B1%EA%B5%B0"
+    },
+    {
+     "name": "261223_2026년도 제6회 홍성군 지방시간선택제임기제공무원 임용시험 시행계획 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=261223_2026%EB%85%84%EB%8F%84+%EC%A0%9C6%ED%9A%8C+%ED%99%8D%EC%84%B1%EA%B5%B0+%EC%A7%80%EB%B0%A9%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf&uuid=8862651150505656&saveGbn=employ%2F%ED%99%8D%EC%84%B1%EA%B5%B0"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-24T16:01:48+09:00",
+   "updated": "2026-12-24T16:01:48+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402974",
    "key": "nara|2027년도제1회영주시시간선택제임기제공무원채용공고|경상북도영주시|2027-01-06",
@@ -8881,6 +8955,30 @@
    "posted": "2026-12-24",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402975",
    "src": "나라일터"
+  },
+  {
+   "id": "ng:403018",
+   "title": "경기남부보훈지청 직업상담사(공무직) 채용 추가합격자 공고",
+   "org": "국가보훈부 서울지방보훈청 경기남부보훈지청",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403018",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403001",
+   "title": "(최종합격자 발표) 대전유성경찰서 무기계약직(청사방호) 채용 최종 합격자 공고",
+   "org": "경찰청 대전광역시경찰청 대전유성경찰서",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403001",
+   "src": "나라일터"
+  },
+  {
+   "id": "se:472877",
+   "title": "서울특별시은평병원 임기제공무원 공개임용 최종합격자 공고(병동보호사)",
+   "org": "서울특별시 원무과",
+   "posted": "2026-12-24",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472877",
+   "src": "서울시"
   },
   {
    "id": "ng:402797",
