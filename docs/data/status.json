@@ -1,33 +1,43 @@
 {
- "generated_at": "2026-12-24T10:05:51+09:00",
+ "generated_at": "2026-12-24T11:56:30+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 252
+   "rows": 294
   },
   "서울시": {
    "ok": true,
-   "rows": 27
+   "rows": 30
   },
   "경기도": {
-   "ok": true,
-   "boards": 6
+   "ok": false,
+   "message": "HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /ajax/board/getList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7ff99d77a2"
   }
  },
- "messages": [],
+ "messages": [
+  {
+   "level": "warn",
+   "text": "이번 확인에서 경기도청 누리집에 접속하지 못했습니다. 경기도 공고 가운데 나라일터에 함께 올라온 것은 그대로 모읍니다. GitHub 서버(해외)에서 한국 관공서 누리집에 접속할 때 가끔 생기는 일이라, 몇 분 뒤 다른 GitHub 서버에서 자동으로 한 번 더 확인합니다. (경기도청: 응답 없음)"
+  }
+ ],
  "queue_left": 0,
- "checked": 14,
- "downloaded": 8,
- "new_items": 1,
- "new_rows": 30,
- "requests": 81,
- "duration_sec": 303,
+ "checked": 25,
+ "downloaded": 15,
+ "new_items": 0,
+ "new_rows": 46,
+ "requests": 73,
+ "duration_sec": 131,
  "first_run": false,
  "rescan": false,
  "items": 119,
  "retry_run": false,
- "retry_scheduled": false,
- "net_fail": {}
+ "retry_scheduled": true,
+ "net_fail": {
+  "경기도": {
+   "n": 1,
+   "since": "2026-12-24T11:55:39+09:00"
+  }
+ }
 }
