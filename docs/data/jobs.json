@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-24T08:01:25+09:00",
-  "hash": "d62bebcbaab2c64db1eb999f76586a9a25667607",
+  "saved_at": "2026-12-24T10:05:51+09:00",
+  "hash": "19726332e373524cfb19c33b658990df81ad152f",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,76 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402900",
+   "key": "nara|일반임기제공무원조사업무담당연봉등급7호경력경쟁채용시험시행계획공고|대법원법원행정처|2027-01-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "일반임기제공무원(조사업무 담당, 연봉등급 7호) 경력경쟁채용시험 시행계획 공고",
+   "org": "대법원 법원행정처",
+   "org_type": "국가",
+   "posted": "2026-12-24",
+   "start": "2027-01-04",
+   "deadline": "2027-01-06",
+   "deadline_time": null,
+   "grade": "일반임기제공무원(조사업무 담당, 연봉등급 7호) 7명",
+   "grades": [
+    "등급",
+    "7호"
+   ],
+   "region": [
+    "전국"
+   ],
+   "region_text": "전국",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「1. 일반임기제공무원(조사업무 담당 연봉등급7호) 경력경쟁채용시험 시행계획 공고(배포용).hwp」",
+     "text": "…령 : 18세 이상 (2009. 12. 31. 이전 출생자) <나. 응시자격요건(다음 각 호의 어느 하나에 해당하는 사람)> 심리학, 사회학, 교육학, 사회복지학 관련 학문의 >",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402900",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402900"
+    }
+   ],
+   "files": [
+    {
+     "name": "1. 일반임기제공무원(조사업무 담당 연봉등급7호) 경력경쟁채용시험 시행계획 공고(배포용).hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=1.+%EC%9D%BC%EB%B0%98%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EC%A1%B0%EC%82%AC%EC%97%85%EB%AC%B4+%EB%8B%B4%EB%8B%B9+%EC%97%B0%EB%B4%89%EB%93%B1%EA%B8%897%ED%98%B8%29+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%28%EB%B0%B0%ED%8F%AC%EC%9A%A9%29.hwp&uuid=3415933080549061&saveGbn=employ%2F%EB%B2%95%EC%9B%90%ED%96%89%EC%A0%95%EC%B2%98"
+    },
+    {
+     "name": "2. 이력서 자기소개서 직무수행계획서.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2.+%EC%9D%B4%EB%A0%A5%EC%84%9C+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C+%EC%A7%81%EB%AC%B4%EC%88%98%ED%96%89%EA%B3%84%ED%9A%8D%EC%84%9C.hwp&uuid=4245933080630706&saveGbn=employ%2F%EB%B2%95%EC%9B%90%ED%96%89%EC%A0%95%EC%B2%98"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [
+    "1. 일반임기제공무원(조사업무 담당 연봉등급7호) 경력경쟁채용시험 시행계: 배포용 한글 파일(미리보기 글자만 읽음)"
+   ],
+   "first_seen": "2026-12-24T10:05:30+09:00",
+   "updated": "2026-12-24T10:05:30+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402882",
    "key": "nara|중대범죄수사청2026년제1차공무직근로자관리사사무원분석관모니터링요원채용시험시행계획공고|중대범죄수사청|2026-12-30",
@@ -8686,6 +8756,30 @@
    "src": "나라일터"
   },
   {
+   "id": "ng:402924",
+   "title": "2026년 이북5도 한시임기제 공무원(운전원) 채용시험 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "행정안전부 이북5도",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402924",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402913",
+   "title": "대전둔산경찰서 공무직근로자(환경미화) 서류전형 합격자 및 면접일정 공고",
+   "org": "경찰청 대전광역시경찰청 대전둔산경찰서",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402913",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402899",
+   "title": "고용센터 기간제 직업상담원 채용 최종 합격자 공고",
+   "org": "고용노동부 광주지방고용노동청 익산지청",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402899",
+   "src": "나라일터"
+  },
+  {
    "id": "ng:402797",
    "title": "제군지원실무관 공무직 근로자(직업상담직)최종합격자 및 예비합격자 공고",
    "org": "국가보훈부 서울지방보훈청 경기남부보훈지청 제대군인지원센터",
@@ -8799,7 +8893,7 @@
   },
   {
    "id": "ng:402878",
-   "title": "반포고등학교 2026학년도 교유공무직원 대체직원(구학부모회사무) 채용 취소 공고",
+   "title": "반포고등학교 2026학년도 교육공무직원 대체직원(구학부모회사무) 채용 취소 공고",
    "org": "서울특별시교육청 반포고등학교",
    "posted": "2026-12-23",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402878",
