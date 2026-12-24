@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-24T11:56:30+09:00",
-  "hash": "5bf8d6832bb322a5bf3c7a0079ea0caa4a6711cd",
+  "saved_at": "2026-12-24T14:01:58+09:00",
+  "hash": "4c268c894c26f9ef50e4c9b976316508ca302128",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,77 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:402974",
+   "key": "nara|2027년도제1회영주시시간선택제임기제공무원채용공고|경상북도영주시|2027-01-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년도 제1회 영주시 시간선택제 임기제공무원 채용 공고",
+   "org": "경상북도 영주시",
+   "org_type": "지자체",
+   "posted": "2026-12-24",
+   "start": "2027-01-04",
+   "deadline": "2027-01-06",
+   "deadline_time": null,
+   "grade": "시간선택제임기제가급 3명 시간선택제임기제라급 1명 시간선택제임기제마급 2명",
+   "grades": [
+    "시간선택제임기제 가급",
+    "시간선택제임기제 라급",
+    "시간선택제임기제 마급"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "경상북도 영주시",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "전문상담사",
+    "청소년상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2027년도 제1회 영주시 시간선택제임기제공무원 공고문.pdf」",
+     "text": "…] 1. 청소년수련시설에서 청소년지도업무에 종사한 경력 보유자 2. 청소년교육 관련 전공자(학사 이상) 3. 교원자격ㆍ전문 상담사ㆍ청소년 상담사ㆍ평생교육사 등 청소년교육 관련 자격 보유자…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402974",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402974"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027년도 제1회 영주시 시간선택제임기제공무원 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84%EB%8F%84+%EC%A0%9C1%ED%9A%8C+%EC%98%81%EC%A3%BC%EC%8B%9C+%EC%8B%9C%EA%B0%84%EC%84%A0%ED%83%9D%EC%A0%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=8394814130937524&saveGbn=employ%2F%EC%98%81%EC%A3%BC%EC%8B%9C"
+    },
+    {
+     "name": "제출서류.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98.hwpx&uuid=9424814130292066&saveGbn=employ%2F%EC%98%81%EC%A3%BC%EC%8B%9C"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-24T14:01:40+09:00",
+   "updated": "2026-12-24T14:01:40+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:402900",
    "key": "nara|일반임기제공무원조사업무담당연봉등급7호경력경쟁채용시험시행계획공고|대법원법원행정처|2027-01-06",
@@ -8801,6 +8872,14 @@
    "org": "법무부 서울소년분류심사원 안산지원",
    "posted": "2026-12-24",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402926",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:402975",
+   "title": "2026년 제2회 일반임기제공무원(시간선택제일반임기제, 의사) 경력경쟁채용시험 최종합격자 발표 및 채용후보자 등록 공고",
+   "org": "법무부 대구지방교정청 김천소년교도소",
+   "posted": "2026-12-24",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402975",
    "src": "나라일터"
   },
   {
