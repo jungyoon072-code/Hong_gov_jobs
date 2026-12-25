@@ -1,24 +1,25 @@
 {
- "generated_at": "2026-12-25T22:02:05+09:00",
+ "generated_at": "2026-12-25T22:06:50+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
-   "ok": false,
-   "message": "접속 실패"
+   "ok": true,
+   "via": "gojobs",
+   "rows": 270
   },
   "서울시": {
-   "ok": true,
-   "rows": 23
+   "ok": false,
+   "message": "HTTPSConnectionPool(host='www.seoul.go.kr', port=443): Max retries exceeded with url: /news/news_employ.do?bbsNo=166&curPage=1&cntPerPage=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.s"
   },
   "경기도": {
-   "ok": false,
-   "message": "HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /ajax/board/getList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7f760fba73"
+   "ok": true,
+   "boards": 6
   }
  },
  "messages": [
   {
    "level": "warn",
-   "text": "이번 확인에서 나라일터·정책브리핑, 경기도청 누리집에 접속하지 못했습니다. 나라일터 공고는 이번에 새로 모으지 못했지만, 이미 모아 둔 공고는 그대로 보입니다. GitHub 서버(해외)에서 한국 관공서 누리집에 접속할 때 가끔 생기는 일이라, 몇 분 뒤 다른 GitHub 서버에서 자동으로 한 번 더 확인합니다. (나라일터: 응답 없음, 정책브리핑: 응답 없음, 경기도청: 응답 없음)"
+   "text": "이번 확인에서 서울시 누리집에 접속하지 못했습니다. 서울시 공고 가운데 나라일터에 함께 올라온 것은 그대로 모읍니다. 다음 정기 확인 때 다시 시도합니다. (서울시: 응답 없음)"
   }
  ],
  "queue_left": 0,
@@ -26,21 +27,17 @@
  "downloaded": 0,
  "new_items": 0,
  "new_rows": 0,
- "requests": 1,
- "duration_sec": 72,
+ "requests": 35,
+ "duration_sec": 74,
  "first_run": false,
  "rescan": false,
  "items": 112,
- "retry_run": false,
- "retry_scheduled": true,
+ "retry_run": true,
+ "retry_scheduled": false,
  "net_fail": {
-  "나라일터": {
+  "서울시": {
    "n": 1,
-   "since": "2026-12-25T22:01:28+09:00"
-  },
-  "경기도": {
-   "n": 1,
-   "since": "2026-12-25T22:02:05+09:00"
+   "since": "2026-12-25T22:06:47+09:00"
   }
  }
 }
