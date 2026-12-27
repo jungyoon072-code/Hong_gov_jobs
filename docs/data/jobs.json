@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-26T00:02:23+09:00",
-  "hash": "ab0a5565754f5828e9b968d8b9c5b89f0adcf6c6",
+  "saved_at": "2026-12-28T00:02:14+09:00",
+  "hash": "8f1d50e1c29264c8e70de4f0568fdf844da2d303",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -4461,88 +4461,6 @@
    "closed": true
   },
   {
-   "id": "ng:401532",
-   "key": "nara|부산교육대학교계약직연구원전임상담공개경쟁채용공고|부산교육대학교|2026-12-13",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고",
-   "org": "부산교육대학교",
-   "org_type": "국가",
-   "posted": "2026-12-08",
-   "start": "2026-12-08",
-   "deadline": "2026-12-13",
-   "deadline_time": null,
-   "grade": "계약직연구원 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "부산광역시 연제구",
-   "types": [
-    "일반직"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년",
-    "연구"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리상담",
-    "심리학",
-    "전문상담사",
-    "상담심리사",
-    "상담심리학",
-    "청소년상담사"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp」",
-     "text": "…- 상담관련 전공: 교육학, 상담학, 심리학 등 ※ 응시자격요건에 기재된 사항 모두 충족하는 자만 응시 가능 □ 우대사항 공통사항 ∙장애인 및 국가유공자, 취업지원대상…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp」",
-     "text": "…- 상담관련 자격: 전문상담사 2급 이상(한국상담학회), 상담심리사 2급 이상(한국상담심리학회), 청소년 상담사 2급 이상(성평등가족부)…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp」",
-     "text": "…∙ 학생상담센터 업무(구성원 심리상담 및 심리상담 사업 운영)…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401532",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401532"
-    }
-   ],
-   "files": [
-    {
-     "name": "부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.hwp",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90+%EA%B3%84%EC%95%BD%EC%A7%81+%EC%97%B0%EA%B5%AC%EC%9B%90%28%EC%A0%84%EC%9E%84%EC%83%81%EB%8B%B4%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwp&uuid=6534007100305861&saveGbn=employ%2F%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90"
-    },
-    {
-     "name": "부산교육대학교 계약직 연구원(전임상담) 공개경쟁채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90+%EA%B3%84%EC%95%BD%EC%A7%81+%EC%97%B0%EA%B5%AC%EC%9B%90%28%EC%A0%84%EC%9E%84%EC%83%81%EB%8B%B4%29+%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=7764007100313586&saveGbn=employ%2F%EB%B6%80%EC%82%B0%EA%B5%90%EC%9C%A1%EB%8C%80%ED%95%99%EA%B5%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-11T10:17:41+09:00",
-   "updated": "2026-12-11T10:17:41+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:401604",
    "key": "nara|2026년제6회장성군지방임기제공무원임용시험계획공고|전남광주통합특별시장성군|2026-12-17",
    "src": [
@@ -6108,79 +6026,6 @@
    "watch": null,
    "notes": [],
    "first_seen": "2026-12-07T10:01:01+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401338",
-   "key": "nara|충북금연지원센터직원채용공고금연사업관리및금연상담상담사계약직|충북대학교보건의료과학연구원보건과학융합연구소충북금연지원센터|2026-12-13",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "충북금연지원센터 직원 채용 공고(금연사업관리 및 금연상담,상담사,계약직)",
-   "org": "충북대학교 보건의료과학연구원 보건과학융합연구소 충북금연지원센터",
-   "org_type": "국가",
-   "posted": "2026-12-04",
-   "start": "2026-12-04",
-   "deadline": "2026-12-13",
-   "deadline_time": null,
-   "grade": "팀원 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "충청북도 청주시 서원구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 1,
-   "reason": "공고 본문에 심리 직무",
-   "terms": [
-    "심리관련",
-    "심리학"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…○ 자격요건 : 보건•의료•복지•심리 관련 분야 학사 이상 소지자…"
-    },
-    {
-     "where": "공고문 「2026년 충북금연지원센터 직원 채용 공고문_1203.hwp」",
-     "text": "…가. 응시자격: 보건‧의료‧복지‧심리 관련 분야(간호학, 보건교육학, 보건학, 심리학, 상담학, 사회복지학)학사이상 소지자 또는 전문학사 소지 후 2년 이상 경력…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「2026년 충북금연지원센터 직원 채용 공고문_1203.hwp」",
-     "text": "…3) (우대사항) 보건관련 교육(강의) 유경험자 및 보건‧의료‧복지‧심리 관련 분야 자격 및 면허 취득자 다. 공통사항 - 남자는 군필 또는 면제자에 한함 - 국외여행에 결격사유가 없는 자…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401338",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401338"
-    }
-   ],
-   "files": [
-    {
-     "name": "2026년 충북금연지원센터 직원 채용 공고문_1203.hwp",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%B6%A9%EB%B6%81%EA%B8%88%EC%97%B0%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0+%EC%A7%81%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8_1203.hwp&uuid=0730317160219570&saveGbn=employ%2Ftcc9030"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T18:01:35+09:00",
    "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
