@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-28T20:01:12+09:00",
-  "hash": "2d9a22bfcd60dec3c834556b8023d38e9c1bba3f",
+  "saved_at": "2026-12-29T00:01:28+09:00",
+  "hash": "ea617bf9b698a4139a8495ebcb209393912dc04f",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,88 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:403180",
+   "key": "nara|2027학년도교육공무직원전문상담사채용공고|서울특별시교육청장충고등학교|2027-01-04",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027학년도 교육공무직원(전문상담사) 채용 공고",
+   "org": "서울특별시교육청 장충고등학교",
+   "org_type": "교육",
+   "posted": "2026-12-29",
+   "start": "2027-01-04",
+   "deadline": "2027-01-04",
+   "deadline_time": null,
+   "grade": "교육공무직원(전문상담사) 1명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 중구",
+   "types": [
+    "공무직·기간제",
+    "교육청"
+   ],
+   "fields": [
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "전문상담사",
+    "전문상담교사",
+    "심리학",
+    "청소년상담사",
+    "임상심리사",
+    "상담심리사",
+    "상담심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 모집분야 : 교육공무직원(전문상담사) ○ 선발직급 : 전문상담사 ○ 고용형태 : 기간제 ○ 자격요건 : 공고서 참조 ○ 접수기간 : 2026. 12. 29. ~…"
+    },
+    {
+     "where": "공고문 「2027학년도 교육공무직원(전문상담사) 채용공고(장충고).hwpx」",
+     "text": "…1. 전문상담교사 자격증 소지자 2. 상담학, 심리학 관련 석사학위 이상 소지자(학과명에 ‘상담’또는 ‘심리’를 포함하는 학과) 3. 청소년상담사(여성가족부) 1,2급 소지자 4…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2027학년도 교육공무직원(전문상담사) 채용공고(장충고).hwpx」",
+     "text": "…업인력관리공단) 1,2급 소지자, 7. 전문상담사((사)한국상담학회 전문상담사) 1,2급 소지자 8. 상담심리사((사)한국상담심리학회) 1,2급 소지자 나. 결격사유 1) 지방공무원법 제31조의 결격사유에 해당되는 사람 2) 아동·청소년성보호에 관한 법률…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2027학년도 교육공무직원(전문상담사) 채용공고(장충고).hwpx」",
+     "text": "…교육공무직원 채용공고 장충고등학교에서 근무할 교육공무직원을 아래와 같이 채용공고 합니다. 채용인원 및 방법 가. 채용직종: 전문상담사 나. 채용인원: 1명 다. 채용방법: 1차 – 서류심사, 2차 – 면접(면접은 1차 합격자에 한하여 개별통보) 2. 접수기간…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403180",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403180"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027학년도 교육공무직원(전문상담사) 채용공고(장충고).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%A0%84%EB%AC%B8%EC%83%81%EB%8B%B4%EC%82%AC%29+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0%28%EC%9E%A5%EC%B6%A9%EA%B3%A0%29.hwpx&uuid=6484030150011723&saveGbn=employ%2Fangdrehu"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-29T00:01:25+09:00",
+   "updated": "2026-12-29T00:01:25+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403237",
    "key": "nara|제주특별자치도서귀포시임기제지방공무원채용계획공고|제주특별자치도서귀포시|2027-01-08",
@@ -1452,7 +1534,7 @@
    "updated": "2026-12-21T18:01:30+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402647",
@@ -1869,7 +1951,7 @@
    "updated": "2026-12-21T14:02:32+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402554",
@@ -2095,7 +2177,7 @@
    "updated": "2026-12-21T10:01:04+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402401",
@@ -2241,7 +2323,7 @@
    "updated": "2026-12-18T18:07:02+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402510",
@@ -2390,7 +2472,7 @@
    "updated": "2026-12-18T14:01:12+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402442",
@@ -2455,7 +2537,7 @@
    "updated": "2026-12-18T10:43:27+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402365",
@@ -2525,7 +2607,7 @@
    "updated": "2026-12-17T16:01:47+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402336",
@@ -2609,7 +2691,7 @@
    "updated": "2026-12-17T11:45:49+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:472365",
@@ -2820,7 +2902,7 @@
    "updated": "2026-12-16T18:07:10+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402295",
@@ -2907,7 +2989,7 @@
    "updated": "2026-12-16T18:06:59+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "se:472333",
@@ -3204,7 +3286,7 @@
    "updated": "2026-12-16T12:01:52+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402247",
@@ -3639,7 +3721,7 @@
    "updated": "2026-12-15T16:01:17+09:00",
    "alias": [],
    "changes": [],
-   "closed": false
+   "closed": true
   },
   {
    "id": "ng:402167",
@@ -4675,68 +4757,6 @@
    "closed": true
   },
   {
-   "id": "ng:401667",
-   "key": "nara|2027년검단구보건소기간제근로자금연상담사및금연지도원채용공|인천광역시검단구보건소|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2027년 검단구보건소 기간제근로자(금연상담사 및 금연지도원) 채용 공",
-   "org": "인천광역시 검단구 보건소",
-   "org_type": "지자체",
-   "posted": "2026-12-09",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "금연상담사 2명 금연지도원 2명",
-   "grades": [],
-   "region": [
-    "인천"
-   ],
-   "region_text": "인천광역시 검단구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「2027년 지역사회중심금연지원서비스사업 기간제근로자 채용 공고.hwpx」",
-     "text": "…이상 졸업한 자로 다음 각 호의 어느 하나에 해당하는 자 ① 간호학, 보건교육학, 보건학 등 보건의료 관련 학과전공자 또는 심리학, 상담학, 사회복지학 관련 학과 전공자 ※ 사회복지학 전공자의 경우 상담 관련 자격증 소유자 또는 상담 관련 경력 3년 이상…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401667",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401667"
-    }
-   ],
-   "files": [
-    {
-     "name": "2027년 지역사회중심금연지원서비스사업 기간제근로자 채용 공고.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84+%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EC%A4%91%EC%8B%AC%EA%B8%88%EC%97%B0%EC%A7%80%EC%9B%90%EC%84%9C%EB%B9%84%EC%8A%A4%EC%82%AC%EC%97%85+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=2480547140565646&saveGbn=employ%2Fthddl425"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-09T16:01:44+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:401634",
    "key": "nara|2026년제4회성주군시간선택제임기제공무원임용시험계획공고|경상북도성주군|2026-12-24",
    "src": [
@@ -5170,156 +5190,6 @@
    "closed": true
   },
   {
-   "id": "ng:401836",
-   "key": "nara|27년고용센터기간제직업상담원일반장애인채용공고성남지청|고용노동부경기지방고용노동청성남지청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "\\27년 고용센터 기간제 직업상담원(일반,장애인) 채용 공고(성남지청)",
-   "org": "고용노동부 경기지방고용노동청 성남지청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-14",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제근로자 7명",
-   "grades": [],
-   "region": [
-    "경기"
-   ],
-   "region_text": "경기도 성남시, 경기도 하남시, 경기도 이천시, 경기도 광주시",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf」",
-     "text": "…련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf」",
-     "text": "…· 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf」",
-     "text": "…고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용 을 기재해주십시오. 과 목 명 주 요 내 용 교육시간 (예)직업심리학 직업상담 이론 및, 수행에 필요한 기초 지식 습득 16시간…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401836",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401836"
-    }
-   ],
-   "files": [
-    {
-     "name": "(성남지청공고 2026-174호)27년 고용센터 기간제 직업상담원(일반, 장애인) 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD%EA%B3%B5%EA%B3%A0+2026-174%ED%98%B8%2927%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%84%BC%ED%84%B0+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90%28%EC%9D%BC%EB%B0%98%2C+%EC%9E%A5%EC%95%A0%EC%9D%B8%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=1115632150693597&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD"
-    },
-    {
-     "name": "(붙임) 입사지원서, 경력기술서, 자기소개서, 동의서 등.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C%2C+%EA%B2%BD%EB%A0%A5%EA%B8%B0%EC%88%A0%EC%84%9C%2C+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C%2C+%EB%8F%99%EC%9D%98%EC%84%9C+%EB%93%B1.hwpx&uuid=2465632150238644&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%84%B1%EB%82%A8%EC%A7%80%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-10T18:02:24+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401610",
-   "key": "nara|고용노동부여수지청기간제직업상담원채용공고|고용노동부광주지방고용노동청여수지청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "고용노동부 여수지청 기간제 직업상담원 채용 공고",
-   "org": "고용노동부 광주지방고용노동청 여수지청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제 근로자(직업상담원) 3명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "전남광주통합특별시 여수시, 전남광주통합특별시 순천시, 전남광주통합특별시 광양시",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「고용노동부 여수지청 기간제 직업상담원 채용 공고(제2026-90호).hwpx」",
-     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「고용노동부 여수지청 기간제 직업상담원 채용 공고(제2026-90호).hwpx」",
-     "text": "…· 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「고용노동부 여수지청 기간제 직업상담원 채용 공고(제2026-90호).hwpx」",
-     "text": "…등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재해주십시오. 과 목 명 | 주 요 내 용 | 교육시간 예)직업심리학 | 직업상담 이론 및, 수행에 필요한 기초 지식 습득 | 16시간…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401610",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401610"
-    }
-   ],
-   "files": [
-    {
-     "name": "고용노동부 여수지청 기간제 직업상담원 채용 공고(제2026-90호).hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%97%AC%EC%88%98%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%28%EC%A0%9C2026-90%ED%98%B8%29.hwpx&uuid=5162059190173448&saveGbn=employ%2F%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%97%AC%EC%88%98%EC%A7%80%EC%B2%AD"
-    },
-    {
-     "name": "고용노동부 여수지청 기간제 직업상담원 채용 공고(제2026-90호).pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%97%AC%EC%88%98%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%28%EC%A0%9C2026-90%ED%98%B8%29.pdf&uuid=6022059190211112&saveGbn=employ%2F%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%97%AC%EC%88%98%EC%A7%80%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-08T20:01:34+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:401470",
    "key": "nara|2026년제8회의정부시지방임기제공무원임용시험시행계획공고법률자문노무사아동복지교사체육정책자문관|경기도의정부시|2026-12-16",
    "src": [
@@ -5451,77 +5321,6 @@
    "notes": [],
    "first_seen": "2026-12-07T18:01:47+09:00",
    "updated": "2026-12-11T10:18:04+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401478",
-   "key": "nara|고용노동부진주지청기간제직업상담원채용공고|고용노동부부산지방고용노동청진주지청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "고용노동부 진주지청 기간제 직업상담원 채용 공고",
-   "org": "고용노동부 부산지방고용노동청 진주지청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제직업상담원 3명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "경상남도 진주시, 경상남도 사천시, 경상남도 거창군",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx」",
-     "text": "…고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재해주십시오. 과 목 명 | 주 요 내 용 | 교육시간 직업심리학 | 직업상담 이론 및, 수행에 필요한 기초 지식 습득 | 16시간…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx」",
-     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx」",
-     "text": "…리) · 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401478",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401478"
-    }
-   ],
-   "files": [
-    {
-     "name": "(공고게시) 27년 고용센터 기간제 직업상담원 채용 계획.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EA%B3%B5%EA%B3%A0%EA%B2%8C%EC%8B%9C%29+27%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%84%BC%ED%84%B0+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%84%ED%9A%8D.hwpx&uuid=1741754160464318&saveGbn=employ%2F%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%A7%84%EC%A3%BC%EC%A7%80%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-07T18:01:38+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": true
@@ -5930,223 +5729,6 @@
    "closed": true
   },
   {
-   "id": "ng:401419",
-   "key": "nara|광주지방고용노동청고용센터기간제직업상담원채용공고|고용노동부광주지방고용노동청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "광주지방고용노동청 고용센터 기간제 직업상담원 채용 공고",
-   "org": "고용노동부 광주지방고용노동청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "[일반_광주센터]기간제 직업상담원 4명 [장애인_광주센터] 기간제 직업상담원 1명 [일반_광산센터]기간제 직업상담원 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "전남광주통합특별시 북구, 전남광주통합특별시 광산구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「(제2026-212호)광주청 고용센터 기간제 직업상담원 채용 공고.pdf」",
-     "text": "…어지는 고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재 해주십시오. 과 목 명 주 요 내 용 교육시간 직업심리학 직업상담 이론 및, 수행에 필요한 기초 지식 습득 16시간…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(제2026-212호)광주청 고용센터 기간제 직업상담원 채용 공고.pdf」",
-     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(제2026-212호)광주청 고용센터 기간제 직업상담원 채용 공고.pdf」",
-     "text": "…· 의사결정론 · 직업정보관계법 · 직업심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401419",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401419"
-    }
-   ],
-   "files": [
-    {
-     "name": "(제2026-212호)광주청 고용센터 기간제 직업상담원 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%A0%9C2026-212%ED%98%B8%29%EA%B4%91%EC%A3%BC%EC%B2%AD+%EA%B3%A0%EC%9A%A9%EC%84%BC%ED%84%B0+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=3195543100707890&saveGbn=employ%2Fkim6769509"
-    },
-    {
-     "name": "(서식)개인정보 수집·이용 및 제3자 제공 동의서.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%84%9C%EC%8B%9D%29%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EC%88%98%EC%A7%91%C2%B7%EC%9D%B4%EC%9A%A9+%EB%B0%8F+%EC%A0%9C3%EC%9E%90+%EC%A0%9C%EA%B3%B5+%EB%8F%99%EC%9D%98%EC%84%9C.hwpx&uuid=4345543100400034&saveGbn=employ%2Fkim6769509"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-07T12:01:32+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401420",
-   "key": "nara|광주지방고용노동청기간제근로자직업상담원휴직대체채용공고|고용노동부광주지방고용노동청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "광주지방고용노동청 기간제근로자(직업상담원 휴직대체) 채용 공고",
-   "org": "고용노동부 광주지방고용노동청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제(직업상담원 휴직대체) 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "전남광주통합특별시 북구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「(제2026-213호) 광주청 기간제근로자(직업상담원 휴직대체) 채용 공고.pdf」",
-     "text": "…련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(제2026-213호) 광주청 기간제근로자(직업상담원 휴직대체) 채용 공고.pdf」",
-     "text": "…· 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(제2026-213호) 광주청 기간제근로자(직업상담원 휴직대체) 채용 공고.pdf」",
-     "text": "…어지는 고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재 해주십시오. 과 목 명 주 요 내 용 교육시간 직업심리학 직업상담 이론 및, 수행에 필요한 기초 지식 습득 16시간…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401420",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401420"
-    }
-   ],
-   "files": [
-    {
-     "name": "(제2026-213호) 광주청 기간제근로자(직업상담원 휴직대체) 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%A0%9C2026-213%ED%98%B8%29+%EA%B4%91%EC%A3%BC%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%ED%9C%B4%EC%A7%81%EB%8C%80%EC%B2%B4%29+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=4023946100270090&saveGbn=employ%2Fkim6769509"
-    },
-    {
-     "name": "(서식)개인정보 수집·이용 및 제3자 제공 동의서.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EC%84%9C%EC%8B%9D%29%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EC%88%98%EC%A7%91%C2%B7%EC%9D%B4%EC%9A%A9+%EB%B0%8F+%EC%A0%9C3%EC%9E%90+%EC%A0%9C%EA%B3%B5+%EB%8F%99%EC%9D%98%EC%84%9C.hwpx&uuid=5423946100009072&saveGbn=employ%2Fkim6769509"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-07T12:01:28+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401421",
-   "key": "nara|평택지청기간제근로자직업상담원채용공고|고용노동부경기지방고용노동청평택지청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "평택지청 기간제근로자(직업상담원) 채용공고",
-   "org": "고용노동부 경기지방고용노동청 평택지청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제근로자(직업상담원) 6명",
-   "grades": [],
-   "region": [
-    "경기"
-   ],
-   "region_text": "",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「기간제 근로자(직업상담원) 채용공고.hwpx」",
-     "text": "…련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「기간제 근로자(직업상담원) 채용공고.hwpx」",
-     "text": "…· 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401421",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401421"
-    }
-   ],
-   "files": [
-    {
-     "name": "기간제 근로자(직업상담원) 채용공고.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B8%B0%EA%B0%84%EC%A0%9C+%EA%B7%BC%EB%A1%9C%EC%9E%90%28%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90%29+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.hwpx&uuid=9700648100089426&saveGbn=employ%2F%EC%A4%91%EB%B6%80%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%ED%8F%89%ED%83%9D%EC%A7%80%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-07T12:01:24+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:401426",
    "key": "nara|2026년한국법무보호복지공단서울북부지부심리상담직육아휴직대체직채용공고|한국법무보호복지공단|2026-12-22",
    "src": [
@@ -6308,348 +5890,6 @@
    "closed": true
   },
   {
-   "id": "ng:401365",
-   "key": "nara|고용노동부창원지청기간제직업상담원채용공고|고용노동부부산지방고용노동청창원지청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "고용노동부 창원지청 기간제 직업상담원 채용 공고",
-   "org": "고용노동부 부산지방고용노동청 창원지청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제근로자 4명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "경상남도 창원시 성산구, 경상남도 창원시 마산회원구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx」",
-     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx」",
-     "text": "…· 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx」",
-     "text": "…고등교육과정을 의미합니다. 아래의 지시에 따라 해당하는 내용을 기재해주십시오. 과 목 명 | 주 요 내 용 | 교육시간 직업심리학 | 직업상담 이론 및, 수행에 필요한 기초 지식 습득 | 16시간…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401365",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401365"
-    }
-   ],
-   "files": [
-    {
-     "name": "[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-118%ED%98%B8%5D%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%B0%BD%EC%9B%90%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.hwpx&uuid=9985738080984390&saveGbn=employ%2Fpess96"
-    },
-    {
-     "name": "[공고 제2026-118호]고용노동부 창원지청 기간제 직업상담원 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EA%B3%B5%EA%B3%A0+%EC%A0%9C2026-118%ED%98%B8%5D%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%B0%BD%EC%9B%90%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=0895838080164057&saveGbn=employ%2Fpess96"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-07T10:01:03+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401366",
-   "key": "nara|고용노동부익산지청기간제직업상담원채용공고|고용노동부광주지방고용노동청익산지청|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "고용노동부 익산지청 기간제 직업상담원 채용 공고",
-   "org": "고용노동부 광주지방고용노동청 익산지청",
-   "org_type": "국가",
-   "posted": "2026-12-07",
-   "start": "2026-12-07",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "직업상담원 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "전북특별자치도 익산시",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "상담"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리학",
-    "상담심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「3. (참고)직무설명서.hwpx」",
-     "text": "…훈련에 관한 정보 · 고용정보 수집방법 및 동향에 대한 이해 · 해당직무 및 자격에 대한 이해, 채용기업 패턴 분석 ○ (직업심리검사) · 직업심리검사도구 종류와 도구별 해석에 대한 지식 · 대상별 내담자 특성 · 신뢰감(Rapport) 형성이론 · 초기…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「3. (참고)직무설명서.hwpx」",
-     "text": "…· 직무분석 · 직업정보론 · 노동시장론 · 임금 및 근로조건 · 의사결정론 · 직업정보 관계법 · 직업 심리학 · 직업상담심리학 ○ (직업훈련 상담) · 직업능력개발훈련 실시현황 · 직업능력개발훈련 과정 · 직업능력개발훈련기관 · 국가기술자격, 전문자격…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401366",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401366"
-    }
-   ],
-   "files": [
-    {
-     "name": "1. 고용노동부 익산지청 기간제 직업상담원 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=1.+%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80+%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%A7%81%EC%97%85%EC%83%81%EB%8B%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=5033444080330166&saveGbn=employ%2F%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD"
-    },
-    {
-     "name": "2. 입사지원서.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2.+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C.hwpx&uuid=6273444080539716&saveGbn=employ%2F%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD"
-    },
-    {
-     "name": "3. (참고)직무설명서.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=3.+%28%EC%B0%B8%EA%B3%A0%29%EC%A7%81%EB%AC%B4%EC%84%A4%EB%AA%85%EC%84%9C.hwpx&uuid=7283444080021957&saveGbn=employ%2F%EA%B4%91%EC%A3%BC%EC%A7%80%EB%B0%A9%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%B2%AD%EC%9D%B5%EC%82%B0%EC%A7%80%EC%B2%AD"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-07T10:01:01+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401304",
-   "key": "nara|한국교육환경보호원직원채용재공고학생정신건강증진정책지원기관사업|재단법인한국교육환경보호원|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "한국교육환경보호원 직원 채용 재공고(학생정신건강증진 정책지원기관 사업)",
-   "org": "재단법인한국교육환경보호원",
-   "org_type": "공공",
-   "posted": "2026-12-04",
-   "start": "2026-12-04",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "기간제근로자 2명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "충청북도 청주시 흥덕구",
-   "types": [
-    "공무직·기간제",
-    "공공기관"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "아동·청소년"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "정신건강",
-    "마음건강"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "한국교육환경보호원은 교육부에서 「학교보건법」제16조의 2에 따라 지정한 학생정신건강증진 정책지원기관으로서 학생의 정신건강 증진을 위한 국정과제 및 정책 수립을 지원하고 마음건강 증진을 위한 다양한 사업을 수행…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401304",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401304"
-    }
-   ],
-   "files": [
-    {
-     "name": "(2026. 12. 4.) KEEPA 직원 채용 재공고문 등.zip",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026.+12.+4.%29+KEEPA+%EC%A7%81%EC%9B%90+%EC%B1%84%EC%9A%A9+%EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8+%EB%93%B1.zip&uuid=4475449130178657&saveGbn=employ%2F%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%ED%99%98%EA%B2%BD%EB%B3%B4%ED%98%B8%EC%9B%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T14:01:21+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401274",
-   "key": "nara|대구소년원2026년제8회유급강사과학위촉공고|법무부대구소년원|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "[대구소년원]2026년 제8회 유급강사(과학) 위촉 공고",
-   "org": "법무부 대구소년원",
-   "org_type": "국가",
-   "posted": "2026-12-04",
-   "start": "2026-12-10",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "유급강사 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "대구광역시 북구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "교정·보호",
-    "아동·청소년"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "소년원"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "대구소년원 공고 제2026-37호…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401274",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401274"
-    }
-   ],
-   "files": [
-    {
-     "name": "2026년 제8회 유급강사(과학) 위촉 공고문.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9C%A0%EA%B8%89%EA%B0%95%EC%82%AC%28%EA%B3%BC%ED%95%99%29+%EC%9C%84%EC%B4%89+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=7562740100707004&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EC%86%8C%EB%85%84%EC%9B%90"
-    },
-    {
-     "name": "2026년 제8회 유급강사(과학) 위촉 공고문.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C8%ED%9A%8C+%EC%9C%A0%EA%B8%89%EA%B0%95%EC%82%AC%28%EA%B3%BC%ED%95%99%29+%EC%9C%84%EC%B4%89+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=8462740100440549&saveGbn=employ%2F%EB%8C%80%EA%B5%AC%EC%86%8C%EB%85%84%EC%9B%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": "법무부",
-   "notes": [],
-   "first_seen": "2026-12-04T12:01:21+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401239",
-   "key": "nara|청주소년원2026년제1회청주소년원전문경력관나군직업훈련교사제과제빵경력경쟁채용공고|법무부청주소년원|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "[청주소년원] 2026년 제1회 청주소년원 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용 공고",
-   "org": "법무부 청주소년원",
-   "org_type": "국가",
-   "posted": "2026-12-04",
-   "start": "2026-12-10",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "전문경력관 나군 1명",
-   "grades": [
-    "전문경력관나군"
-   ],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "충청북도 청주시 서원구",
-   "types": [
-    "일반직"
-   ],
-   "fields": [
-    "교정·보호",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 2,
-   "reason": "공고문에 심리 직무",
-   "terms": [
-    "청소년상담사"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「2026년 제1회 청주년원 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용시험 공고.hwpx」",
-     "text": "…1. 이전의 경우 1급만 적용) - [업무유관 자격증] (국내 자격증에 한함) 상위 자격증 1개에 대해 차등 배점 자 격 증 청소년상담사1급, 청소년지도사1급, 사회복지사1급 청소년상담사2급, 청소년지도사2급, 사회복지사2급 청소년상담사3급, 청소년지도사3급…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401239",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401239"
-    }
-   ],
-   "files": [
-    {
-     "name": "2026년 제1회 청주년원 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용시험 공고.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84+%EC%A0%9C1%ED%9A%8C+%EC%B2%AD%EC%A3%BC%EB%85%84%EC%9B%90+%EC%A0%84%EB%AC%B8%EA%B2%BD%EB%A0%A5%EA%B4%80+%EB%82%98%EA%B5%B0+%EC%A7%81%EC%97%85%ED%9B%88%EB%A0%A8%EA%B5%90%EC%82%AC%28%EC%A0%9C%EA%B3%BC%EC%A0%9C%EB%B9%B5%29+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EA%B3%B5%EA%B3%A0.hwpx&uuid=8603131090783178&saveGbn=employ%2F%EC%B2%AD%EC%A3%BC%EC%86%8C%EB%85%84%EC%9B%90"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": "법무부",
-   "notes": [],
-   "first_seen": "2026-12-04T09:40:45+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "ng:401221",
    "key": "nara|2026년국립부곡병원의무직공무원경력경쟁채용시험상시변경공고|보건복지부국립부곡병원|",
    "src": [
@@ -6718,89 +5958,6 @@
    "closed": false
   },
   {
-   "id": "ng:401226",
-   "key": "nara|2026년도제4회경북대학교학생처학생상담센터국립대학육성사업기간제계약직원상담전문직채용공고|경북대학교학생상담센터|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "2026년도 제4회 경북대학교 학생처 학생상담센터 국립대학육성사업 기간제 계약직원(상담전문직) 채용 공고",
-   "org": "경북대학교 학생상담센터",
-   "org_type": "국가",
-   "posted": "2026-12-04",
-   "start": "2026-12-09",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "계약직(상담전문직) 1명",
-   "grades": [],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "대구광역시 북구",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 2,
-   "reason": "공고문 자격요건에 심리학",
-   "terms": [
-    "심리상담",
-    "심리평가",
-    "임상심리관련",
-    "상담심리학",
-    "상담심리사",
-    "전문상담사",
-    "청소년상담사",
-    "정신건강임상심리사"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「(2026-4)상담전문직 채용 공고.pdf」",
-     "text": "…나. 채용분야 필수자격요건 채용분야 필수자격 요건 상담 전문직 다음 1, 2호의 자격을 모두 충족하는 사람 1. 상담 및 임상심리 관련 전공 석사학위 이상 소지자…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(2026-4)상담전문직 채용 공고.pdf」",
-     "text": "…12:00 까지 <11일간> ¦ 인사혁신처 나라일터 홈페이지 ¦ 경북대학교 홈페이지(공지사항-경북대 채용) ¦ 한국상담심리학회, 한국상담학회 홈페이지…",
-     "kind": "자격"
-    },
-    {
-     "where": "공고문 「(2026-4)상담전문직 채용 공고.pdf」",
-     "text": "…야 및 인원 채용분야 채용인원 담당 업무 근무부서 임용예정일 상담 전문직 (국립대학육성사 업 기간제 계약직) 1명 - 학생 심리상담 업무(심리검사, 개인상담, 집단상담)…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401226",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401226"
-    }
-   ],
-   "files": [
-    {
-     "name": "(2026-4)상담전문직 채용 공고.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026-4%29%EC%83%81%EB%8B%B4%EC%A0%84%EB%AC%B8%EC%A7%81+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=5222354210731983&saveGbn=employ%2F%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%9D%B8%EB%AC%B8%EB%8C%80%ED%95%99"
-    },
-    {
-     "name": "(2026-4)상담전문직 지원서식.hwp",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026-4%29%EC%83%81%EB%8B%B4%EC%A0%84%EB%AC%B8%EC%A7%81+%EC%A7%80%EC%9B%90%EC%84%9C%EC%8B%9D.hwp&uuid=6032354210097011&saveGbn=employ%2F%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%9D%B8%EB%AC%B8%EB%8C%80%ED%95%99"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T09:00:25+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
    "id": "se:471574",
    "key": "seoul|471574",
    "src": [
@@ -6865,138 +6022,6 @@
    "notes": [],
    "first_seen": "2026-12-04T10:04:11+09:00",
    "updated": "2026-12-11T10:50:59+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "se:471553",
-   "key": "seoul|471553",
-   "src": [
-    "서울시"
-   ],
-   "via": "seoul",
-   "title": "서울특별시 은평병원 마약관리센터 기간제노동자(정신건강사회복지사) 채용 공고",
-   "org": "서울특별시 마약관리센터",
-   "org_type": "지자체",
-   "posted": "2026-12-03",
-   "start": null,
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "",
-   "grades": [],
-   "region": [
-    "서울"
-   ],
-   "region_text": "",
-   "types": [
-    "공무직·기간제"
-   ],
-   "fields": [
-    "임상·정신건강"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "정신건강",
-    "중독"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "…서울특별시 은평병원 마약관리센터 기간제노동자(정신건강사회복지사) 채용 공고 서울특별시 은평병원에서 근무할 기간제노동자를 다음과 같이 공개 모집합니다. 2026년 12월 3일 서울…"
-    }
-   ],
-   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471553",
-   "links": [
-    {
-     "label": "서울시",
-     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=471553"
-    }
-   ],
-   "files": [
-    {
-     "name": "붙임1. 기간제노동자(정신건강사회복지사) 채용 공고문.hwpx",
-     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471553&fileTy=ATTACH&fileNo=1&bbsNo=166"
-    },
-    {
-     "name": "붙임2. 응시원서 및 제출서류.hwpx",
-     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=471553&fileTy=ATTACH&fileNo=2&bbsNo=166"
-    }
-   ],
-   "method": "기간제",
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T09:00:28+09:00",
-   "updated": "2026-12-11T10:46:44+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:401172",
-   "key": "nara|보건복지부정신건강정책과파견근무희망자모집공고지자체공무원대상|보건복지부|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "보건복지부 정신건강정책과 파견 근무 희망자 모집 공고(지자체공무원 대상)",
-   "org": "보건복지부",
-   "org_type": "국가",
-   "posted": "2026-12-03",
-   "start": "2026-12-03",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "6~8급 0명",
-   "grades": [
-    "8급"
-   ],
-   "region": [
-    "그 외"
-   ],
-   "region_text": "세종특별자치시",
-   "types": [
-    "공무원(구분 미상)",
-    "전입·파견"
-   ],
-   "fields": [
-    "임상·정신건강"
-   ],
-   "level": 3,
-   "reason": "가까운 분야(상담·정신건강 등)",
-   "terms": [
-    "정신건강"
-   ],
-   "evidence": [
-    {
-     "where": "본문",
-     "text": "정신건강 관리체계 강화 등을 위하여 행정입원 등 입원 관련 업무 경험이 있는 지방자치단체 공무원을 대상으로 보건복지부 파견근무 희망자…"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401172",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401172"
-    }
-   ],
-   "files": [
-    {
-     "name": "(붙임) 지자체공무원 파견자 모집 계획 공고문_보건복지부 정신건강정책과.hwpx",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B3%B5%EB%AC%B4%EC%9B%90+%ED%8C%8C%EA%B2%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8_%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EC%B1%85%EA%B3%BC.hwpx&uuid=1204513110678725&saveGbn=employ%2Ftaejin417"
-    },
-    {
-     "name": "(붙임) 지자체공무원 파견자 모집 계획 공고문_보건복지부 정신건강정책과.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%28%EB%B6%99%EC%9E%84%29+%EC%A7%80%EC%9E%90%EC%B2%B4%EA%B3%B5%EB%AC%B4%EC%9B%90+%ED%8C%8C%EA%B2%AC%EC%9E%90+%EB%AA%A8%EC%A7%91+%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0%EB%AC%B8_%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80+%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%A0%95%EC%B1%85%EA%B3%BC.pdf&uuid=2674513110410517&saveGbn=employ%2Ftaejin417"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": "보건복지부",
-   "notes": [],
-   "first_seen": "2026-12-04T08:59:31+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": true
@@ -7481,106 +6506,6 @@
    "notes": [],
    "first_seen": "2026-12-11T10:51:02+09:00",
    "updated": "2026-12-11T10:51:02+09:00",
-   "alias": [],
-   "changes": [],
-   "closed": true
-  },
-  {
-   "id": "ng:308857",
-   "key": "nara|제20265호한국생명존중희망재단제5차직원채용공개제한경쟁공고|한국생명존중희망재단|2026-12-14",
-   "src": [
-    "나라일터"
-   ],
-   "via": "gojobs",
-   "title": "[제2026-5호] 한국생명존중희망재단 제5차 직원 채용(공개, 제한경쟁) 공고",
-   "org": "한국생명존중희망재단",
-   "org_type": "공공",
-   "posted": "2026-11-17",
-   "start": "2026-11-23",
-   "deadline": "2026-12-14",
-   "deadline_time": null,
-   "grade": "자살예방 상담사 23명 자살예방 수석 상담사 2명 SNS 상담사 8명",
-   "grades": [
-    "5호"
-   ],
-   "region": [
-    "서울"
-   ],
-   "region_text": "서울특별시 중구",
-   "types": [
-    "공무직·기간제",
-    "공공기관"
-   ],
-   "fields": [
-    "임상·정신건강",
-    "상담",
-    "아동·청소년"
-   ],
-   "level": 2,
-   "reason": "공고문에 심리 직무",
-   "terms": [
-    "심리상담",
-    "심리부검",
-    "심리치료",
-    "청소년상담사",
-    "정신건강전문요원",
-    "임상심리사",
-    "심리학"
-   ],
-   "evidence": [
-    {
-     "where": "공고문 「붙임 3. 직무기술서.pdf」",
-     "text": "무기계약직_자살예방 상담사 NCS 분류체계 대분류 07. 사회복지·종교 중분류 02. 상담 소분류 03. 심리상담 세분류 01. 심리상담 기관 주요사업 ○ 자살예방 인식개선 및 홍보 ○ 자살예방교육 및 전문인력 양성 ○ 자살시도자 사…"
-    },
-    {
-     "where": "공고문 「붙임 3. 직무기술서.pdf」",
-     "text": "…○ 자살실태조사 및 심리부검 지원 ○ 자살예방정책 분석 및 연구 등 ○ 자살예방상담 기획 및 운영 등 직무 수행내용 ○ (위기상담) 고위험군 선별 및…"
-    },
-    {
-     "where": "공고문 「붙임 3. 직무기술서.pdf」",
-     "text": "…위험 내담자에 대한 실시간 위기개입 수행, 응급상황 발생 시 내담자를 안정시키며 동시에 수석상담사와 협업 수행 ○ (개인심리치료상담) 상담을 구조화하고, 관계를 형성한 뒤, 목표 및 전략 수립을 통해…"
-    },
-    {
-     "where": "공고문 「붙임 1. 한국생명존중희망재단 제5차 직원채용 공고문.pdf」",
-     "text": "…가 . 관련분야 사회복지사 청소년상담사 정신건강전문요원 임상심리사 자격 소지자( , , , )…",
-     "kind": "자격"
-    }
-   ],
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308857",
-   "links": [
-    {
-     "label": "나라일터",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=308857"
-    }
-   ],
-   "files": [
-    {
-     "name": "붙임 1. 한국생명존중희망재단 제5차 직원채용 공고문.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+1.+%ED%95%9C%EA%B5%AD%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%ED%9D%AC%EB%A7%9D%EC%9E%AC%EB%8B%A8+%EC%A0%9C5%EC%B0%A8+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=4482827180493074&saveGbn=employ%2Flch415"
-    },
-    {
-     "name": "붙임 2. 직원채용 응시원서 서식 .pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+2.+%EC%A7%81%EC%9B%90%EC%B1%84%EC%9A%A9+%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C+%EC%84%9C%EC%8B%9D+.pdf&uuid=5492827180961555&saveGbn=employ%2Flch415"
-    },
-    {
-     "name": "붙임 3. 직무기술서.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+3.+%EC%A7%81%EB%AC%B4%EA%B8%B0%EC%88%A0%EC%84%9C.pdf&uuid=6402827180813280&saveGbn=employ%2Flch415"
-    },
-    {
-     "name": "붙임 4. 개인정보 수집 및 이용 동의서.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+4.+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4+%EC%88%98%EC%A7%91+%EB%B0%8F+%EC%9D%B4%EC%9A%A9+%EB%8F%99%EC%9D%98%EC%84%9C.pdf&uuid=7312827180646774&saveGbn=employ%2Flch415"
-    },
-    {
-     "name": "붙임 5. 채용 이의신청서.pdf",
-     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EB%B6%99%EC%9E%84+5.+%EC%B1%84%EC%9A%A9+%EC%9D%B4%EC%9D%98%EC%8B%A0%EC%B2%AD%EC%84%9C.pdf&uuid=8142827180396656&saveGbn=employ%2Flch415"
-    }
-   ],
-   "method": null,
-   "board": null,
-   "watch": null,
-   "notes": [],
-   "first_seen": "2026-12-04T09:00:49+09:00",
-   "updated": "2026-12-11T10:17:22+09:00",
    "alias": [],
    "changes": [],
    "closed": true
