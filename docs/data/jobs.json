@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-28T00:06:01+09:00",
-  "hash": "fe564f9c2ac73bf93931504f98dd234d50ea062f",
+  "saved_at": "2026-12-28T10:01:55+09:00",
+  "hash": "f723b9153394f8bb6f1fc0798bf815c88c4ecefd",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7240,6 +7240,46 @@
    "org": "충청남도 홍성군 결성면",
    "posted": "2026-12-28",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402823",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403077",
+   "title": "[대구소년원]2026년도 제1회 운전직(운전서기보) 공무원 경력경쟁채용시험 최종합격자 명단 및 임용 제출서류 안내",
+   "org": "법무부 대구소년원",
+   "posted": "2026-12-28",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403077",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403075",
+   "title": "(합격자발표)26년도 제1회 대전보호관찰소 천안지소 공무직근로자(무도실무관)채용 최종합격자 명단 및 채용서류 제출 안내",
+   "org": "법무부 대전보호관찰소 천안지소",
+   "posted": "2026-12-28",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403075",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403070",
+   "title": "행정안전부 성과관리담당관실 공무직 근로자(행정실무원) 채용 서류전형 합격자 및 면접시험 일정 공고",
+   "org": "행정안전부",
+   "posted": "2026-12-28",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403070",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403059",
+   "title": "[청주소년원] 2026년 제1회 전문경력관 나군 직업훈련교사(제과제빵) 경력경쟁채용 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 청주소년원",
+   "posted": "2026-12-28",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403059",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403055",
+   "title": "서울서대문경찰서 공무직 근로자[무기직, 시설관리 분야] 최종합격자 공고",
+   "org": "경찰청 서울특별시경찰청 서울서대문경찰서",
+   "posted": "2026-12-28",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403055",
    "src": "나라일터"
   },
   {
