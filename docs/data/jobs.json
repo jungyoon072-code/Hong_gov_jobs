@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-28T11:21:34+09:00",
-  "hash": "ccc146ea3e243183de5e46dff06f5d47d08d6e84",
+  "saved_at": "2026-12-28T12:01:15+09:00",
+  "hash": "9cdb0fba7c460fc07c235809b8aff9643f1e91ec",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7422,6 +7422,14 @@
    "posted": "2026-12-28",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403093",
    "src": "나라일터"
+  },
+  {
+   "id": "se:472983",
+   "title": "2027 상반기 서울식물원 전시교육과 동행일자리 최종합격자 공고",
+   "org": "서울특별시 전시교육과",
+   "posted": "2026-12-28",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=472983",
+   "src": "서울시"
   },
   {
    "id": "ng:402798",
