@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-28T16:01:55+09:00",
-  "hash": "b86e0cb135d3d39c758e04f18186ce8001716167",
+  "saved_at": "2026-12-28T18:02:26+09:00",
+  "hash": "d7112131318060d23cae5a4b4d99ad1575e0da05",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,69 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:473006",
+   "key": "seoul|473006",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "2027년 서울광역청년센터 1차 신규직원 채용",
+   "org": "서울특별시 청년사업담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-28",
+   "start": null,
+   "deadline": "2027-01-12",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "심리상담"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…- (B.청년마음팀) 심리상담관련 사업 운영 경험이 2년 이상 있는 자…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473006",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473006"
+    }
+   ],
+   "files": [
+    {
+     "name": "3. 직원 채용 공고문(1차).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473006&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-28T18:02:14+09:00",
+   "updated": "2026-12-28T18:02:14+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403144",
    "key": "nara|2026년제34차충남사회서비스원본부기간제직원공개채용공고|충남사회서비스원|2027-01-07",
