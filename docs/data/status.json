@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T00:01:28+09:00",
+ "generated_at": "2026-12-29T02:01:13+09:00",
  "mode": "수집",
  "sources": {
   "나라일터": {
    "ok": true,
    "via": "gojobs",
-   "rows": 183
+   "rows": 182
   },
   "서울시": {
    "ok": true,
@@ -18,12 +18,12 @@
  },
  "messages": [],
  "queue_left": 0,
- "checked": 3,
- "downloaded": 2,
- "new_items": 1,
- "new_rows": 6,
- "requests": 32,
- "duration_sec": 36,
+ "checked": 0,
+ "downloaded": 0,
+ "new_items": 0,
+ "new_rows": 0,
+ "requests": 27,
+ "duration_sec": 19,
  "first_run": false,
  "rescan": false,
  "items": 89,
