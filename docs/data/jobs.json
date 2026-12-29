@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-29T10:01:57+09:00",
-  "hash": "4d849992418b5a8b428cad11989a288bbe2c66f2",
+  "saved_at": "2026-12-29T12:02:43+09:00",
+  "hash": "fb45784c5affa251804252079aec8ab6c65e27c7",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,302 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:403296",
+   "key": "nara|2026년제5회인천광역시미추홀구지방임기제공무원채용시험공고|인천광역시미추홀구|2027-01-13",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제5회 인천광역시미추홀구 지방임기제공무원 채용시험 공고",
+   "org": "인천광역시 미추홀구",
+   "org_type": "지자체",
+   "posted": "2026-12-29",
+   "start": "2027-01-11",
+   "deadline": "2027-01-13",
+   "deadline_time": null,
+   "grade": "일반임기제 행정6급 1명 시간선택제임기제 가급 1명 시간선택제임기제 다급 1명 시간선택제임기제 마급 4명",
+   "grades": [
+    "6급",
+    "시간선택제임기제 가급",
+    "시간선택제임기제 다급"
+   ],
+   "region": [
+    "인천"
+   ],
+   "region_text": "인천광역시 미추홀구",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "청소년상담사",
+    "상담심리사",
+    "상담심리학",
+    "전문상담사",
+    "임상심리사",
+    "전문상담교사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「2026년도 제5회 공고문.hwpx」",
+     "text": "…련 대학원 3학기 재학 이상도 포함) ※ 해당 자격증 청소년상담사 3급 이상 청소년지도사 2급 이상 사회복지사 1급 이상 상담심리사 2급 이상(한국상담심리학회) 전문상담사 2급 이상(한국상담학회) 임상심리사 2급 이상 전문상담교사 2급 이상 ※ 청소년 상…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2026년도 제5회 공고문.hwpx」",
+     "text": "…또는 지방자치단체의 청소년 관련 부서에서 정책 및 업무 수행 ※ 상담 및 지도 관련 분야 청소년(지도)학, 상담학, 교육학, 심리학, 사회복지(사업)학, 정신의학, 아동(복지)학, 보건학 및 상담·지도와 관련하여 지방자치단체장이 인정하는 학문분야…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403296",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403296"
+    }
+   ],
+   "files": [
+    {
+     "name": "2026년도 제5회 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2026%EB%85%84%EB%8F%84+%EC%A0%9C5%ED%9A%8C+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=0241207110610020&saveGbn=employ%2Fhyejin2368"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-29T12:02:33+09:00",
+   "updated": "2026-12-29T12:02:33+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:403300",
+   "key": "nara|2026년제12회파주우체국기간제전일제우정실무원채용시험계획공고|과학기술정보통신부우정사업본부경인지방우정청파주우체국|2027-01-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제12회 파주우체국 기간제 전일제 우정실무원 채용시험 계획 공고",
+   "org": "과학기술정보통신부 우정사업본부 경인지방우정청 파주우체국",
+   "org_type": "국가",
+   "posted": "2026-12-29",
+   "start": "2027-01-04",
+   "deadline": "2027-01-06",
+   "deadline_time": null,
+   "grade": "기간제 전일제 우정실무원 1명",
+   "grades": [],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 파주시",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문에 심리 직무",
+   "terms": [
+    "전문상담사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「공고문(2026-32) 2026년도 파주우체국 제12회 기간제 우정실무원 채용 공고문.hwpx」",
+     "text": "…정보기기운용기능사, 워드프로세서, 컴퓨터활용능력, 인터넷정보관리사(한국정보통신진흥협회 발행 한) 중 1개 이상 소지자, 소비자전문상담사 자격증 소지자 다. 우체국에서 6개월 이상 근무한 경력이 있는 자 5. | 시험 방법 □ 시험방법 시험단계 채용분야 | 제1…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403300",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403300"
+    }
+   ],
+   "files": [
+    {
+     "name": "공고문(2026-32) 2026년도 파주우체국 제12회 기간제 우정실무원 채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8%282026-32%29+2026%EB%85%84%EB%8F%84+%ED%8C%8C%EC%A3%BC%EC%9A%B0%EC%B2%B4%EA%B5%AD+%EC%A0%9C12%ED%9A%8C+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%9A%B0%EC%A0%95%EC%8B%A4%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&uuid=2225224110333087&saveGbn=employ%2F%ED%8C%8C%EC%A3%BC%EC%9A%B0%EC%B2%B4%EA%B5%AD"
+    },
+    {
+     "name": "공고문(2026-32) 2026년도 파주우체국 제12회 기간제 우정실무원 채용 공고문.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EA%B3%B5%EA%B3%A0%EB%AC%B8%282026-32%29+2026%EB%85%84%EB%8F%84+%ED%8C%8C%EC%A3%BC%EC%9A%B0%EC%B2%B4%EA%B5%AD+%EC%A0%9C12%ED%9A%8C+%EA%B8%B0%EA%B0%84%EC%A0%9C+%EC%9A%B0%EC%A0%95%EC%8B%A4%EB%AC%B4%EC%9B%90+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwpx&uuid=3245224110559144&saveGbn=employ%2F%ED%8C%8C%EC%A3%BC%EC%9A%B0%EC%B2%B4%EA%B5%AD"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-29T12:02:29+09:00",
+   "updated": "2026-12-29T12:02:29+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:403261",
+   "key": "nara|2026년제12회국립정신건강센터의료기술직및사회복지직공무원경력경쟁채용시험공고|보건복지부국립정신건강센터|2027-01-08",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고",
+   "org": "보건복지부 국립정신건강센터",
+   "org_type": "국가",
+   "posted": "2026-12-29",
+   "start": "2027-01-06",
+   "deadline": "2027-01-08",
+   "deadline_time": null,
+   "grade": "의료기술주사보 일반임기제 1명 사회복지서기보 일반임기제 1명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 광진구",
+   "types": [
+    "임기제",
+    "일반직"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "재난심리지원",
+    "임상심리사",
+    "정신건강임상심리사",
+    "임상심리분야",
+    "정신건강전문요원",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고.hwpx」",
+     "text": "…험 예정일(의료기술직: 2027.2.2./사회복지직: 2027.2.3.) 기준] 채용분야 | 직급별 요건 의료기술 | ○ 임상심리사 1급 자격증 소지자 ※ 한국산업인력공단에서 발급한 임상심리사 자격증에 한함…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고.hwpx」",
+     "text": "…의료기술 | ○ 정신건강임상심리사 자격증 소지자(등급별 차등 우대) ○ 정신건강임상심리사 자격 취득 후 정신건강증진시설＊, 정신건강복지센터, 의료기관 등에서…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고.hwpx」",
+     "text": "…의료기술 | 의료기술주사보 (일반임기제) | ○ 재난 심리지원, 재난 경험자 상담 등 ○ 재난 트라우마 치료프로그램 운영 ○ 재난 정신건강 교육 운영 ○ 재난 정신건강 관련 자료 개발 ○…"
+    },
+    {
+     "where": "공고문 「「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고.hwpx」",
+     "text": "…적용되며, 원서접수 마감일(2027.1.8.) 기준으로 요건을 충족한 경우에만 인정 ○ 우대요건[의료기술직] ⦁ 자격증 - 정신건강임상심리사 자격증 소지자(등급별 차등 우대) ⦁ 경력 - 정신건강임상심리사 자격 취득 후 정신건강증진시설＊, 정신건강복지센터, 의료기관…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403261",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403261"
+    }
+   ],
+   "files": [
+    {
+     "name": "「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E3%80%8C2026%EB%85%84+%EC%A0%9C12%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%9D%98%EB%A3%8C%EA%B8%B0%EC%88%A0%EC%A7%81+%EB%B0%8F+%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%A7%81+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98%E3%80%8D+%EA%B3%B5%EA%B3%A0.hwpx&uuid=9905605100470438&saveGbn=employ%2Fkhs036"
+    },
+    {
+     "name": "「2026년 제12회 국립정신건강센터 의료기술직 및 사회복지직 공무원 경력경쟁채용시험」 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%E3%80%8C2026%EB%85%84+%EC%A0%9C12%ED%9A%8C+%EA%B5%AD%EB%A6%BD%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%9D%98%EB%A3%8C%EA%B8%B0%EC%88%A0%EC%A7%81+%EB%B0%8F+%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%A7%81+%EA%B3%B5%EB%AC%B4%EC%9B%90+%EA%B2%BD%EB%A0%A5%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9%EC%8B%9C%ED%97%98%E3%80%8D+%EA%B3%B5%EA%B3%A0.pdf&uuid=1915705100010500&saveGbn=employ%2Fkhs036"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": "보건복지부",
+   "notes": [],
+   "first_seen": "2026-12-29T12:02:26+09:00",
+   "updated": "2026-12-29T12:02:26+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:403304",
+   "key": "nara|해운대wee센터기간제전문상담사사회복지사채용공고치료비담당사회복지사병휴직대체|부산광역시교육청부산광역시해운대교육지원청|2026-12-31",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "해운대 Wee센터 기간제 전문상담사(사회복지사) 채용공고(치료비 담당, 사회복지사, 병휴직 대체)",
+   "org": "부산광역시교육청 부산광역시해운대교육지원청",
+   "org_type": "교육",
+   "posted": "2026-12-29",
+   "start": "2026-12-29",
+   "deadline": "2026-12-31",
+   "deadline_time": null,
+   "grade": "교육공무직(사회복지사) 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "부산광역시 해운대구",
+   "types": [
+    "공무직·기간제",
+    "교육청"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "전문상담사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "○ 모집분야 : 전문상담사(사회복지사) ○ 선발직급 : 기간제 교육공무직 ○ 고용형태 : 정규직, 임기제, 휴직대체, 기간제 등 ○ 필수 자격요건 :…"
+    },
+    {
+     "where": "공고문 「제출 서류 모음집.hwpx」",
+     "text": "…보는 작성하지 않아도 됩니다. 선택정보 내용 미작성시 채용에 불이익을 받지 않습니다. 응 시 분 야 | 접수번호 교육공무직원(전문상담사(사회복지사)) 사진부착 (6개월 이내 반명함판) | 인 적 사 항 | *성명 | *생년월일 *주소 | (우: - ) *연락처…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403304",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403304"
+    }
+   ],
+   "files": [
+    {
+     "name": "제출 서류 모음집.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C%EC%B6%9C+%EC%84%9C%EB%A5%98+%EB%AA%A8%EC%9D%8C%EC%A7%91.hwpx&uuid=3801844110998092&saveGbn=employ%2Fwee7179"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-29T12:02:24+09:00",
+   "updated": "2026-12-29T12:02:24+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403180",
    "key": "nara|2027학년도교육공무직원전문상담사채용공고|서울특별시교육청장충고등학교|2027-01-04",
@@ -6592,6 +6888,46 @@
    "posted": "2026-12-29",
    "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473045",
    "src": "서울시"
+  },
+  {
+   "id": "ng:403305",
+   "title": "2026년 제3회 서울소년분류심사원 공무직근로자(감호실무관) 최종합격자 발표 및 제출서류 안내",
+   "org": "법무부 서울소년분류심사원",
+   "posted": "2026-12-29",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403305",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403298",
+   "title": "인천부평경찰서 환경미화 공무직 근로자 최종합격자 발표 공고문",
+   "org": "경찰청 인천광역시경찰청 인천부평경찰서",
+   "posted": "2026-12-29",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403298",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403297",
+   "title": "병무청 일반임기제(행정주사보) 경력경쟁채용 최종합격자 공고",
+   "org": "병무청",
+   "posted": "2026-12-29",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403297",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403272",
+   "title": "2027학년도 학교법인 동국대학교 산하 중등학교 교사 임용후보자 선정경쟁시험 제1차 시험 합격자 및 제2·3·4차 시험 시행 공고",
+   "org": "서울특별시교육청 동국대학교사범대학부속가람고등학교",
+   "posted": "2026-12-29",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403272",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403270",
+   "title": "2026년 한국법무보호복지공단 서울북부지부 심리상담직(육아휴직대체직) 경력경쟁채용 서류 합격자 발표 및 면접시험 안내 공고",
+   "org": "한국법무보호복지공단",
+   "posted": "2026-12-29",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403270",
+   "src": "나라일터"
   },
   {
    "id": "ng:402823",
