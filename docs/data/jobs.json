@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-29T12:02:43+09:00",
-  "hash": "fb45784c5affa251804252079aec8ab6c65e27c7",
+  "saved_at": "2026-12-29T13:29:52+09:00",
+  "hash": "5517217bd1b1f2b653d2d89ccf5b6a371763b5c6",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,80 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:403310",
+   "key": "nara|2026년제7회평택시지방임기제채용재공고|경기도평택시|2027-01-06",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제7회 평택시 지방임기제 채용 재공고",
+   "org": "경기도 평택시",
+   "org_type": "지자체",
+   "posted": "2026-12-29",
+   "start": "2027-01-04",
+   "deadline": "2027-01-06",
+   "deadline_time": null,
+   "grade": "시간선택제임기제라급 1명",
+   "grades": [
+    "시간선택제임기제 라급"
+   ],
+   "region": [
+    "경기"
+   ],
+   "region_text": "경기도 평택시",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리상담",
+    "임상심리사",
+    "청소년상담사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「평택시+지방임기제+채용+공고문(2026년+7회)+(재공고).pdf」",
+     "text": "…- 경찰공무원 경력자 또는 심리상담분야 자격증 소지자(임상심리사,…",
+     "kind": "자격"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403310",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403310"
+    }
+   ],
+   "files": [
+    {
+     "name": "평택시+지방임기제+채용+공고문(2026년+7회)+(재공고).pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%ED%8F%89%ED%83%9D%EC%8B%9C%2B%EC%A7%80%EB%B0%A9%EC%9E%84%EA%B8%B0%EC%A0%9C%2B%EC%B1%84%EC%9A%A9%2B%EA%B3%B5%EA%B3%A0%EB%AC%B8%282026%EB%85%84%2B7%ED%9A%8C%29%2B%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%29.pdf&uuid=0495911130074074&saveGbn=employ%2Flysion3757"
+    },
+    {
+     "name": "제출서류(서식)(2026년+7회)+(재공고+분야).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98%28%EC%84%9C%EC%8B%9D%29%282026%EB%85%84%2B7%ED%9A%8C%29%2B%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%2B%EB%B6%84%EC%95%BC%29.hwpx&uuid=1515911130653461&saveGbn=employ%2Flysion3757"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-29T13:29:42+09:00",
+   "updated": "2026-12-29T13:29:42+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403296",
    "key": "nara|2026년제5회인천광역시미추홀구지방임기제공무원채용시험공고|인천광역시미추홀구|2027-01-13",
