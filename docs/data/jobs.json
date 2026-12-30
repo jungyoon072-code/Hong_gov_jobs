@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-30T16:01:41+09:00",
-  "hash": "0a5638d2ebe6937645f83e461b8f3e47669df20e",
+  "saved_at": "2026-12-30T18:07:45+09:00",
+  "hash": "ef298b5d8bc5dd04c61a2ace3eef466e7ea6544b",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,89 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:403493",
+   "key": "nara|2026년제5회경북대학교학생상담센터기간제계약직원상담전문직채용공고|경북대학교|2027-01-11",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 제5회 경북대학교 학생상담센터 기간제 계약직원(상담전문직) 채용 공고",
+   "org": "경북대학교",
+   "org_type": "국가",
+   "posted": "2026-12-30",
+   "start": "2027-01-06",
+   "deadline": "2027-01-11",
+   "deadline_time": null,
+   "grade": "상담전문직 1명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대구광역시 북구",
+   "types": [
+    "공무직·기간제"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 2,
+   "reason": "공고문 자격요건에 심리학",
+   "terms": [
+    "심리상담",
+    "심리평가",
+    "임상심리관련",
+    "상담심리학",
+    "상담심리사",
+    "전문상담사",
+    "청소년상담사",
+    "정신건강임상심리사"
+   ],
+   "evidence": [
+    {
+     "where": "공고문 「(2026-5)상담전문직 채용 공고.pdf」",
+     "text": "…나. 채용분야 필수자격요건 채용분야 필수자격 요건 상담 전문직 다음 1, 2호의 자격을 모두 충족하는 사람 1. 상담 및 임상심리 관련 전공 석사학위 이상 소지자…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(2026-5)상담전문직 채용 공고.pdf」",
+     "text": "…12:00 까지 <13일간> ¦ 인사혁신처 나라일터 홈페이지 ¦ 경북대학교 홈페이지(공지사항-경북대 채용) ¦ 한국상담심리학회, 한국상담학회 홈페이지…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「(2026-5)상담전문직 채용 공고.pdf」",
+     "text": "…야 및 인원 채용분야 채용인원 담당 업무 근무부서 임용예정일 상담 전문직 (국립대학육성사 업 기간제 계약직) 1명 - 학생 심리상담 업무(심리검사, 개인상담, 집단상담)…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403493",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403493"
+    }
+   ],
+   "files": [
+    {
+     "name": "(2026-5)상담전문직 채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%282026-5%29%EC%83%81%EB%8B%B4%EC%A0%84%EB%AC%B8%EC%A7%81+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0.pdf&uuid=1541807170259494&saveGbn=employ%2F%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%9D%B8%EB%AC%B8%EB%8C%80%ED%95%99"
+    },
+    {
+     "name": "채용서류(2026-5차).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%B1%84%EC%9A%A9%EC%84%9C%EB%A5%98%282026-5%EC%B0%A8%29.hwpx&uuid=3951807170232957&saveGbn=employ%2F%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%EC%9D%B8%EB%AC%B8%EB%8C%80%ED%95%99"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-30T18:07:37+09:00",
+   "updated": "2026-12-30T18:07:37+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "se:473097",
    "key": "seoul|473097",
