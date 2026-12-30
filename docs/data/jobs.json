@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-30T00:07:28+09:00",
-  "hash": "804ca4630dfdd2d6bc8d7dfe43a0fb5632f6b76f",
+  "saved_at": "2026-12-30T10:02:24+09:00",
+  "hash": "09e939a7671b69d6a2e9428c05ccc83211c7ecff",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,144 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:473097",
+   "key": "seoul|473097",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "시립서대문노인종합복지관 관리인(기능직) 긴급 채용공고",
+   "org": "서울특별시 시립서대문노인종합복지관",
+   "org_type": "지자체",
+   "posted": "2026-12-30",
+   "start": null,
+   "deadline": "2027-01-07",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [
+    "긴급"
+   ],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "상담",
+    "피해자·인권",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "성폭력"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…자격 (자격요건 1. 2. 중 결격사유 해당 시 채용 취소) 사회복지사업법 제35조의 2에 따른 결격사유가 없는 자 범죄 및 성폭력범죄, 노인학대·장애인학대범죄 경력 조회 시 결격사유가 없는 자…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473097",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473097"
+    }
+   ],
+   "files": [
+    {
+     "name": "2. 서대문노인종합복지관 채용공고문(채용서류반환안내문 수정).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473097&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-30T10:02:23+09:00",
+   "updated": "2026-12-30T10:02:23+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:403409",
+   "key": "nara|2027년제1차대전신용보증재단계약직원휴직퇴직대체및금융복지상담사공개경력경쟁시험채용공고|대전신용보증재단|2027-01-12",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027년 제1차 대전신용보증재단 계약직원(휴직·퇴직 대체 및 금융복지상담사) 공개(경력)경쟁시험 채용 공고",
+   "org": "대전신용보증재단",
+   "org_type": "공공",
+   "posted": "2026-12-30",
+   "start": "2026-12-31",
+   "deadline": "2027-01-12",
+   "deadline_time": null,
+   "grade": "계약직원 4명",
+   "grades": [],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "",
+   "types": [
+    "일반직",
+    "공공기관"
+   ],
+   "fields": [
+    "상담"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "상담사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…2027년 제1차 대전신용보증재단 계약직원(휴직·퇴직 대체 및 금융복지상담사) 공개(경력)경쟁시험 채용 공고…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403409",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403409"
+    }
+   ],
+   "files": [
+    {
+     "name": "[붙임1] (제2026-10호)2027년 제1차 대전신용보증재단 계약직원 채용공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%841%5D+%28%EC%A0%9C2026-10%ED%98%B8%292027%EB%85%84+%EC%A0%9C1%EC%B0%A8+%EB%8C%80%EC%A0%84%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EC%9E%AC%EB%8B%A8+%EA%B3%84%EC%95%BD%EC%A7%81%EC%9B%90+%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0.pdf&uuid=6110600100036036&saveGbn=employ%2F%EB%8C%80%EC%A0%84%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EC%9E%AC%EB%8B%A8"
+    },
+    {
+     "name": "[붙임2] 2027년 제1차 대전신용보증재단 계약직원 직무설명자료.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%842%5D+2027%EB%85%84+%EC%A0%9C1%EC%B0%A8+%EB%8C%80%EC%A0%84%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EC%9E%AC%EB%8B%A8+%EA%B3%84%EC%95%BD%EC%A7%81%EC%9B%90+%EC%A7%81%EB%AC%B4%EC%84%A4%EB%AA%85%EC%9E%90%EB%A3%8C.pdf&uuid=7890600100013201&saveGbn=employ%2F%EB%8C%80%EC%A0%84%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EC%9E%AC%EB%8B%A8"
+    },
+    {
+     "name": "[붙임3] 입사지원서 및 자기소개서.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%843%5D+%EC%9E%85%EC%82%AC%EC%A7%80%EC%9B%90%EC%84%9C+%EB%B0%8F+%EC%9E%90%EA%B8%B0%EC%86%8C%EA%B0%9C%EC%84%9C.hwp&uuid=9410600100906075&saveGbn=employ%2F%EB%8C%80%EC%A0%84%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EC%9E%AC%EB%8B%A8"
+    },
+    {
+     "name": "[붙임4] 기타양식.hwp",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%5B%EB%B6%99%EC%9E%844%5D+%EA%B8%B0%ED%83%80%EC%96%91%EC%8B%9D.hwp&uuid=0460700100559362&saveGbn=employ%2F%EB%8C%80%EC%A0%84%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EC%9E%AC%EB%8B%A8"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-30T10:02:08+09:00",
+   "updated": "2026-12-30T10:02:08+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403347",
    "key": "nara|서울특별시강북구일반임기제공무원자살예방사업경력경쟁임용시험공고|서울특별시강북구보건소|2027-01-13",
@@ -6765,6 +6903,54 @@
    "org": "국방부 국군조직 공군",
    "posted": "2026-12-30",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403350",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403410",
+   "title": "2026년 후반기 육군 일반군무원 경력경쟁채용 최종합격자 공고",
+   "org": "국방부 국군조직 육군",
+   "posted": "2026-12-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403410",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403406",
+   "title": "2026년도 제1회 수원지방공소청 공무직근로자(사무원) 채용 서류전형 합격자 명단 및 면접시험 계획 공고",
+   "org": "공소청 수원광역공소청 수원지방공소청",
+   "posted": "2026-12-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403406",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403404",
+   "title": "나주경찰서 공무직 근로자(환경미화) 최종합격자 공고",
+   "org": "경찰청 전남경찰청 나주경찰서",
+   "posted": "2026-12-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403404",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403403",
+   "title": "(제2026-137호) 국민권익위원회 공무직 근로자(안건검토, 운전) 채용 최종합격자 발표",
+   "org": "국민권익위원회",
+   "posted": "2026-12-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403403",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403402",
+   "title": "대전둔산경찰서 공무직근로자(환경미화) 최종합격자 공고",
+   "org": "경찰청 대전광역시경찰청 대전둔산경찰서",
+   "posted": "2026-12-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403402",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403386",
+   "title": "2027학년도 호암초등학교 사서 기간제교사 채용 취소 공고",
+   "org": "부산광역시교육청 부산광역시교육청학교행정지원본부 학교채용지원팀",
+   "posted": "2026-12-30",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403386",
    "src": "나라일터"
   },
   {
