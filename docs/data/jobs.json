@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-30T18:07:45+09:00",
-  "hash": "ef298b5d8bc5dd04c61a2ace3eef466e7ea6544b",
+  "saved_at": "2026-12-30T20:01:37+09:00",
+  "hash": "4bb63fc72f537af9368dbdd41330f517d43ec0a8",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,72 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:473144",
+   "key": "seoul|473144",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울시립강동노인종합복지관 부장(정규직) 채용 공고",
+   "org": "서울특별시 서울시립강동노인종합복지관",
+   "org_type": "지자체",
+   "posted": "2026-12-30",
+   "start": null,
+   "deadline": "2027-01-14",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "피해자·인권",
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "성폭력"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…해당하지 않는 자. ○ 사회복지사업법에 따라 사회복지시설 종사자 결격사유에 해당되는 자(법 제35조의2제2항) ○ 범죄 및 성폭력범죄 조회 시 결격사유에 해당하는 자(노인 및 장애인 학대 범죄 포함)…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473144",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473144"
+    }
+   ],
+   "files": [
+    {
+     "name": "부장 채용 공고-hwpx.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473144&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "입사지원서_성함부장.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473144&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-30T20:01:37+09:00",
+   "updated": "2026-12-30T20:01:37+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403493",
    "key": "nara|2026년제5회경북대학교학생상담센터기간제계약직원상담전문직채용공고|경북대학교|2027-01-11",
