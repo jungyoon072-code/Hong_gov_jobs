@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-31T12:01:21+09:00",
-  "hash": "a96eecf8f42986e226af27517871628baa374737",
+  "saved_at": "2026-12-31T16:02:32+09:00",
+  "hash": "aeb9be5fdd5eebb30d8c9c6fe477834a6941a518",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,309 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "ng:403627",
+   "key": "nara|2026년도제5회계룡시임기제공무원시간선택제임용시험시행계획공고|충청남도계룡시|2027-01-13",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년도 제5회 계룡시 임기제공무원(시간선택제) 임용시험 시행계획 공고",
+   "org": "충청남도 계룡시",
+   "org_type": "지자체",
+   "posted": "2026-12-31",
+   "start": "2027-01-11",
+   "deadline": "2027-01-13",
+   "deadline_time": null,
+   "grade": "시간선택임기제라급(8급상당) 1명",
+   "grades": [
+    "임기제 라급",
+    "8급 상당"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "충청남도 계룡시",
+   "types": [
+    "임기제",
+    "시간선택제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동학대"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2026년도 제5회 계룡시 임기제공무원(시간선택제) 임용시험 시행계획 공고 ○ 모집분야 : 아동학대전담공무원 ○ 선발직급 : 시간선택제임기제라급(8급 상당) ○ 고용형태 : 시간선택제임기제 ○ 자격요건 : 자격증 + 경력 ○…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403627",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403627"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027년도 제5회 아동학대전담 분야 임용시험 시행계획 공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%EB%85%84%EB%8F%84+%EC%A0%9C5%ED%9A%8C+%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%EC%A0%84%EB%8B%B4+%EB%B6%84%EC%95%BC+%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf&uuid=7120311150457187&saveGbn=employ%2Frush826"
+    },
+    {
+     "name": "서식(제5회).hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=%EC%84%9C%EC%8B%9D%28%EC%A0%9C5%ED%9A%8C%29.hwpx&uuid=8540311150013311&saveGbn=employ%2Frush826"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-31T16:02:10+09:00",
+   "updated": "2026-12-31T16:02:10+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:403638",
+   "key": "nara|2026년대구광역시수성구한임기제공무원아동보호전담임용시험재공고|대구광역시수성구|2027-01-07",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2026년 대구광역시 수성구 한임기제공무원(아동보호전담) 임용시험 재공고",
+   "org": "대구광역시 수성구",
+   "org_type": "지자체",
+   "posted": "2026-12-31",
+   "start": "2026-12-31",
+   "deadline": "2027-01-07",
+   "deadline_time": null,
+   "grade": "한시임기제 8호 1명",
+   "grades": [
+    "한시임기제 8호"
+   ],
+   "region": [
+    "그 외"
+   ],
+   "region_text": "대구광역시 수성구",
+   "types": [
+    "임기제"
+   ],
+   "fields": [
+    "아동·청소년"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "아동보호"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "대구광역시 수성구에서 근무할 한시임기제공무원(아동보호전담)을 다음과 같이 공개 모집하오니 유능한 인재들의 많은 응시를 바랍니다.…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403638",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403638"
+    }
+   ],
+   "files": [
+    {
+     "name": "9. 2026년 수성구 한시임기제공무원(아동보호전담) 임용 재공고.pdf",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=9.+2026%EB%85%84+%EC%88%98%EC%84%B1%EA%B5%AC+%ED%95%9C%EC%8B%9C%EC%9E%84%EA%B8%B0%EC%A0%9C%EA%B3%B5%EB%AC%B4%EC%9B%90%28%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%A0%84%EB%8B%B4%29+%EC%9E%84%EC%9A%A9+%EC%9E%AC%EA%B3%B5%EA%B3%A0.pdf&uuid=0481526150177161&saveGbn=employ%2Fnever9697"
+    },
+    {
+     "name": "5.(양식)응시원서.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=5.%28%EC%96%91%EC%8B%9D%29%EC%9D%91%EC%8B%9C%EC%9B%90%EC%84%9C.hwpx&uuid=1511526150439036&saveGbn=employ%2Fnever9697"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-31T16:01:47+09:00",
+   "updated": "2026-12-31T16:01:47+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "se:473225",
+   "key": "seoul|473225",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "[민간위탁] 서울어린이미래활짝센터 1차 종사자(상담원) 채용 공고",
+   "org": "서울특별시 아동담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-31",
+   "start": null,
+   "deadline": "2027-01-31",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고 본문에 심리 직무",
+   "terms": [
+    "심리정서",
+    "인지심리정서",
+    "놀이치료",
+    "임상심리",
+    "상담심리사",
+    "발달심리사",
+    "청소년상담사",
+    "임상심리사"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…서울어린이미래활짝센터는 사단법인 굿터치가 서울특별시로부터 위탁받아 운영하는 어린이 마음건강 지원 전문기관으로, 어린이의 심리·정서 문제를 조기에 발견하고 맞춤형 서비스 지원 및 치료 연계 등을 통해 어린이의 건강한 성장을 지원하고 있습니다.…"
+    },
+    {
+     "where": "본문",
+     "text": "…가 . 채용 분야 및 선발 예정 인원 채용 분야 인원 주요 담당업무 상담사(일반) 1명 [ 마음탐색팀 ] - 체험형(브레인/인지, 심리정서, 운동영역) 검사 및 결과 상담…"
+    },
+    {
+     "where": "본문",
+     "text": "…가 밝혀질 경우 채용을 취소할 수 있음 2) 응시 자격요건 채용직종 자격요건 상담사 (일반) ○ 필수사항(공통) -학력: 아동심리, 놀이치료, 발달심리, 임상심리, 작업치료, 체육관련 등 관련학과 석사 이상…"
+    },
+    {
+     "where": "공고문 「서울어린이활짝센터 1차 채용 공고(안)_20261231.pdf」",
+     "text": "…기타 센터 직원으로 임용하는 것이 부적합하다고 판단되는 자 채용직종 자격요건 상담사 (일반) ○필수사항(공통) -학력: 아동심리, 놀이치료, 발달심리, 임상심리, 작업치료, 체육관련 등…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「서울어린이활짝센터 1차 채용 공고(안)_20261231.pdf」",
+     "text": "…마음건강지원전문기관으로, 어린이의심리·정서문제를조기에발견하고맞춤형서비스…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473225",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473225"
+    }
+   ],
+   "files": [
+    {
+     "name": "서울어린이활짝센터 1차 채용 공고(안)_20261231.pdf",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473225&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "응시서류서식- 서울어린이미래활짝센터.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473225&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-31T16:01:42+09:00",
+   "updated": "2026-12-31T16:01:42+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
+  {
+   "id": "ng:403586",
+   "key": "nara|2027학년도세화고등학교전문상담사초빙공고|서울특별시교육청세화고등학교|2027-01-05",
+   "src": [
+    "나라일터"
+   ],
+   "via": "gojobs",
+   "title": "2027학년도 세화고등학교 전문상담사 초빙 공고",
+   "org": "서울특별시교육청 세화고등학교",
+   "org_type": "교육",
+   "posted": "2026-12-31",
+   "start": "2027-01-01",
+   "deadline": "2027-01-05",
+   "deadline_time": null,
+   "grade": "교육공무직(전문상담사) 1명",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "서울특별시 서초구",
+   "types": [
+    "공무직·기간제",
+    "교육청"
+   ],
+   "fields": [
+    "임상·정신건강",
+    "상담",
+    "아동·청소년"
+   ],
+   "level": 1,
+   "reason": "공고명에 심리 직무",
+   "terms": [
+    "전문상담사",
+    "전문상담교사",
+    "청소년상담사",
+    "상담심리사",
+    "상담심리학",
+    "임상심리사",
+    "심리학"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "2027학년도 세화고등학교 전문상담사 초빙 계획을 붙임과 같이 공고합니다."
+    },
+    {
+     "where": "공고문 「2027학년도 세화고등학교 전문상담사 채용 공고 1차.hwpx」",
+     "text": "…경력 소지자 ◦ 전문상담교사 자격증 ◦ 청소년상담사 1,2급(여성가족부) ◦ 전문상담사 1,2급((사)한국상담학회) ◦ 상담심리사 1,2급((사)한국상담심리학회) 자격증 ◦ 임상심리사 1,2급(산업인력관리공단) ◦ 정신보건 임상심리사 1,2급(보건복지부…",
+     "kind": "자격"
+    },
+    {
+     "where": "공고문 「2027학년도 세화고등학교 전문상담사 채용 공고 1차.hwpx」",
+     "text": "세화고등학교 전문상담사 초빙 공고 2027학년도 세화고등학교 전문상담사 초빙 계획을 다음과 같이 공고합니다. 2026년 12월 31일 세화고등학교장…"
+    }
+   ],
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403586",
+   "links": [
+    {
+     "label": "나라일터",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403586"
+    }
+   ],
+   "files": [
+    {
+     "name": "2027학년도 세화고등학교 전문상담사 채용 공고 1차.hwpx",
+     "url": "https://www.gojobs.go.kr/downFile.do?filenm=2027%ED%95%99%EB%85%84%EB%8F%84+%EC%84%B8%ED%99%94%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90+%EC%A0%84%EB%AC%B8%EC%83%81%EB%8B%B4%EC%82%AC+%EC%B1%84%EC%9A%A9+%EA%B3%B5%EA%B3%A0+1%EC%B0%A8.hwpx&uuid=6704717130001455&saveGbn=employ%2F%EC%84%9C%EC%9A%B8%EC%84%B8%ED%99%94%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90"
+    }
+   ],
+   "method": null,
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-31T16:01:38+09:00",
+   "updated": "2026-12-31T16:01:38+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "ng:403550",
    "key": "nara|2026년도제16회성남시임기제공무원임용시험시행계획공고|경기도성남시|2027-01-20",
@@ -6847,6 +7150,46 @@
    "org": "경찰청 경기도북부경찰청 가평경찰서",
    "posted": "2026-12-31",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403545",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403614",
+   "title": "(제2026-138호) 국민권익위원회 공무직 근로자(운전) 채용 추가합격자 발표",
+   "org": "국민권익위원회",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403614",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403593",
+   "title": "보훈심사위원회 기간제근로자(의학자문관) 채용시험 최종 합격자 공고",
+   "org": "국가보훈부 보훈심사위원회",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403593",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403592",
+   "title": "(최종합격자발표) 대구경북지방병무청 기간제근로자(병역진로상담) 최종합격자 발표",
+   "org": "병무청 대구경북지방병무청",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403592",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403591",
+   "title": "대구지방중대범죄수사청 2026년 제1회 청원경찰 채용시험 최종합격자 및 예비합격자 공고문",
+   "org": "중대범죄수사청 대구지방중대범죄수사청",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403591",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403579",
+   "title": "창원출입국·외국인사무소 공무직 채용 서류전형 합격자 명단 및 면접시험 일정 공고",
+   "org": "법무부 창원출입국.외국인사무소",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403579",
    "src": "나라일터"
   },
   {
