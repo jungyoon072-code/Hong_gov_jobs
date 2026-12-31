@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-31T00:01:20+09:00",
-  "hash": "9787f9508baa49cd033598529f1b9764de591043",
+  "saved_at": "2026-12-31T10:02:21+09:00",
+  "hash": "b4eab373d3d0b2d5318c9d81ff763b91513f667a",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -51,6 +51,75 @@
   "branch": "main"
  },
  "items": [
+  {
+   "id": "se:473175",
+   "key": "seoul|473175",
+   "src": [
+    "서울시"
+   ],
+   "via": "seoul",
+   "title": "서울이주여성디딤터 직원 채용 공고",
+   "org": "서울특별시 다문화담당관",
+   "org_type": "지자체",
+   "posted": "2026-12-31",
+   "start": null,
+   "deadline": "2027-01-28",
+   "deadline_time": null,
+   "grade": "",
+   "grades": [],
+   "region": [
+    "서울"
+   ],
+   "region_text": "",
+   "types": [
+    "공무직·기간제",
+    "공공기관"
+   ],
+   "fields": [
+    "범죄·수사",
+    "상담",
+    "피해자·인권"
+   ],
+   "level": 3,
+   "reason": "가까운 분야(상담·정신건강 등)",
+   "terms": [
+    "가정폭력",
+    "상담원",
+    "성폭력"
+   ],
+   "evidence": [
+    {
+     "where": "본문",
+     "text": "…당직근무 ○ 고용형태: 정규직 (3개월 시용기간 있음/ 평가 후 채용여부 결정) ○ 필수자격: 1) 사회복지사 자격증 2) 가정폭력상담원 과정 이수자(취업 후 2개월 이내 교육 이수 가능자)…"
+    }
+   ],
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473175",
+   "links": [
+    {
+     "label": "서울시",
+     "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473175"
+    }
+   ],
+   "files": [
+    {
+     "name": "입사지원서1230.hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473175&fileTy=ATTACH&fileNo=1&bbsNo=166"
+    },
+    {
+     "name": "1.공개채용공고문(3명-1230).hwpx",
+     "url": "https://seoulboard.seoul.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=473175&fileTy=ATTACH&fileNo=2&bbsNo=166"
+    }
+   ],
+   "method": "기타",
+   "board": null,
+   "watch": null,
+   "notes": [],
+   "first_seen": "2026-12-31T10:02:20+09:00",
+   "updated": "2026-12-31T10:02:20+09:00",
+   "alias": [],
+   "changes": [],
+   "closed": false
+  },
   {
    "id": "se:473144",
    "key": "seoul|473144",
@@ -6487,6 +6556,46 @@
   }
  ],
  "followups": [
+  {
+   "id": "ng:403539",
+   "title": "[합격자 발표]대전지방중대범죄수사청 2026년 제1회 청원경찰 경력경쟁시험 최종합격자 공고",
+   "org": "중대범죄수사청 대전지방중대범죄수사청",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403539",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403524",
+   "title": "(부산소년원)2026년 제1회 감호실무관(공무직근로자) 채용 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 부산소년원",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403524",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403519",
+   "title": "[의정부교도소] 2026년 제1회 의정부교도소 공무직근로자(조리원) 공개경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 서울지방교정청 의정부교도소",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403519",
+   "src": "나라일터"
+  },
+  {
+   "id": "se:473169",
+   "title": "서울특별시 어린이병원 임기제공무원(의료수가심사요원) 서류전형 결과 발표 및 면접시험 공고",
+   "org": "서울특별시 원무과",
+   "posted": "2026-12-31",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473169",
+   "src": "서울시"
+  },
+  {
+   "id": "se:473167",
+   "title": "2027년 상반기 서울 동행일자리 사업(북서울꿈의숲 및 산하공원 정비) 참여자 선발결과 공고",
+   "org": "서울특별시 공원운영과",
+   "posted": "2026-12-31",
+   "url": "https://www.seoul.go.kr/news/news_employ.do?bbsNo=166&nttNo=473167",
+   "src": "서울시"
+  },
   {
    "id": "ng:403350",
    "title": "[공군 종합보급창]26-2차 일반임기제군무원 경력경쟁채용 서류심사 합격자 공고",
