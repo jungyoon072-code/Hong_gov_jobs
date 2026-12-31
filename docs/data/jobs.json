@@ -1,7 +1,7 @@
 {
  "meta": {
-  "saved_at": "2026-12-31T16:02:32+09:00",
-  "hash": "aeb9be5fdd5eebb30d8c9c6fe477834a6941a518",
+  "saved_at": "2026-12-31T18:11:25+09:00",
+  "hash": "70dfd5ccb7fea8f47ab715218a0cf6a4c68fd7c5",
   "site_title": "심리 계열 공무원 채용 모니터",
   "watch_orgs": [
    "법무부",
@@ -7190,6 +7190,22 @@
    "org": "법무부 창원출입국.외국인사무소",
    "posted": "2026-12-31",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403579",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403644",
+   "title": "서울강동경찰서 공무직 근로자(환경미화) 장애인특별전형 최종합격자 알림",
+   "org": "경찰청 서울특별시경찰청 서울강동경찰서",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403644",
+   "src": "나라일터"
+  },
+  {
+   "id": "ng:403641",
+   "title": "[대전소년원] 2026년 제1회 대전소년원 공무직 근로자(상담 전문인력) 채용시험 서류전형 합격자 발표 및 면접시험 일정 공고",
+   "org": "법무부 대전소년원",
+   "posted": "2026-12-31",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=403641",
    "src": "나라일터"
   },
   {
